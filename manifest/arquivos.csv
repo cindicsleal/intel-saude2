@@ -1,2 +1,3 @@
 processado_em,rotina,url,last_modified,bytes,sha256,linhas_lidas,saida,versao_script
 2026-12-15T21:33:43Z,R11_tiss,,,,,2908701,"tiss_amb_2022: só informado (qt_paga, vl_pago e vl_total_* NULL; resumo e participação sobre vl_informado)",896c450
+2026-12-15T22:25:56Z,R11_tiss,,,,,2542486,"tiss_amb_2021: só informado (qt_paga, vl_pago e vl_total_* NULL; resumo e participação sobre vl_informado)",af41711
