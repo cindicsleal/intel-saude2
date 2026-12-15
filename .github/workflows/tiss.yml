@@ -85,6 +85,7 @@ jobs:
           gh release upload $TAG saida/tiss/amb/tiss_amb_*_${{ inputs.ano }}.parquet --clobber
       - name: Gravar resumo e trilha
         run: |
+          mkdir -p manifest
           cat saida/manifest_*.csv 2>/dev/null | awk 'NR==1 || !/^processado_em/' >> manifest/arquivos_tiss.csv || true
           git config user.name "rotina-intel-saude"
           git config user.email "rotina@users.noreply.github.com"
@@ -107,6 +108,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python scripts/tiss.py recortes --max 3
       - run: |
+          mkdir -p manifest
           git config user.name "rotina-intel-saude"
           git config user.email "rotina@users.noreply.github.com"
           git add dados manifest config/recortes_tiss.csv
