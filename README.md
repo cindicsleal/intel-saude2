@@ -1,0 +1,39 @@
+# tiss-cubos
+
+Cubos agregados dos microdados TISS publicados pela ANS (Portal de Dados Abertos), para consulta rápida sem baixar dezenas de GB de arquivos brutos.
+
+Fonte: ANS, Portal de Dados Abertos, conjunto TISS (`https://dadosabertos.ans.gov.br/FTP/PDA/TISS/`), e a nota técnica `nota_tecnica_pda_2026_conjuntos_de_dados_do_TISS.pdf`. Os dados são da ANS; este repositório só agrega.
+
+## O que é publicado
+
+Cada ano processado vira uma release `tiss-amb-AAAA` com quatro arquivos parquet:
+
+| Arquivo | Grão | Medidas |
+|---|---|---|
+| `tiss_amb_cat_AAAA.parquet` | mês × UF × categoria × item do SIP × natureza do item × modalidade × porte | eventos, qt_paga, vl_pago, vl_informado, qt_paga_com_valor, vl_pago_com_valor |
+| `tiss_amb_proc_AAAA.parquet` | mês × UF × categoria × procedimento × modalidade × porte | eventos, qt_paga, vl_pago, vl_informado, qt_paga_com_valor, vl_pago_com_valor |
+| `tiss_amb_mun_AAAA.parquet` | mês × UF × município do prestador × categoria × grupo TUSS × modalidade | qt_paga, vl_pago |
+| `tiss_amb_cbo_AAAA.parquet` | mês × UF × CBO × tipo de consulta × modalidade × porte | eventos, vl_total_pago, vl_total_glosa, vl_total_informado |
+
+E dois resumos pequenos em `dados/tratados/tiss/`: `resumo_amb_AAAA.csv` (mês × UF × modalidade) e `categorias_amb_AAAA.csv` (UF × categoria, com a participação no valor pago).
+
+## Categorias
+
+Cada item recebe a categoria do Mapa Assistencial da ANS (SIP): A.01 consultas ambulatoriais, A.02 consultas em pronto-socorro, B outros atendimentos ambulatoriais, C exames, D terapias, E internações, H demais despesas médico-hospitalares, I procedimentos odontológicos. A correspondência vem da tabela oficial da ANS "Compatibilização entre os procedimentos da TUSS e os itens do SIP" (Tabela DE-PARA SIP-TUSS), baixada a cada execução (`scripts/depara_sip.py`). Diária, taxa, material, medicamento e código próprio herdam a categoria do procedimento de maior valor do mesmo evento. `X` = sem classificação; `NA` = de-para indisponível na execução. Consulta registrada para CBO de fisioterapeuta, nutricionista, fonoaudiólogo, terapeuta ocupacional ou psicólogo conta em B, como no SIP.
+
+## Cuidados (da nota técnica da ANS)
+
+- Publicação anual; a ANS pode reprocessar arquivos ao longo do ano.
+- Preço médio: usar só itens com valor pago > 0 (`vl_pago_com_valor / qt_paga_com_valor`); valor zero pode ser contrato pré-estabelecido.
+- Glosa só existe por evento, não por procedimento.
+- `porte` é o porte atual da operadora, não o da data do evento.
+- Códigos próprios das operadoras podem não estar na TUSS. `grupo_tuss` = 3 primeiros dígitos do código da tabela 22 (aproximação).
+- Cobre o que as operadoras enviam à ANS; não inclui atendimento particular nem SUS.
+- O dicionário de variáveis muda entre 2022 e 2023.
+
+## Como rodar
+
+Actions → `tiss` → Run workflow: modo `cubo`, ano (ex.: `2025`) e UFs (`["RS"]` para teste ou `ALL`). Cada UF roda num job; o bruto é apagado depois de agregado. Se uma UF falhar, rode de novo só ela.
+
+Teste local: `pip install -r requirements.txt` e `python scripts/tiss.py cubo --ano 2025 --uf RS --meses 1`.
+Testes com dados simulados: `python -m pytest -q tests`.

@@ -1,0 +1,11 @@
+codigo,nome,entra_no_total,prioridade_ambulatorial,codigos_no_sip,segmento_planilha_cindi,observacao
+A.01,Consultas médicas ambulatoriais,sim,1,A.01;A1;A.1,Hospitais,"consulta com médico fora do pronto-socorro; no TISS, consulta registrada para CBO de fisioterapeuta, nutricionista, fonoaudiólogo, terapeuta ocupacional ou psicólogo vai para B"
+A.02,Consultas médicas em pronto-socorro,sim,2,A.02;A2;A.2,Hospitais,
+B,Outros atendimentos ambulatoriais,sim,5,B,Hospitais,"consultas e sessões com fisioterapeuta, fonoaudiólogo, nutricionista, terapeuta ocupacional, psicólogo e outros procedimentos ambulatoriais"
+C,Exames,sim,3,C,Exames,
+D,Terapias,sim,4,D,Hospitais,
+E,Internações,sim,9,E,Hospitais,"no TISS, todo item de evento de internação (honorários, diárias, materiais, medicamentos) fica em E"
+F,Causas selecionadas de internação,nao,,F,,"subconjunto de E, só contagem; nunca somar"
+G,Nascido vivo,nao,,G,,"só contagem; nunca somar"
+H,Demais despesas médico-hospitalares,sim,8,H,Hospitais,"no TISS, item sem procedimento que o classifique (diária, taxa, material, medicamento) em evento sem categoria"
+I,Procedimentos odontológicos,sim,6,I,n/a,
