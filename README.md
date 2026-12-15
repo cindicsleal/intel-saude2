@@ -10,12 +10,30 @@ Cada ano processado vira uma release `tiss-amb-AAAA` com quatro arquivos parquet
 
 | Arquivo | Grão | Medidas |
 |---|---|---|
-| `tiss_amb_cat_AAAA.parquet` | mês × UF × categoria × item do SIP × natureza do item × modalidade × porte | eventos, qt_paga, vl_pago, vl_informado, qt_paga_com_valor, vl_pago_com_valor |
-| `tiss_amb_proc_AAAA.parquet` | mês × UF × categoria × procedimento × modalidade × porte | eventos, qt_paga, vl_pago, vl_informado, qt_paga_com_valor, vl_pago_com_valor |
-| `tiss_amb_mun_AAAA.parquet` | mês × UF × município do prestador × categoria × grupo TUSS × modalidade | qt_paga, vl_pago |
-| `tiss_amb_cbo_AAAA.parquet` | mês × UF × CBO × tipo de consulta × modalidade × porte | eventos, vl_total_pago, vl_total_glosa, vl_total_informado |
+| `tiss_amb_cat_AAAA.parquet` | mês × UF × categoria × item do SIP × natureza do item × modalidade × porte | eventos, qt_paga, vl_pago, qt_informada, vl_informado, qt_paga_com_valor, vl_pago_com_valor |
+| `tiss_amb_proc_AAAA.parquet` | mês × UF × categoria × procedimento × modalidade × porte | eventos, qt_paga, vl_pago, qt_informada, vl_informado, qt_paga_com_valor, vl_pago_com_valor |
+| `tiss_amb_mun_AAAA.parquet` | mês × UF × município do prestador × categoria × grupo TUSS × modalidade | qt_paga, vl_pago, qt_informada, vl_informado |
+| `tiss_amb_cbo_AAAA.parquet` | mês × UF × CBO × tipo de consulta × modalidade × porte | eventos, vl_total_pago, vl_total_glosa, qt_informada, vl_total_informado |
 
 E dois resumos pequenos em `dados/tratados/tiss/`: `resumo_amb_AAAA.csv` (mês × UF × modalidade) e `categorias_amb_AAAA.csv` (UF × categoria, com a participação no valor pago).
+
+`qt_informada` e `vl_informado` são o que o prestador cobrou (QT/VL_ITEM_EVENTO_INFORMADO). No cubo `cbo`, `qt_informada` é a soma das quantidades informadas de todos os itens do evento no DET, inclusive materiais e medicamentos (unidades diferentes misturadas).
+
+## Anos até 2022: só valor informado
+
+Os arquivos da ANS até 2022 não têm a quantidade nem o valor pago pela operadora: o DET não traz `QT_ITEM_EVENTO_PAGO` nem `VL_ITEM_EVENTO_PAGO`, e o CONS não traz nenhuma coluna de valor do evento. Esses anos rodam assim:
+
+| Coluna | 2023 em diante | Até 2022 |
+|---|---|---|
+| `qt_paga`, `vl_pago`, `qt_paga_com_valor`, `vl_pago_com_valor` (cat, proc, mun) | preenchidas | NULL |
+| `vl_total_pago`, `vl_total_glosa`, `vl_total_informado` (cbo) | preenchidas | NULL |
+| `qt_informada`, `vl_informado` | preenchidas | preenchidas |
+
+- NULL quer dizer "a fonte não informa", não zero. Não somar anos antigos com novos em `vl_pago`; para série longa, comparar `vl_informado`.
+- `VL_ITEM_PAGO_FORNECEDOR`, que existe nesses anos, é o valor pago a fornecedor, outro conceito; não é o valor pago pela operadora e não é usado no lugar de `vl_pago`.
+- Item sem categoria própria herda a do procedimento de maior valor **informado** do evento (nos anos com pago, o de maior valor pago).
+- Nos resumos de um ano só informado, `vl_pago` fica vazio, entram `qt_informada` e `vl_informado`, a `participacao_pct` é calculada sobre `vl_informado` e a coluna `base_valor` vale `informado`. O manifesto registra cada UF-mês e o ano como "só informado".
+- Preço médio pago (`vl_pago_com_valor / qt_paga_com_valor`) não existe para esses anos.
 
 ## Categorias
 
@@ -29,7 +47,7 @@ Cada item recebe a categoria do Mapa Assistencial da ANS (SIP): A.01 consultas a
 - `porte` é o porte atual da operadora, não o da data do evento.
 - Códigos próprios das operadoras podem não estar na TUSS. `grupo_tuss` = 3 primeiros dígitos do código da tabela 22 (aproximação).
 - Cobre o que as operadoras enviam à ANS; não inclui atendimento particular nem SUS.
-- O dicionário de variáveis muda entre 2022 e 2023.
+- O dicionário de variáveis muda entre 2022 e 2023 (ver "Anos até 2022" acima). Faixa etária também muda de texto ("50 a 59" até 2022, "50 a 59 anos" depois).
 
 ## Como rodar
 

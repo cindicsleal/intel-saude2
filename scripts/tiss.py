@@ -8,6 +8,11 @@ Fonte: https://dadosabertos.ans.gov.br/FTP/PDA/TISS/  (verificado em 12/12/2026)
       ligação por ID_EVENTO_ATENCAO_SAUDE. Procedimento = CD_TABELA_REFERENCIA + CD_PROCEDIMENTO.
     - Publicação ANUAL; a ANS reprocessa arquivos ao longo do ano (datas diferentes por UF).
     - Dicionário muda em 2023 (até 2022 x a partir de 2023): usar 2023+ como série padrão.
+    - Até 2022 o DET não tem QT_ITEM_EVENTO_PAGO nem VL_ITEM_EVENTO_PAGO, e o CONS não tem
+      valor nenhum (VL_EVENTO_*). Esses anos rodam como "só informado": qt_paga, vl_pago e
+      vl_total_* saem NULL (não zero) e as contas do resumo usam vl_informado.
+      VL_ITEM_PAGO_FORNECEDOR (pago a fornecedor) não é o valor pago pela operadora:
+      nunca entra no lugar de vl_pago.
     - Valores zerados podem ser contratos pré-estabelecidos (não é ausência de atendimento).
     - Glosa só no nível do evento. REM não é pagamento. PORTE = porte atual da operadora.
 
@@ -21,20 +26,24 @@ E internações, H demais despesas, I odontologia) pela Tabela DE-PARA SIP-TUSS 
     categoria ambulatorial); consulta A.01 de CBO não médico (fisioterapia, nutrição, fonoaudiologia,
     terapia ocupacional, psicologia) vai para B;
   - item sem correspondência (diária, taxa, material, medicamento, código próprio): herda a categoria
-    do procedimento de maior valor pago do mesmo evento; sem nenhum, H (tabelas 18, 19, 20) ou X;
+    do procedimento de maior valor pago do mesmo evento (anos só informado: maior valor informado);
+    sem nenhum, H (tabelas 18, 19, 20) ou X;
   - arquivo hospitalar (HOSP): tudo E;
   - X = sem classificação; NA = de-para indisponível. A participação de X é medida no resumo.
 
 Cubos (1 parquet por UF-mês; o modo --consolidar junta por ano):
   cat  : ano_mes, uf, categoria, item_sip, natureza, modalidade, porte,
-         eventos, qt_paga, vl_pago, vl_informado, qt_paga_com_valor, vl_pago_com_valor
+         eventos, qt_paga, vl_pago, qt_informada, vl_informado, qt_paga_com_valor, vl_pago_com_valor
          -> a visão por categoria; item_sip é o nível 2 (ex.: C.07 endoscopia)
   proc : ano_mes, uf, categoria, tabela, procedimento, modalidade, porte,
-         eventos, qt_paga, vl_pago, vl_informado, qt_paga_com_valor, vl_pago_com_valor
+         eventos, qt_paga, vl_pago, qt_informada, vl_informado, qt_paga_com_valor, vl_pago_com_valor
          -> preço médio pago = vl_pago_com_valor / qt_paga_com_valor (exclui valores zerados)
-  mun  : ano_mes, uf, municipio_prestador, categoria, grupo_tuss, modalidade, qt_paga, vl_pago
+  mun  : ano_mes, uf, municipio_prestador, categoria, grupo_tuss, modalidade,
+         qt_paga, vl_pago, qt_informada, vl_informado
   cbo  : ano_mes, uf, cbo, tipo_consulta, modalidade, porte,
-         eventos, vl_total_pago, vl_total_glosa, vl_total_informado   (só CONS, nível evento)
+         eventos, vl_total_pago, vl_total_glosa, qt_informada, vl_total_informado
+         (nível evento: valores do CONS; qt_informada = soma das quantidades informadas de
+          todos os itens do evento no DET, inclusive materiais e medicamentos)
 
 Uso:
   python scripts/tiss.py cubo --ano 2025 --uf RS            # um estado, 12 meses
@@ -69,9 +78,9 @@ CAMPOS = {
     "id": ["ID_EVENTO_ATENCAO_SAUDE"],
     "tabela": ["CD_TABELA_REFERENCIA"],
     "procedimento": ["CD_PROCEDIMENTO"],
-    "qt_paga": ["QT_ITEM_EVENTO_PAGO"],
+    "qt_paga": ["QT_ITEM_EVENTO_PAGO"],           # só existe a partir de 2023
     "qt_informada": ["QT_ITEM_EVENTO_INFORMADO"],
-    "vl_pago": ["VL_ITEM_EVENTO_PAGO"],
+    "vl_pago": ["VL_ITEM_EVENTO_PAGO"],           # só a partir de 2023; NÃO usar VL_ITEM_PAGO_FORNECEDOR
     "vl_informado": ["VL_ITEM_EVENTO_INFORMADO"],
     "modalidade": ["NM_MODALIDADE", "CD_MODALIDADE"],
     "porte": ["PORTE"],
@@ -88,7 +97,9 @@ CAMPOS = {
     "vl_total_glosa": ["VL_EVENTO_GLOSA", "VL_TOTAL_GLOSA_EVENTO"],
     "vl_total_informado": ["VL_EVENTO_INFORMADO", "VL_TOTAL_INFORMADO"],
 }
-OBRIGATORIOS_DET = ["id", "procedimento", "qt_paga", "vl_pago"]
+OBRIGATORIOS_DET = ["id", "procedimento"]
+PAGOS_DET = ["qt_paga", "vl_pago"]  # os dois (2023+) ou nenhum (até 2022: ano "só informado")
+NULO = "CAST(NULL AS DOUBLE)"
 DIMENSOES_RECORTE = ["ano_mes", "uf", "municipio_prestador", "municipio_beneficiario", "tabela",
                      "procedimento", "grupo_tuss", "categoria", "item_sip", "natureza", "modalidade",
                      "porte", "cbo", "faixa_etaria", "sexo", "tipo_atendimento", "tipo_consulta", "carater",
@@ -133,10 +144,21 @@ class Mes:
                 if achou:
                     self.origem[campo] = (fonte, achou)
                     break
-        faltando = [c for c in OBRIGATORIOS_DET if c not in self.origem or self.origem[c][0] != "det"]
+        def no_det(c):
+            return c in self.origem and self.origem[c][0] == "det"
+        faltando = [c for c in OBRIGATORIOS_DET if not no_det(c)]
+        pagos = [c for c in PAGOS_DET if no_det(c)]
+        self.tem_pago = len(pagos) == len(PAGOS_DET)
+        if pagos and not self.tem_pago:  # só metade do par pago: layout desconhecido
+            faltando += [c for c in PAGOS_DET if c not in pagos]
+        if not self.tem_pago and not no_det("vl_informado"):
+            faltando.append("vl_pago ou vl_informado")
         if faltando or normalizar("ID_EVENTO_ATENCAO_SAUDE") not in cols_cons:
             raise LayoutMudou(f"{uf} {ano_mes}: campos obrigatórios ausentes {faltando}; "
                               f"DET={list(cols_det.values())[:40]} CONS={list(cols_cons.values())[:40]}")
+        if not self.tem_pago:
+            log(f"{uf} {ano_mes}: DET sem quantidade/valor pago (layout até 2022): só informado; "
+                "qt_paga e vl_pago ficam NULL")
         ausentes = [c for c in CAMPOS if c not in self.origem]
         if ausentes:
             log(f"{uf} {ano_mes}: campos não encontrados (ficam 'NA'): {ausentes}")
@@ -157,10 +179,15 @@ class Mes:
         ref = f'{"d" if fonte == "det" else "c"}."{real}"'
         return num(ref) if numerico else f"COALESCE(NULLIF(TRIM({ref}), ''), 'NA')"
 
+    def medida(self, campo: str) -> str:
+        """Medida numérica; NULL (não zero) quando a coluna não existe no arquivo do ano."""
+        return f"COALESCE({self.col(campo, True)}, 0)" if campo in self.origem else NULO
+
     def base_det(self) -> str:
         """1 linha por item do DET, ligado ao evento (CONS) e com a categoria assistencial."""
         cbo_nm = " OR ".join(f"cbo LIKE '{c}%'" for c in CBO_NAO_MEDICO)
-        janela = ("OVER (PARTITION BY id ORDER BY vl_pago DESC "
+        ordem = "vl_pago" if self.tem_pago else "vl_informado"  # só informado: vl_pago é NULL
+        janela = (f"OVER (PARTITION BY id ORDER BY {ordem} DESC "
                   "ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING)")
         if self.tipo == "HOSP":
             categoria, item = "'E'", "COALESCE(item_hosp, 'NA')"
@@ -195,8 +222,9 @@ class Mes:
                  {self.col('tipo_consulta')} AS tipo_consulta, {self.col('carater')} AS carater,
                  {self.col('regime')} AS regime,
                  dp.categoria_amb, dp.item_amb, dp.categoria_hosp, dp.item_hosp,
-                 COALESCE({self.col('qt_paga', True)}, 0) AS qt_paga,
-                 COALESCE({self.col('vl_pago', True)}, 0) AS vl_pago,
+                 {self.medida('qt_paga')} AS qt_paga,
+                 {self.medida('vl_pago')} AS vl_pago,
+                 {self.medida('qt_informada')} AS qt_informada,
                  COALESCE({self.col('vl_informado', True)}, 0) AS vl_informado
           FROM det_raw d LEFT JOIN cons_raw c ON d."{idc}" = c."{id_cons}"
           LEFT JOIN depara dp ON {tab} = '22' AND regexp_replace({proc}, '[^0-9]', '', 'g') = dp.tuss """
@@ -205,18 +233,31 @@ class Mes:
         id_cons = next(c for c in self.con.execute("DESCRIBE cons_raw").fetchall()
                        if normalizar(c[0]) == "ID_EVENTO_ATENCAO_SAUDE")[0]
         # usa só colunas que existem no CONS (campo vindo do DET não serve aqui)
-        def cc(campo, numerico=False):
-            if self.origem.get(campo, ("", ""))[0] != "cons":
-                return "0.0" if numerico else "'NA'"
-            return self.col(campo, numerico)
+        def do_cons(campo):
+            return self.origem.get(campo, ("", ""))[0] == "cons"
+
+        def cc(campo):
+            return self.col(campo) if do_cons(campo) else "'NA'"
+
+        def vl(campo):  # valor do evento; NULL quando o CONS do ano não tem a coluna (até 2022)
+            return self.medida(campo) if do_cons(campo) else NULO
+
+        # quantidade informada do evento = soma dos itens no DET (o CONS não tem quantidade)
+        qt, junta = NULO, ""
+        if self.origem.get("qt_informada", ("", ""))[0] == "det":
+            idc = self.origem["id"][1]
+            qt = "q.qt_informada"
+            junta = (f'LEFT JOIN (SELECT d."{idc}" AS id_det, SUM({self.medida("qt_informada")}) '
+                     f'AS qt_informada FROM det_raw d GROUP BY 1) q ON q.id_det = c."{id_cons}"')
         return f"""
           SELECT '{self.ano_mes}' AS ano_mes, '{self.uf}' AS uf, c."{id_cons}" AS id,
                  {cc('cbo')} AS cbo, {cc('tipo_consulta')} AS tipo_consulta,
                  {cc('modalidade')} AS modalidade, {cc('porte')} AS porte,
-                 COALESCE({cc('vl_total_pago', True)}, 0) AS vl_total_pago,
-                 COALESCE({cc('vl_total_glosa', True)}, 0) AS vl_total_glosa,
-                 COALESCE({cc('vl_total_informado', True)}, 0) AS vl_total_informado
-          FROM cons_raw c"""
+                 {vl('vl_total_pago')} AS vl_total_pago,
+                 {vl('vl_total_glosa')} AS vl_total_glosa,
+                 {vl('vl_total_informado')} AS vl_total_informado,
+                 {qt} AS qt_informada
+          FROM cons_raw c {junta}"""
 
 
 def carregar_depara(con) -> bool:
@@ -237,25 +278,27 @@ CUBOS = {
     "cat": lambda m: f"""
         SELECT ano_mes, uf, categoria, item_sip, natureza, modalidade, porte,
                COUNT(DISTINCT id) AS eventos, SUM(qt_paga) AS qt_paga, SUM(vl_pago) AS vl_pago,
-               SUM(vl_informado) AS vl_informado,
+               SUM(qt_informada) AS qt_informada, SUM(vl_informado) AS vl_informado,
                SUM(CASE WHEN vl_pago > 0 THEN qt_paga END) AS qt_paga_com_valor,
                SUM(CASE WHEN vl_pago > 0 THEN vl_pago END) AS vl_pago_com_valor
         FROM ({m.base_det()}) GROUP BY ALL""",
     "proc": lambda m: f"""
         SELECT ano_mes, uf, categoria, tabela, procedimento, modalidade, porte,
                COUNT(DISTINCT id) AS eventos, SUM(qt_paga) AS qt_paga, SUM(vl_pago) AS vl_pago,
-               SUM(vl_informado) AS vl_informado,
+               SUM(qt_informada) AS qt_informada, SUM(vl_informado) AS vl_informado,
                SUM(CASE WHEN vl_pago > 0 THEN qt_paga END) AS qt_paga_com_valor,
                SUM(CASE WHEN vl_pago > 0 THEN vl_pago END) AS vl_pago_com_valor
         FROM ({m.base_det()}) GROUP BY ALL""",
     "mun": lambda m: f"""
         SELECT ano_mes, uf, municipio_prestador, categoria, grupo_tuss, modalidade,
-               SUM(qt_paga) AS qt_paga, SUM(vl_pago) AS vl_pago
+               SUM(qt_paga) AS qt_paga, SUM(vl_pago) AS vl_pago,
+               SUM(qt_informada) AS qt_informada, SUM(vl_informado) AS vl_informado
         FROM ({m.base_det()}) GROUP BY ALL""",
     "cbo": lambda m: f"""
         SELECT ano_mes, uf, cbo, tipo_consulta, modalidade, porte,
                COUNT(*) AS eventos, SUM(vl_total_pago) AS vl_total_pago,
-               SUM(vl_total_glosa) AS vl_total_glosa, SUM(vl_total_informado) AS vl_total_informado
+               SUM(vl_total_glosa) AS vl_total_glosa, SUM(qt_informada) AS qt_informada,
+               SUM(vl_total_informado) AS vl_total_informado
         FROM ({m.base_cons()}) GROUP BY ALL""",
 }
 
@@ -303,9 +346,15 @@ def modo_cubo(a) -> None:
                 destino = SAIDA / a.tipo.lower() / nome / f"ano={a.ano}" / f"{uf}_{ano_mes}.parquet"
                 destino.parent.mkdir(parents=True, exist_ok=True)
                 con.execute(f"COPY ({sql(m)}) TO '{destino}' (FORMAT parquet, COMPRESSION zstd)")
-            tot = con.execute(f"SELECT SUM(vl_pago), COUNT(*) FROM ({m.base_det()})").fetchone()
-            log(f"{uf} {ano_mes}: {tot[1]:,} itens; valor pago R$ {tot[0] or 0:,.0f}")
-            if not tot[1]:
+            tot = con.execute(f"SELECT SUM(vl_pago), SUM(vl_informado), COUNT(*) "
+                              f"FROM ({m.base_det()})").fetchone()
+            if m.tem_pago:
+                log(f"{uf} {ano_mes}: {tot[2]:,} itens; valor pago R$ {tot[0] or 0:,.0f}")
+            else:
+                log(f"{uf} {ano_mes}: {tot[2]:,} itens; só informado: valor informado R$ {tot[1] or 0:,.0f}")
+                registrar("R11_tiss", {"url": ""}, tot[2],
+                          f"{uf}_{ano_mes}: só informado (DET sem QT/VL pago; qt_paga e vl_pago NULL)")
+            if not tot[2]:
                 raise LayoutMudou(f"{uf} {ano_mes}: DET vazio")
             shutil.rmtree(tmp / f"{uf}_{ano_mes}", ignore_errors=True)
 
@@ -323,22 +372,41 @@ def modo_consolidar(a) -> None:
         con.execute(f"COPY (SELECT * FROM read_parquet('{partes}/*.parquet')) TO '{destino}' "
                     "(FORMAT parquet, COMPRESSION zstd)")
         log(f"{destino.name}: {destino.stat().st_size / 1e6:.1f} MB")
+    # ano "só informado" (até 2022): nenhuma linha com vl_pago; as contas usam vl_informado
+    com_pago, linhas = con.execute(f"SELECT COUNT(vl_pago), COUNT(*) FROM "
+                                   f"read_parquet('{base}/proc/ano={a.ano}/*.parquet')").fetchone()
+    if 0 < com_pago < linhas:
+        raise LayoutMudou(f"{a.ano}: partes com e sem valor pago no mesmo ano; reprocessar as UFs do ano")
+    so_informado = com_pago == 0
+    val = "vl_informado" if so_informado else "vl_pago"
+    if so_informado:
+        log(f"{a.ano}: ano só informado (arquivos sem QT/VL pago); resumo e participação usam vl_informado")
+        registrar("R11_tiss", {"url": ""}, linhas,
+                  f"tiss_{a.tipo.lower()}_{a.ano}: só informado (qt_paga, vl_pago e vl_total_* NULL; "
+                  "resumo e participação sobre vl_informado)")
     # resumo pequeno, versionado no git: UF x mês x modalidade (para conferência e uso rápido)
     resumo = resumo_dir / f"resumo_{a.tipo.lower()}_{a.ano}.csv"
+    extra = (", SUM(qt_informada) AS qt_informada, SUM(vl_informado) AS vl_informado, "
+             "'informado' AS base_valor") if so_informado else ""
     con.execute(f"""COPY (SELECT ano_mes, uf, modalidade, SUM(eventos) AS eventos_proc,
-                    SUM(qt_paga) AS qt_paga, SUM(vl_pago) AS vl_pago
+                    SUM(qt_paga) AS qt_paga, SUM(vl_pago) AS vl_pago{extra}
                     FROM read_parquet('{base}/proc/ano={a.ano}/*.parquet') GROUP BY ALL ORDER BY ALL)
                     TO '{resumo}' (HEADER, DELIMITER ',')""")
     log(f"resumo gravado: {resumo.relative_to(RAIZ)}")
     # categorias por UF e ano, com a participação de cada uma e a fatia sem classificação (X/NA)
     cat = resumo_dir / f"categorias_{a.tipo.lower()}_{a.ano}.csv"
-    con.execute(f"""COPY (SELECT *, ROUND(100 * vl_pago / NULLIF(SUM(vl_pago) OVER (PARTITION BY uf), 0), 2)
-                    AS participacao_pct FROM (SELECT uf, categoria, SUM(eventos) AS eventos, SUM(vl_pago) AS vl_pago
+    extra_in = ", SUM(vl_informado) AS vl_informado" if so_informado else ""
+    extra_out = ", 'informado' AS base_valor" if so_informado else ""
+    con.execute(f"""COPY (SELECT *, ROUND(100 * {val} / NULLIF(SUM({val}) OVER (PARTITION BY uf), 0), 2)
+                    AS participacao_pct{extra_out} FROM (SELECT uf, categoria, SUM(eventos) AS eventos,
+                    SUM(vl_pago) AS vl_pago{extra_in}
                     FROM read_parquet('{base}/cat/ano={a.ano}/*.parquet') GROUP BY ALL) ORDER BY uf, categoria)
                     TO '{cat}' (HEADER, DELIMITER ',')""")
-    sem = con.execute(f"""SELECT 100 * SUM(CASE WHEN categoria IN ('X', 'NA') THEN vl_pago END) / SUM(vl_pago)
+    sem = con.execute(f"""SELECT 100 * SUM(CASE WHEN categoria IN ('X', 'NA') THEN {val} END)
+                          / NULLIF(SUM({val}), 0)
                           FROM read_parquet('{base}/cat/ano={a.ano}/*.parquet')""").fetchone()[0] or 0
-    log(f"categorias gravadas: {cat.relative_to(RAIZ)}; valor pago sem classificação: {sem:.1f}%"
+    rotulo = "valor informado" if so_informado else "valor pago"
+    log(f"categorias gravadas: {cat.relative_to(RAIZ)}; {rotulo} sem classificação: {sem:.1f}%"
         + (" (ACIMA DE 5%: revisar o de-para antes de publicar)" if sem > 5 else ""))
 
 
@@ -373,7 +441,8 @@ def sql_recorte(m: Mes, p: dict) -> str:
     sel = ", ".join(dims) + ", " if dims else ""
     return f"""SELECT {sel} COUNT(DISTINCT id) AS eventos, SUM(qt_paga) AS qt_paga,
                 SUM(vl_pago) AS vl_pago, SUM(CASE WHEN vl_pago > 0 THEN qt_paga END) AS qt_paga_com_valor,
-                SUM(CASE WHEN vl_pago > 0 THEN vl_pago END) AS vl_pago_com_valor
+                SUM(CASE WHEN vl_pago > 0 THEN vl_pago END) AS vl_pago_com_valor,
+                SUM(qt_informada) AS qt_informada, SUM(vl_informado) AS vl_informado
              FROM ({m.base_det()}) {where} {'GROUP BY ALL' if dims else ''}"""
 
 

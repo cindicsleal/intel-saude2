@@ -137,3 +137,70 @@ def test_tiss_categorias(repo, tmp_path):
     assert v["C"] == 580             # exame + material + código sem de-para herdam a categoria do evento
     assert v["H"] == 40              # evento só com medicamento, sem procedimento: demais despesas
     assert set(cat.loc[cat.categoria == "C", "natureza"]) == {"procedimento", "materiais e OPME"}
+
+
+# ------------------------------------------------------------------ layout até 2022 (só informado)
+
+# cabeçalhos copiados dos arquivos reais AC_201901_AMB_CONS/DET: o CONS não tem valor nenhum e o DET
+# não tem QT/VL pago; VL_ITEM_PAGO_FORNECEDOR (repasse ao fornecedor) não pode virar vl_pago
+CONS_2019 = """ID_EVENTO_ATENCAO_SAUDE;ID_PLANO;FAIXA_ETARIA;SEXO;CD_MUNICIPIO_BENEFICIARIO;PORTE;CD_MODALIDADE;NM_MODALIDADE;CD_MUNICIPIO_PRESTADOR;UF_PRESTADOR;DT_REALIZACAO;CD_CARATER_ATENDIMENTO;TIPO_ATENDIMENTO;CD_MOTIVO_SAIDA;CBO;TIPO_CONSULTA;IND_ACIDENTE_DOENCA;LG_VALOR_PREESTABELECIDO
+E1;P1;50 a 59;Feminino;120040;MÉDIO;22;Cooperativa Médica;120040;AC;2019-01;;;;225125;1;9;0
+E2;P2;30 a 39;Masculino;120040;MÉDIO;22;Cooperativa Médica;120040;AC;2019-01;1;5;11;223605;1;9;0
+E3;P3;60 a 69;Feminino;120040;GRANDE;23;Medicina de Grupo;120040;AC;2019-01;1;5;11;225250;;9;0
+"""
+DET_2019 = """ID_EVENTO_ATENCAO_SAUDE;UF_PRESTADOR;DT_REALIZACAO;CD_PROCEDIMENTO;CD_TABELA_REFERENCIA;QT_ITEM_EVENTO_INFORMADO;VL_ITEM_EVENTO_INFORMADO;VL_ITEM_PAGO_FORNECEDOR;IND_PACOTE;IND_TABELA_PROPRIA
+E1;AC;2019-01;10101012;22;1;200,00;999,00;0;0
+E2;AC;2019-01;10101012;22;1;100,00;0;0;0
+E3;AC;2019-01;40301630;22;2;600,00;0;0;0
+E3;AC;2019-01;70000000;19;3;50,00;0;0;0
+E3;AC;2019-01;10101012;22;1,0;0,00;0;0;0
+"""
+
+
+def test_tiss_layout_2019_so_informado(repo, tmp_path):
+    gravar_depara(repo)
+    c = zipar(tmp_path, "AC_201901_AMB_CONS.zip", "AC_201901_AMB_CONS.csv", CONS_2019)
+    d = zipar(tmp_path, "AC_201901_AMB_DET.zip", "AC_201901_AMB_DET.csv", DET_2019)
+    r = rodar(repo, "scripts/tiss.py", "cubo", "--ano", "2019", "--uf", "AC", "--meses", "1",
+              "--cons", str(c), "--det", str(d))
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "só informado" in r.stdout
+    r = rodar(repo, "scripts/tiss.py", "consolidar", "--ano", "2019")
+    assert r.returncode == 0, r.stdout + r.stderr
+    import duckdb
+    base = repo / "saida/tiss/amb"
+    for nome in ("cat", "proc", "mun"):
+        df = duckdb.sql(f"SELECT * FROM '{base}/tiss_amb_{nome}_2019.parquet'").df()
+        # sem coluna de pago no arquivo: NULL, não zero (zero pareceria "nada foi pago")
+        assert df.qt_paga.isna().all() and df.vl_pago.isna().all(), nome
+        assert df.qt_informada.sum() == 8 and df.vl_informado.sum() == 950, nome  # 999 do fornecedor fora
+    proc = duckdb.sql(f"SELECT * FROM '{base}/tiss_amb_proc_2019.parquet'").df()
+    assert proc.vl_pago_com_valor.isna().all() and proc.qt_paga_com_valor.isna().all()
+    cbo = duckdb.sql(f"SELECT * FROM '{base}/tiss_amb_cbo_2019.parquet'").df()
+    assert cbo.eventos.sum() == 3 and cbo.qt_informada.sum() == 8
+    assert cbo[["vl_total_pago", "vl_total_glosa", "vl_total_informado"]].isna().all().all()
+    # o material do E3 herda a categoria do item de maior valor INFORMADO (exame, não a consulta zerada)
+    cat = duckdb.sql(f"SELECT categoria, SUM(vl_informado) v FROM '{base}/tiss_amb_cat_2019.parquet' "
+                     "GROUP BY ALL").df().set_index("categoria")["v"]
+    assert cat.to_dict() == {"A.01": 200, "B": 100, "C": 650}
+    # resumo e participação sobre o informado, marcados como "só informado"
+    resumo = pd.read_csv(repo / "dados/tratados/tiss/resumo_amb_2019.csv")
+    assert resumo.vl_pago.isna().all() and resumo.vl_informado.sum() == 950
+    assert set(resumo.base_valor) == {"informado"}
+    part = pd.read_csv(repo / "dados/tratados/tiss/categorias_amb_2019.csv").set_index("categoria")
+    assert part.participacao_pct.sum() == pytest.approx(100, abs=0.02)
+    assert part.loc["C", "participacao_pct"] == pytest.approx(68.42)
+    assert set(part.base_valor) == {"informado"}
+    assert "só informado" in (repo / "manifest/arquivos.csv").read_text(encoding="utf-8")
+
+
+def test_tiss_meio_layout_pago_falha(repo, tmp_path):
+    """Só QT pago sem VL pago (ou o contrário) não é layout conhecido: para em vez de gravar."""
+    sys.path.insert(0, str(repo / "scripts"))
+    import tiss
+    from common import LayoutMudou
+    det = DET_2019.replace("IND_TABELA_PROPRIA\n", "IND_TABELA_PROPRIA;QT_ITEM_EVENTO_PAGO\n", 1)
+    c = zipar(tmp_path, "c.zip", "c.csv", CONS_2019)
+    d = zipar(tmp_path, "d.zip", "d.csv", det)
+    with pytest.raises(LayoutMudou):
+        tiss.carregar_mes(tiss.conexao(tmp_path), tmp_path, "AMB", 2019, "AC", 1, str(c), str(d))
