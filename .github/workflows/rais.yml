@@ -1,0 +1,88 @@
+# R28 — RAIS: vínculos e remuneração dos profissionais de saúde e estabelecimentos de saúde (MTE).
+# Manual, uma vez por ano, quando o MTE publicar os microdados do ano-base (o monitor do privado avisa).
+name: rais
+
+on:
+  # rotina nova: liga quando o escopo for aprovado. Já é só manual (sem agendamento).
+  workflow_dispatch:
+    inputs:
+      ano:
+        description: "ano-base (ex.: 2025)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    outputs:
+      arquivos: ${{ steps.l.outputs.arquivos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - id: l
+        run: |
+          N=$(python scripts/rais.py listar --ano ${{ inputs.ano }} | tail -1)
+          echo "arquivos=$(python -c "import json,sys;print(json.dumps(sys.argv[1].split(',')))" "$N")" >> $GITHUB_OUTPUT
+
+  arquivo:
+    needs: listar
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        nome: ${{ fromJson(needs.listar.outputs.arquivos) }}
+    env:
+      MANIFESTO_PATH: saida/manifest_rais_${{ strategy.job-index }}.csv
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python scripts/rais.py arquivo --ano ${{ inputs.ano }} --nome "${{ matrix.nome }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rais-${{ inputs.ano }}-${{ strategy.job-index }}
+          path: saida/
+          retention-days: 5
+
+  consolidar:
+    needs: arquivo
+    if: always() && needs.arquivo.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          path: saida/
+          pattern: rais-${{ inputs.ano }}-*
+          merge-multiple: true
+      - run: python scripts/rais.py consolidar --ano ${{ inputs.ano }}
+      - name: Publicar na release do ano
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=rais-${{ inputs.ano }}
+          gh release view $TAG >/dev/null 2>&1 || gh release create $TAG --title "RAIS ${{ inputs.ano }} (saúde)" --notes "Vínculos de saúde sem identificação e estabelecimentos CNAE 86; ver README"
+          gh release upload $TAG saida/rais_saude_*_${{ inputs.ano }}.parquet --clobber
+      - name: Gravar resumo e trilha
+        run: |
+          mkdir -p manifest
+          cat saida/manifest_rais_*.csv 2>/dev/null | awk 'NR==1 || !/^processado_em/' >> manifest/arquivos_rais.csv || true
+          git config user.name "rotina-intel-saude"
+          git config user.email "rotina@users.noreply.github.com"
+          git add dados manifest
+          git diff --cached --quiet || (git commit -m "rais: ${{ inputs.ano }}" && git push)
+      - name: Avisar se algum arquivo falhou
+        if: needs.arquivo.result == 'failure'
+        run: |
+          echo "Um ou mais arquivos falharam; o resumo publicado está incompleto."
+          exit 1

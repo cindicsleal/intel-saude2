@@ -1,0 +1,104 @@
+# R19 — SIA/SUS: produção ambulatorial do SUS por município (DATASUS). Repositório público: minutos grátis.
+# Todo dia 22 procura a competência mais recente com as 27 UFs; se ainda não estiver na release, processa.
+# Um job por UF (SIA é a maior base mensal do DATASUS; volume não medido daqui); cada job baixa, agrega e apaga o bruto.
+name: sia
+
+on:
+  # rotina nova: liga quando o escopo for aprovado. Até lá, sem agendamento (só Run workflow à mão).
+  # Para ligar, volte com:
+  #   schedule:
+  #     - cron: "0 7 22 * *"
+  workflow_dispatch:
+    inputs:
+      comp:
+        description: "competência AAAAMM (vazio = a mais recente disponível)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      comp: ${{ steps.c.outputs.comp }}
+      fazer: ${{ steps.c.outputs.fazer }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - id: c
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          COMP="${{ inputs.comp }}"
+          if [ -z "$COMP" ]; then COMP=$(python scripts/sia.py ultima | tail -1); fi
+          echo "comp=$COMP" >> $GITHUB_OUTPUT
+          if gh release view sia-${COMP:0:4} --json assets -q '.assets[].name' 2>/dev/null | grep -q "sia_${COMP}.parquet" \
+             && [ -z "${{ inputs.comp }}" ]; then
+            echo "fazer=nao" >> $GITHUB_OUTPUT; echo "SIA $COMP já publicado"
+          else
+            echo "fazer=sim" >> $GITHUB_OUTPUT
+          fi
+
+  cubo-uf:
+    needs: preparar
+    if: needs.preparar.outputs.fazer == 'sim'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        uf: [AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO]
+    env:
+      MANIFESTO_PATH: saida/manifest_sia_${{ matrix.uf }}.csv
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python scripts/sia.py cubo --comp ${{ needs.preparar.outputs.comp }} --uf ${{ matrix.uf }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sia-${{ needs.preparar.outputs.comp }}-${{ matrix.uf }}
+          path: saida/
+          retention-days: 5
+
+  consolidar:
+    needs: [preparar, cubo-uf]
+    if: always() && needs.cubo-uf.result != 'skipped' && needs.preparar.outputs.fazer == 'sim'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          path: saida/
+          pattern: sia-${{ needs.preparar.outputs.comp }}-*
+          merge-multiple: true
+      - run: python scripts/sia.py consolidar --comp ${{ needs.preparar.outputs.comp }}
+      - name: Publicar na release do ano
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          C=${{ needs.preparar.outputs.comp }}; TAG=sia-${C:0:4}
+          gh release view $TAG >/dev/null 2>&1 || gh release create $TAG --title "SIA/SUS ${C:0:4}" --notes "Produção ambulatorial do SUS agregada por município; ver README"
+          gh release upload $TAG saida/sia_${C}.parquet --clobber
+      - name: Gravar resumo e trilha
+        run: |
+          mkdir -p manifest
+          cat saida/manifest_sia_*.csv 2>/dev/null | awk 'NR==1 || !/^processado_em/' >> manifest/arquivos_sia.csv || true
+          git config user.name "rotina-intel-saude"
+          git config user.email "rotina@users.noreply.github.com"
+          git add dados manifest
+          git diff --cached --quiet || (git commit -m "sia: ${{ needs.preparar.outputs.comp }}" && git push)
+      - name: Avisar se alguma UF falhou
+        if: needs.cubo-uf.result == 'failure'
+        run: |
+          echo "Uma ou mais UFs falharam; a competência publicada está incompleta. Rode de novo informando a competência."
+          exit 1

@@ -44,6 +44,12 @@ Cubos (1 parquet por UF-mês; o modo --consolidar junta por ano):
          eventos, vl_total_pago, vl_total_glosa, qt_informada, vl_total_informado
          (nível evento: valores do CONS; qt_informada = soma das quantidades informadas de
           todos os itens do evento no DET, inclusive materiais e medicamentos)
+  esp  : ano_mes, uf, especialidade, natureza, modalidade,
+         eventos, qt_paga, vl_pago, qt_informada, vl_informado
+         -> especialidade do PROCEDIMENTO PRINCIPAL do evento (o da TUSS 22 de maior valor pago; anos só
+            informado: maior valor informado), pelas regras de config/especialidades_tuss.csv; todos os
+            itens do evento (medicamentos, materiais, taxas) vão junto. Ex.: quimioterapia com os
+            antineoplásicos. "outras" = evento sem procedimento das regras.
 
 Uso:
   python scripts/tiss.py cubo --ano 2025 --uf RS            # um estado, 12 meses
@@ -274,6 +280,35 @@ def carregar_depara(con) -> bool:
     return False
 
 
+def _regras_especialidade() -> str:
+    """CASE SQL a partir de config/especialidades_tuss.csv (código completo ou prefixo da TUSS 22)."""
+    arq = RAIZ / "config" / "especialidades_tuss.csv"
+    if not arq.exists():
+        return "'outras'"
+    casos = []
+    with open(arq, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            cods = [c.strip() for c in r["codigos_tuss"].split(";") if c.strip().isdigit()]
+            if cods:
+                cond = " OR ".join(f"p.proc_principal LIKE '{c}%'" for c in cods)
+                nome = r["especialidade"].replace("'", "")
+                casos.append(f"WHEN {cond} THEN '{nome}'")
+    return "CASE " + " ".join(casos) + " ELSE 'outras' END" if casos else "'outras'"
+
+
+def _cubo_esp(m: "Mes") -> str:
+    """Procedimento principal = TUSS 22 de maior valor pago do evento; nos anos só informado
+    (vl_pago NULL) ordena por vl_informado, senão arg_max devolveria NULL e tudo cairia em 'outras'."""
+    ordem = "vl_pago" if m.tem_pago else "vl_informado"
+    return f"""
+        WITH b AS ({m.base_det()}),
+        p AS (SELECT id, arg_max(procedimento, {ordem}) AS proc_principal FROM b WHERE tabela = '22' GROUP BY id)
+        SELECT b.ano_mes, b.uf, {_regras_especialidade()} AS especialidade, b.natureza, b.modalidade,
+               COUNT(DISTINCT b.id) AS eventos, SUM(b.qt_paga) AS qt_paga, SUM(b.vl_pago) AS vl_pago,
+               SUM(b.qt_informada) AS qt_informada, SUM(b.vl_informado) AS vl_informado
+        FROM b LEFT JOIN p USING (id) GROUP BY ALL"""
+
+
 CUBOS = {
     "cat": lambda m: f"""
         SELECT ano_mes, uf, categoria, item_sip, natureza, modalidade, porte,
@@ -294,6 +329,7 @@ CUBOS = {
                SUM(qt_paga) AS qt_paga, SUM(vl_pago) AS vl_pago,
                SUM(qt_informada) AS qt_informada, SUM(vl_informado) AS vl_informado
         FROM ({m.base_det()}) GROUP BY ALL""",
+    "esp": _cubo_esp,
     "cbo": lambda m: f"""
         SELECT ano_mes, uf, cbo, tipo_consulta, modalidade, porte,
                COUNT(*) AS eventos, SUM(vl_total_pago) AS vl_total_pago,

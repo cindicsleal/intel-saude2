@@ -5,8 +5,6 @@ detecção de layout novo). Rodar: python -m pytest -q tests
 """
 from __future__ import annotations
 
-import gzip
-import io
 import shutil
 import subprocess
 import sys
@@ -204,3 +202,38 @@ def test_tiss_meio_layout_pago_falha(repo, tmp_path):
     d = zipar(tmp_path, "d.zip", "d.csv", det)
     with pytest.raises(LayoutMudou):
         tiss.carregar_mes(tiss.conexao(tmp_path), tmp_path, "AMB", 2019, "AC", 1, str(c), str(d))
+
+
+def test_tiss_cubo_especialidade(repo, tmp_path):
+    cons = CONS + "E4;RS;431410;60 ou mais;F;P2;Médio;2;Cooperativa Médica;225121;;5.300,00;5.300,00;0,00\n"
+    det = DET + "E4;22;20104294;1;1;300,00;300,00\nE4;20;90000001;1;1;5.000,00;5.000,00\n"
+    c = zipar(tmp_path, "RS_202501_AMB_CONS.zip", "RS_202501_AMB_CONS.csv", cons)
+    d = zipar(tmp_path, "RS_202501_AMB_DET.zip", "RS_202501_AMB_DET.csv", det)
+    r = rodar(repo, "scripts/tiss.py", "cubo", "--ano", "2025", "--uf", "RS", "--meses", "1",
+              "--cons", str(c), "--det", str(d))
+    assert r.returncode == 0, r.stdout + r.stderr
+    import duckdb
+    esp = duckdb.sql(f"SELECT * FROM '{repo}/saida/tiss/amb/esp/ano=2025/RS_202501.parquet'").df()
+    onco = esp[esp.especialidade.str.startswith("oncologia: terapia")]
+    assert onco.vl_pago.sum() == 5300 and onco.eventos.max() == 1       # o medicamento vai com a quimioterapia
+    assert onco.loc[onco.natureza == "medicamentos", "vl_pago"].sum() == 5000
+    assert esp.loc[esp.especialidade == "outras", "vl_pago"].sum() == 1230
+
+
+def test_tiss_cubo_especialidade_so_informado(repo, tmp_path):
+    """Ano sem pago: o procedimento principal sai do maior valor INFORMADO e o cubo soma o informado
+    (com arg_max sobre vl_pago NULL, tudo cairia em 'outras')."""
+    gravar_depara(repo)
+    cons = CONS_2019 + "E4;P4;60 a 69;Feminino;120040;MÉDIO;22;Cooperativa Médica;120040;AC;2019-01;1;5;11;225121;;9;0\n"
+    det = DET_2019 + "E4;AC;2019-01;20104294;22;1;300,00;0;0;0\nE4;AC;2019-01;90000001;20;1;5.000,00;0;0;0\n"
+    c = zipar(tmp_path, "AC_201901_AMB_CONS.zip", "AC_201901_AMB_CONS.csv", cons)
+    d = zipar(tmp_path, "AC_201901_AMB_DET.zip", "AC_201901_AMB_DET.csv", det)
+    r = rodar(repo, "scripts/tiss.py", "cubo", "--ano", "2019", "--uf", "AC", "--meses", "1",
+              "--cons", str(c), "--det", str(d))
+    assert r.returncode == 0, r.stdout + r.stderr
+    import duckdb
+    esp = duckdb.sql(f"SELECT * FROM '{repo}/saida/tiss/amb/esp/ano=2019/AC_201901.parquet'").df()
+    assert esp.vl_pago.isna().all() and esp.qt_paga.isna().all()
+    onco = esp[esp.especialidade.str.startswith("oncologia: terapia")]
+    assert onco.vl_informado.sum() == 5300 and onco.eventos.max() == 1
+    assert esp.vl_informado.sum() == 950 + 5300

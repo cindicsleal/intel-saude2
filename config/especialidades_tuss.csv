@@ -1,0 +1,6 @@
+especialidade,codigos_tuss,cbo_consulta,verificado,observacao
+oncologia: terapia oncológica e quimioterapia,20104243;20104251;20104260;20104278;20104286;20104294;20104308,225121,sim,"códigos da TUSS 22 de terapia oncológica e quimioterapia sistêmica (tabelas de operadoras com descrição TUSS, conferidas em 15/12/2026); medicamentos do mesmo evento entram junto; CBO 225121 = oncologista clínico (conferir)"
+infusões: terapia imunobiológica,20104391;20104421,,sim,"terapia imunobiológica intravenosa e subcutânea, ambulatorial (TUSS 22)"
+oncologia: radioterapia,412,225151,nao,"prefixo 4.12 da CBHPM (radioterapia): CONFERIR na TUSS 22 antes de publicar"
+oftalmologia: cirurgias,303,225265,nao,"prefixo 3.03 da CBHPM (olhos): CONFERIR; CBO 225265 = oftalmologista"
+ortopedia: cirurgias,307,225270,nao,"prefixo 3.07 da CBHPM (sistema músculo-esquelético e articulações): CONFERIR; CBO 225270 = ortopedista e traumatologista"

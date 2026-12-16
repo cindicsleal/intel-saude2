@@ -1,0 +1,13 @@
+criterio,valor,explicacao
+corte_basico_percentil,0.40,"preço: até o percentil 40 do grupo de comparação = básico (regra deste sistema)"
+corte_premium_percentil,0.80,"preço: acima do percentil 80 = premium; entre os dois = intermediário"
+faixa_referencia_regex,29 a 33|29-33|29 A 33,"faixa etária usada para comparar preços (uma só, para tirar o efeito da idade)"
+pontos_acomodacao_individual,1,"atributos: internação em quarto individual (apartamento)"
+pontos_abrangencia_nacional,1,"atributos: abrangência nacional"
+pontos_abrangencia_estadual,0.5,"atributos: estadual ou grupo de estados"
+pontos_sem_fator_moderador,0.5,"atributos: sem coparticipação nem franquia"
+pontos_livre_escolha,1,"atributos: livre escolha de prestadores com reembolso, se a base trouxer"
+pontos_rede_ampla,1,"atributos: rede hospitalar acima do percentil de rede_ampla_percentil no grupo"
+rede_ampla_percentil,0.80,
+score_premium_min,3,"atributos: 3 pontos ou mais = premium"
+score_basico_max,1,"atributos: até 1 ponto = básico"

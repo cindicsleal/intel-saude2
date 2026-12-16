@@ -1,0 +1,132 @@
+# R32 — Planos básicos, intermediários e premium (ANS: produtos, rede hospitalar, valor comercial NTRP e beneficiários).
+# Todo dia 10: processa a competência de beneficiários e o semestre de preço que ainda não estão na release "planos",
+# reclassifica e refaz a evolução. 1ª carga à mão: rotina "carga" (junhos e dezembros desde 2021 e a última).
+name: planos
+
+on:
+  # rotina nova: liga quando o escopo for aprovado. Até lá, sem agendamento (só Run workflow à mão).
+  # Para ligar, volte com:
+  #   schedule:
+  #     - cron: "0 9 10 * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "novos (só o que falta) | carga (junho e dezembro desde 2021, mais a última competência)"
+        default: "novos"
+      competencias:
+        description: "opcional: AAAAMM separados por vírgula, no lugar da lista automática"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    outputs:
+      comps: ${{ steps.l.outputs.comps }}
+      sems: ${{ steps.l.outputs.sems }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - id: l
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/planos.py listar > lista.txt
+          SEMS=$(sed -n 1p lista.txt); COMPS=$(sed -n 2p lista.txt)
+          JA=$(gh release view planos --json assets -q '.assets[].name' 2>/dev/null || true)
+          python - "$SEMS" "$COMPS" "${{ inputs.modo || 'novos' }}" "${{ inputs.competencias }}" "$JA" <<'PY' >> $GITHUB_OUTPUT
+          import json, sys
+          sems, comps, modo, pedidas, ja = sys.argv[1].split(","), sys.argv[2].split(","), sys.argv[3], sys.argv[4], sys.argv[5]
+          if pedidas:
+              alvo = [c.strip() for c in pedidas.split(",") if c.strip()]
+          elif modo == "carga":
+              alvo = [c for c in comps if c[4:] in ("06", "12") and c >= "202106"] + [comps[-1]]
+          else:
+              alvo = [comps[-1]]
+          alvo = sorted({c for c in alvo if f"benef_{c}.parquet" not in ja or pedidas})
+          s = sorted({x for x in sems if x >= "202106" and f"precos_{x}.parquet" not in ja})
+          if modo != "carga":
+              s = s[-1:]
+          print("comps=" + json.dumps(alvo))
+          print("sems=" + json.dumps(s))
+          PY
+
+  beneficiarios:
+    needs: listar
+    if: needs.listar.outputs.comps != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: { fail-fast: false, max-parallel: 4, matrix: { comp: "${{ fromJson(needs.listar.outputs.comps) }}" } }
+    env:
+      MANIFESTO_PATH: saida/manifest_benef_${{ matrix.comp }}.csv
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python scripts/planos.py beneficiarios --competencia ${{ matrix.comp }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "benef-${{ matrix.comp }}", path: saida/, retention-days: 5 }
+
+  precos:
+    needs: listar
+    if: needs.listar.outputs.sems != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: { fail-fast: false, max-parallel: 4, matrix: { sem: "${{ fromJson(needs.listar.outputs.sems) }}" } }
+    env:
+      MANIFESTO_PATH: saida/manifest_precos_${{ matrix.sem }}.csv
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python scripts/planos.py precos --semestre ${{ matrix.sem }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "precos-${{ matrix.sem }}", path: saida/, retention-days: 5 }
+
+  classificar:
+    needs: [listar, beneficiarios, precos]
+    if: always() && needs.listar.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Trazer o que já está publicado e o que acabou de ser processado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p saida
+          gh release download planos -p "benef_*.parquet" -p "precos_*.parquet" -D saida 2>/dev/null || true
+      - uses: actions/download-artifact@v4
+        with: { path: saida/, merge-multiple: true }
+      - run: python scripts/planos.py produtos
+      - run: python scripts/planos.py rede
+      - run: python scripts/planos.py classificar
+      - run: python scripts/planos.py evolucao
+      - name: Publicar na release "planos"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view planos >/dev/null 2>&1 || gh release create planos --title "Planos básicos, intermediários e premium (ANS)" --notes "Ver README, rotina R32"
+          gh release upload planos saida/*.parquet --clobber
+      - name: Gravar resumos e trilha
+        run: |
+          mkdir -p manifest
+          cat saida/manifest_*.csv 2>/dev/null | awk 'NR==1 || !/^processado_em/' >> manifest/arquivos_planos.csv || true
+          git config user.name "rotina-intel-saude"
+          git config user.email "rotina@users.noreply.github.com"
+          git add dados manifest
+          git diff --cached --quiet || (git commit -m "planos: $(date -u +%Y-%m-%d)" && git push)
+      - name: Avisar se alguma competência ou semestre falhou
+        if: needs.beneficiarios.result == 'failure' || needs.precos.result == 'failure'
+        run: |
+          echo "Uma ou mais competências ou semestres falharam; a evolução publicada está incompleta."
+          exit 1
