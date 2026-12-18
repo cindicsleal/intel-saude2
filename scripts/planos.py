@@ -54,6 +54,9 @@ from common import (codificacao_arquivo, DADOS, PDA, RAIZ, LayoutMudou, abrir_cs
 SAIDA = RAIZ / "saida"
 RESUMO = DADOS / "planos"
 URL_PROD = PDA + "caracteristicas_produtos_saude_suplementar-008/pda-008-caracteristicas_produtos_saude_suplementar.csv"
+SIGLA_UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI",
+            "23": "CE", "24": "RN", "25": "PB", "26": "PE", "27": "AL", "28": "SE", "29": "BA", "31": "MG", "32": "ES",
+            "33": "RJ", "35": "SP", "41": "PR", "42": "SC", "43": "RS", "50": "MS", "51": "MT", "52": "GO", "53": "DF"}
 URL_NTRP = PDA + "valor_comercial_medio_por_municipio_NTRP-054/"
 URL_REDE = PDA + "produtos_e_prestadores_hospitalares/produtos_e_prestadores_hospitalares.zip"
 URL_ICB = PDA + "informacoes_consolidadas_de_beneficiarios-024/"
@@ -177,9 +180,11 @@ def modo_precos(semestre: str, local: Path | None) -> None:
     for b in pd.read_csv(fluxo, sep=sep, dtype=str, usecols=list(m.values()), chunksize=1_000_000, keep_default_na=False):
         b = b.rename(columns={v: k for k, v in m.items()})
         if "faixa" in b:
-            b = b[b["faixa"].str.contains(c["faixa_referencia_regex"], case=False, regex=True)]
+            cod = b["faixa"].str.strip().str.lstrip("0")  # layout real: só o código, de 1 a 10 (4 = 29 a 33 anos)
+            b = b[(cod == str(int(c["faixa_referencia_codigo"]))) |
+                  b["faixa"].str.contains(c["faixa_referencia_regex"], case=False, regex=True)]
         if "uf" not in b:  # município IBGE: 2 primeiros dígitos = UF
-            b["uf"] = b["municipio"].str[:2]
+            b["uf"] = b["municipio"].str[:2].map(SIGLA_UF)
         b["valor"] = numero_br(b["valor"])
         partes.append(b[["id_plano", "uf", "valor"]].dropna())
     v = pd.concat(partes)

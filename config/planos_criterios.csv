@@ -2,6 +2,7 @@ criterio,valor,explicacao
 corte_basico_percentil,0.40,"preço: até o percentil 40 do grupo de comparação = básico (regra deste sistema)"
 corte_premium_percentil,0.80,"preço: acima do percentil 80 = premium; entre os dois = intermediário"
 faixa_referencia_regex,29 a 33|29-33|29 A 33,"faixa etária usada para comparar preços (uma só, para tirar o efeito da idade)"
+faixa_referencia_codigo,4,"código da mesma faixa no arquivo da ANS (dicionário do conjunto 054: 04 = 29 a 33 anos)"
 pontos_acomodacao_individual,1,"atributos: internação em quarto individual (apartamento)"
 pontos_abrangencia_nacional,1,"atributos: abrangência nacional"
 pontos_abrangencia_estadual,0.5,"atributos: estadual ou grupo de estados"

@@ -50,9 +50,23 @@ FAMILIAS_SAUDE = ("2251", "2252", "2253", "2231", "2232", "2234", "2235", "2236"
                   "3222", "3242", "4221")
 
 
+# nomes da RAIS 2025 ("CBO 2002 Ocupação - Código") -> nomes dos anos anteriores
+NOVOS = {"cbo2002ocupacao": "cboocupacao2002", "indvinculoativo3112": "vinculoativo3112",
+         "vlremdezembronom": "vlremundezembronom", "sexo": "sexotrabalhador"}
+
+
 def _norm(c: str) -> str:
+    c = re.sub(r"\s+-\s+C[oó]digo\s*$", "", str(c), flags=re.I)
     t = unicodedata.normalize("NFKD", str(c)).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[^a-z0-9]", "", t)
+    t = re.sub(r"[^a-z0-9]", "", t)
+    return NOVOS.get(t, t)
+
+
+def _sep(arq: Path) -> str:
+    """Até 2024: ponto e vírgula, com vírgula decimal. 2025: vírgula, com ponto decimal."""
+    with open(arq, encoding="latin-1") as f:
+        linha = f.readline()
+    return ";" if linha.count(";") >= linha.count(",") else ","
 
 
 def _ftp(fn):
@@ -97,23 +111,26 @@ def texto(arq: Path, apagar: bool) -> Path:
 
 
 def leitor(arq: Path, obrig: list[str], opc: list[str]):
-    cab = pd.read_csv(arq, sep=";", nrows=0, encoding="latin-1").columns
+    sep = _sep(arq)
+    cab = pd.read_csv(arq, sep=sep, nrows=0, encoding="latin-1").columns
     mapa = {c: _norm(c) for c in cab}
     faltam = [c for c in obrig if c not in mapa.values()]
     if faltam:
         raise LayoutMudou(f"{arq.name}: faltam {faltam}; campos: {sorted(mapa.values())}")
     usar = [c for c, n in mapa.items() if n in obrig + opc]
-    return pd.read_csv(arq, sep=";", usecols=usar, dtype=str, encoding="latin-1", chunksize=1_000_000), mapa
+    return pd.read_csv(arq, sep=sep, usecols=usar, dtype=str, encoding="latin-1", chunksize=1_000_000), mapa
 
 
-def num(s: pd.Series) -> pd.Series:
+def num(s: pd.Series, ponto_decimal: bool = False) -> pd.Series:
+    if ponto_decimal:  # RAIS 2025: "1835.00"; tirar o ponto multiplicaria o salário por 100
+        return pd.to_numeric(s.astype(str).str.strip(), errors="coerce")
     return pd.to_numeric(s.astype(str).str.replace(".", "", regex=False).str.replace(",", ".", regex=False),
                          errors="coerce")
 
 
 def processar_vinc(arq: Path) -> pd.DataFrame:
     it, mapa = leitor(arq, OBRIG_VINC, OPC_VINC)
-    partes, n = [], 0
+    partes, n, ponto = [], 0, _sep(arq) == ","
     for df in it:
         df = df.rename(columns=mapa)
         n += len(df)
@@ -123,7 +140,7 @@ def processar_vinc(arq: Path) -> pd.DataFrame:
         if "indvinculoabandonado" in df:
             ativo &= df["indvinculoabandonado"].astype(str).str.strip() != "1"
         saude = cbo.str[:4].isin(FAMILIAS_SAUDE) | (cnae.str[:2] == "86")
-        remun, horas = num(df["vlremundezembronom"]), num(df["qtdhoracontr"])
+        remun, horas = num(df["vlremundezembronom"], ponto), num(df["qtdhoracontr"], ponto)
         sel = ativo & saude & (remun > 0) & (horas > 0)
         d = pd.DataFrame({"uf_cod": df.loc[sel, "municipio"].astype(str).str[:2],
                           "cd_municipio_6": df.loc[sel, "municipio"].astype(str).str[:6],
