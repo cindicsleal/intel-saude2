@@ -53,7 +53,8 @@ jobs:
 
   consolidar:
     needs: arquivo
-    if: always() && needs.arquivo.result != 'skipped'
+    # só com todos os arquivos: se um falhar (o FTP do MTE cai bastante), use Re-run failed jobs
+    if: needs.arquivo.result == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -76,11 +77,11 @@ jobs:
       - name: Gravar resumo e trilha
         run: |
           mkdir -p manifest
-          cat saida/manifest_rais_*.csv 2>/dev/null | awk 'NR==1 || !/^processado_em/' >> manifest/arquivos_rais.csv || true
+          cat saida/manifest_rais_*.csv 2>/dev/null | awk -v n="$([ -s manifest/arquivos_rais.csv ] && echo 1 || echo 0)" '(NR==1 && n==0) || !/^processado_em/' >> manifest/arquivos_rais.csv || true
           git config user.name "rotina-intel-saude"
           git config user.email "rotina@users.noreply.github.com"
           git add dados manifest
-          git diff --cached --quiet || (git commit -m "rais: ${{ inputs.ano }}" && (git push || (git pull --rebase && git push) || (git pull --rebase && git push)))
+          git diff --cached --quiet || (git commit -m "rais: ${{ inputs.ano }}" && (git push || (git pull --rebase -X theirs && git push) || (git pull --rebase -X theirs && git push)))
       - name: Avisar se algum arquivo falhou
         if: needs.arquivo.result == 'failure'
         run: |

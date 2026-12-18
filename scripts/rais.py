@@ -70,14 +70,14 @@ def _sep(arq: Path) -> str:
 
 
 def _ftp(fn):
-    for tentativa in range(3):
+    for tentativa in range(8):
         try:
             with ftplib.FTP(FTP_HOST, timeout=600, encoding="latin-1") as f:
                 f.login()
                 return fn(f)
         except ftplib.all_errors as e:
             log(f"FTP do MTE: falha ({e}); nova tentativa")
-            time.sleep(30 * (tentativa + 1))
+            time.sleep(min(30 * (tentativa + 1), 120))
     raise RuntimeError("FTP do MTE indisponível (ftp.mtps.gov.br)")
 
 
