@@ -1,22 +1,22 @@
 contratacao_grupo,tier,inicio,fim,benef_inicio,benef_fim,variacao_pct,crescimento_anual_pct,variacao_absoluta
-coletivo empresarial,ambulatorial,202106,202312,833602,866801,4.0,1.6,33199
-coletivo empresarial,básico,202106,202312,17017910,18725287,10.0,3.9,1707377
-coletivo empresarial,intermediário,202106,202312,7959886,8668704,8.9,3.5,708818
-coletivo empresarial,premium,202106,202312,7337148,7826190,6.7,2.6,489042
-coletivo empresarial,sem correspondência,202106,202312,108795,83835,-22.9,-9.9,-24960
-coletivo por adesão,ambulatorial,202106,202312,212260,275894,30.0,11.1,63634
-coletivo por adesão,básico,202106,202312,2717354,2790529,2.7,1.1,73175
-coletivo por adesão,intermediário,202106,202312,2362950,2184012,-7.6,-3.1,-178938
-coletivo por adesão,premium,202106,202312,668075,578152,-13.5,-5.6,-89923
-coletivo por adesão,sem correspondência,202106,202312,365592,406515,11.2,4.3,40923
-individual ou familiar,ambulatorial,202106,202312,410808,387922,-5.6,-2.3,-22886
-individual ou familiar,básico,202106,202312,5580419,5714404,2.4,1.0,133985
-individual ou familiar,intermediário,202106,202312,2644650,2417931,-8.6,-3.5,-226719
-individual ou familiar,premium,202106,202312,300768,260158,-13.5,-5.6,-40610
-individual ou familiar,sem correspondência,202106,202312,9589,6956,-27.5,-12.1,-2633
-outros,sem correspondência,202106,202312,37850,25429,-32.8,-14.7,-12421
-todas,ambulatorial,202106,202312,1456670,1530617,5.1,2.0,73947
-todas,básico,202106,202312,25315683,27230220,7.6,3.0,1914537
-todas,intermediário,202106,202312,12967486,13270647,2.3,0.9,303161
-todas,premium,202106,202312,8305991,8664500,4.3,1.7,358509
-todas,sem correspondência,202106,202312,521826,522735,0.2,0.1,909
+coletivo empresarial,ambulatorial,202106,202610,833602,919555,10.3,1.9,85953
+coletivo empresarial,básico,202106,202610,16981942,21008408,23.7,4.1,4026466
+coletivo empresarial,intermediário,202106,202610,11142458,12656131,13.6,2.4,1513673
+coletivo empresarial,premium,202106,202610,4190544,4438040,5.9,1.1,247496
+coletivo empresarial,sem correspondência,202106,202610,108795,93085,-14.4,-2.9,-15710
+coletivo por adesão,ambulatorial,202106,202610,212260,200445,-5.6,-1.1,-11815
+coletivo por adesão,básico,202106,202610,2936897,2690479,-8.4,-1.6,-246418
+coletivo por adesão,intermediário,202106,202610,2175479,2005296,-7.8,-1.5,-170183
+coletivo por adesão,premium,202106,202610,636003,450248,-29.2,-6.3,-185755
+coletivo por adesão,sem correspondência,202106,202610,365592,465440,27.3,4.6,99848
+individual ou familiar,ambulatorial,202106,202610,410808,289834,-29.4,-6.3,-120974
+individual ou familiar,básico,202106,202610,4627892,4897940,5.8,1.1,270048
+individual ou familiar,intermediário,202106,202610,3401705,2694399,-20.8,-4.3,-707306
+individual ou familiar,premium,202106,202610,496240,381715,-23.1,-4.8,-114525
+individual ou familiar,sem correspondência,202106,202610,9589,10774,12.4,2.2,1185
+outros,sem correspondência,202106,202610,37850,22193,-41.4,-9.5,-15657
+todas,ambulatorial,202106,202610,1456670,1409834,-3.2,-0.6,-46836
+todas,básico,202106,202610,24546731,28596827,16.5,2.9,4050096
+todas,intermediário,202106,202610,16719642,17355826,3.8,0.7,636184
+todas,premium,202106,202610,5322787,5270003,-1.0,-0.2,-52784
+todas,sem correspondência,202106,202610,521826,591492,13.4,2.4,69666

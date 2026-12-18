@@ -1,97 +1,193 @@
 competencia,contratacao_grupo,tier,beneficiarios,participacao_pct
 202106,coletivo empresarial,ambulatorial,833602,2.5
-202106,coletivo empresarial,básico,17017910,51.2
-202106,coletivo empresarial,intermediário,7959886,23.9
-202106,coletivo empresarial,premium,7337148,22.1
+202106,coletivo empresarial,básico,16981942,51.1
+202106,coletivo empresarial,intermediário,11142458,33.5
+202106,coletivo empresarial,premium,4190544,12.6
 202106,coletivo empresarial,sem correspondência,108795,0.3
 202106,coletivo por adesão,ambulatorial,212260,3.4
-202106,coletivo por adesão,básico,2717354,43.0
-202106,coletivo por adesão,intermediário,2362950,37.4
-202106,coletivo por adesão,premium,668075,10.6
+202106,coletivo por adesão,básico,2936897,46.4
+202106,coletivo por adesão,intermediário,2175479,34.4
+202106,coletivo por adesão,premium,636003,10.1
 202106,coletivo por adesão,sem correspondência,365592,5.8
 202106,individual ou familiar,ambulatorial,410808,4.6
-202106,individual ou familiar,básico,5580419,62.4
-202106,individual ou familiar,intermediário,2644650,29.6
-202106,individual ou familiar,premium,300768,3.4
+202106,individual ou familiar,básico,4627892,51.7
+202106,individual ou familiar,intermediário,3401705,38.0
+202106,individual ou familiar,premium,496240,5.5
 202106,individual ou familiar,sem correspondência,9589,0.1
 202106,outros,sem correspondência,37850,100.0
 202112,coletivo empresarial,ambulatorial,842930,2.5
-202112,coletivo empresarial,básico,17436757,51.3
-202112,coletivo empresarial,intermediário,8134589,23.9
-202112,coletivo empresarial,premium,7463903,22.0
+202112,coletivo empresarial,básico,17436627,51.3
+202112,coletivo empresarial,intermediário,11646206,34.3
+202112,coletivo empresarial,premium,3952416,11.6
 202112,coletivo empresarial,sem correspondência,100726,0.3
 202112,coletivo por adesão,ambulatorial,217085,3.4
-202112,coletivo por adesão,básico,2792081,43.9
-202112,coletivo por adesão,intermediário,2330700,36.6
-202112,coletivo por adesão,premium,653869,10.3
+202112,coletivo por adesão,básico,2997389,47.1
+202112,coletivo por adesão,intermediário,2187445,34.4
+202112,coletivo por adesão,premium,591816,9.3
 202112,coletivo por adesão,sem correspondência,369908,5.8
 202112,individual ou familiar,ambulatorial,413532,4.7
-202112,individual ou familiar,básico,5570905,62.7
-202112,individual ou familiar,intermediário,2598630,29.3
-202112,individual ou familiar,premium,290180,3.3
+202112,individual ou familiar,básico,4677608,52.7
+202112,individual ou familiar,intermediário,3295524,37.1
+202112,individual ou familiar,premium,486583,5.5
 202112,individual ou familiar,sem correspondência,8995,0.1
 202112,outros,sem correspondência,32993,100.0
 202206,coletivo empresarial,ambulatorial,875381,2.5
-202206,coletivo empresarial,básico,17742801,51.3
-202206,coletivo empresarial,intermediário,8260640,23.9
-202206,coletivo empresarial,premium,7631441,22.1
+202206,coletivo empresarial,básico,17697019,51.1
+202206,coletivo empresarial,intermediário,11812083,34.1
+202206,coletivo empresarial,premium,4125780,11.9
 202206,coletivo empresarial,sem correspondência,94497,0.3
 202206,coletivo por adesão,ambulatorial,213210,3.4
-202206,coletivo por adesão,básico,2806086,44.2
-202206,coletivo por adesão,intermediário,2312435,36.4
-202206,coletivo por adesão,premium,640676,10.1
+202206,coletivo por adesão,básico,3025451,47.7
+202206,coletivo por adesão,intermediário,2155721,34.0
+202206,coletivo por adesão,premium,578025,9.1
 202206,coletivo por adesão,sem correspondência,374329,5.9
 202206,individual ou familiar,ambulatorial,431295,4.8
-202206,individual ou familiar,básico,5680952,63.4
-202206,individual ou familiar,intermediário,2559056,28.6
-202206,individual ou familiar,premium,281230,3.1
+202206,individual ou familiar,básico,4746412,53.0
+202206,individual ou familiar,intermediário,3282545,36.6
+202206,individual ou familiar,premium,492281,5.5
 202206,individual ou familiar,sem correspondência,7919,0.1
 202206,outros,sem correspondência,29581,100.0
 202212,coletivo empresarial,ambulatorial,862969,2.4
-202212,coletivo empresarial,básico,18042455,51.2
-202212,coletivo empresarial,intermediário,8402574,23.8
-202212,coletivo empresarial,premium,7843451,22.3
+202212,coletivo empresarial,básico,18087945,51.3
+202212,coletivo empresarial,intermediário,11782956,33.4
+202212,coletivo empresarial,premium,4417579,12.5
 202212,coletivo empresarial,sem correspondência,88965,0.3
 202212,coletivo por adesão,ambulatorial,207038,3.3
-202212,coletivo por adesão,básico,2789758,44.2
-202212,coletivo por adesão,intermediário,2281466,36.2
-202212,coletivo por adesão,premium,646404,10.2
+202212,coletivo por adesão,básico,3103497,49.2
+202212,coletivo por adesão,intermediário,2063613,32.7
+202212,coletivo por adesão,premium,550518,8.7
 202212,coletivo por adesão,sem correspondência,383463,6.1
 202212,individual ou familiar,ambulatorial,435905,4.9
-202212,individual ou familiar,básico,5698902,63.8
-202212,individual ou familiar,intermediário,2511444,28.1
-202212,individual ou familiar,premium,274001,3.1
+202212,individual ou familiar,básico,4737759,53.1
+202212,individual ou familiar,intermediário,3309234,37.1
+202212,individual ou familiar,premium,437354,4.9
 202212,individual ou familiar,sem correspondência,6736,0.1
 202212,outros,sem correspondência,28392,100.0
 202306,coletivo empresarial,ambulatorial,858624,2.4
-202306,coletivo empresarial,básico,18331867,51.4
-202306,coletivo empresarial,intermediário,8529634,23.9
-202306,coletivo empresarial,premium,7856861,22.0
+202306,coletivo empresarial,básico,19073002,53.5
+202306,coletivo empresarial,intermediário,11557737,32.4
+202306,coletivo empresarial,premium,4087623,11.5
 202306,coletivo empresarial,sem correspondência,86905,0.2
 202306,coletivo por adesão,ambulatorial,205546,3.3
-202306,coletivo por adesão,básico,2737681,44.3
-202306,coletivo por adesão,intermediário,2223153,36.0
-202306,coletivo por adesão,premium,614546,10.0
+202306,coletivo por adesão,básico,2946536,47.7
+202306,coletivo por adesão,intermediário,2057523,33.3
+202306,coletivo por adesão,premium,571321,9.3
 202306,coletivo por adesão,sem correspondência,392759,6.4
 202306,individual ou familiar,ambulatorial,416743,4.7
-202306,individual ou familiar,básico,5703390,64.4
-202306,individual ou familiar,intermediário,2466014,27.8
-202306,individual ou familiar,premium,266885,3.0
+202306,individual ou familiar,básico,4753369,53.7
+202306,individual ou familiar,intermediário,3251318,36.7
+202306,individual ou familiar,premium,431602,4.9
 202306,individual ou familiar,sem correspondência,6711,0.1
 202306,outros,sem correspondência,26296,100.0
 202312,coletivo empresarial,ambulatorial,866801,2.4
-202312,coletivo empresarial,básico,18725287,51.8
-202312,coletivo empresarial,intermediário,8668704,24.0
-202312,coletivo empresarial,premium,7826190,21.6
+202312,coletivo empresarial,básico,19714079,54.5
+202312,coletivo empresarial,intermediário,11121437,30.7
+202312,coletivo empresarial,premium,4384665,12.1
 202312,coletivo empresarial,sem correspondência,83835,0.2
 202312,coletivo por adesão,ambulatorial,275894,4.4
-202312,coletivo por adesão,básico,2790529,44.8
-202312,coletivo por adesão,intermediário,2184012,35.0
-202312,coletivo por adesão,premium,578152,9.3
+202312,coletivo por adesão,básico,2874467,46.1
+202312,coletivo por adesão,intermediário,2101455,33.7
+202312,coletivo por adesão,premium,576771,9.3
 202312,coletivo por adesão,sem correspondência,406515,6.5
 202312,individual ou familiar,ambulatorial,387922,4.4
-202312,individual ou familiar,básico,5714404,65.0
-202312,individual ou familiar,intermediário,2417931,27.5
-202312,individual ou familiar,premium,260158,3.0
+202312,individual ou familiar,básico,4767484,54.3
+202312,individual ou familiar,intermediário,3192313,36.3
+202312,individual ou familiar,premium,432696,4.9
 202312,individual ou familiar,sem correspondência,6956,0.1
 202312,outros,sem correspondência,25429,100.0
+202406,coletivo empresarial,ambulatorial,860730,2.4
+202406,coletivo empresarial,básico,20462100,55.9
+202406,coletivo empresarial,intermediário,10789523,29.5
+202406,coletivo empresarial,premium,4420455,12.1
+202406,coletivo empresarial,sem correspondência,79593,0.2
+202406,coletivo por adesão,ambulatorial,206081,3.5
+202406,coletivo por adesão,básico,2690425,45.3
+202406,coletivo por adesão,intermediário,2077635,35.0
+202406,coletivo por adesão,premium,545461,9.2
+202406,coletivo por adesão,sem correspondência,420495,7.1
+202406,individual ou familiar,ambulatorial,368403,4.2
+202406,individual ou familiar,básico,4957772,56.4
+202406,individual ou familiar,intermediário,3068267,34.9
+202406,individual ou familiar,premium,383263,4.4
+202406,individual ou familiar,sem correspondência,7589,0.1
+202406,outros,sem correspondência,25614,100.0
+202412,coletivo empresarial,ambulatorial,880851,2.4
+202412,coletivo empresarial,básico,21227590,56.9
+202412,coletivo empresarial,intermediário,10867827,29.1
+202412,coletivo empresarial,premium,4241498,11.4
+202412,coletivo empresarial,sem correspondência,83294,0.2
+202412,coletivo por adesão,ambulatorial,199134,3.4
+202412,coletivo por adesão,básico,2651752,45.3
+202412,coletivo por adesão,intermediário,2064179,35.2
+202412,coletivo por adesão,premium,506342,8.6
+202412,coletivo por adesão,sem correspondência,434996,7.4
+202412,individual ou familiar,ambulatorial,356156,4.1
+202412,individual ou familiar,básico,5092462,58.5
+202412,individual ou familiar,intermediário,2921536,33.5
+202412,individual ou familiar,premium,331760,3.8
+202412,individual ou familiar,sem correspondência,8478,0.1
+202412,outros,sem correspondência,24116,100.0
+202506,coletivo empresarial,ambulatorial,921835,2.4
+202506,coletivo empresarial,básico,20895424,55.2
+202506,coletivo empresarial,intermediário,11695856,30.9
+202506,coletivo empresarial,premium,4220958,11.2
+202506,coletivo empresarial,sem correspondência,89070,0.2
+202506,coletivo por adesão,ambulatorial,201489,3.5
+202506,coletivo por adesão,básico,2657067,45.6
+202506,coletivo por adesão,intermediário,2029945,34.8
+202506,coletivo por adesão,premium,495151,8.5
+202506,coletivo por adesão,sem correspondência,443757,7.6
+202506,individual ou familiar,ambulatorial,328974,3.8
+202506,individual ou familiar,básico,5116731,59.5
+202506,individual ou familiar,intermediário,2805101,32.6
+202506,individual ou familiar,premium,339075,3.9
+202506,individual ou familiar,sem correspondência,9184,0.1
+202506,outros,sem correspondência,23762,100.0
+202512,coletivo empresarial,ambulatorial,927500,2.4
+202512,coletivo empresarial,básico,20482394,53.3
+202512,coletivo empresarial,intermediário,12324160,32.1
+202512,coletivo empresarial,premium,4595542,12.0
+202512,coletivo empresarial,sem correspondência,94171,0.2
+202512,coletivo por adesão,ambulatorial,199828,3.4
+202512,coletivo por adesão,básico,2685909,46.1
+202512,coletivo por adesão,intermediário,2033804,34.9
+202512,coletivo por adesão,premium,455356,7.8
+202512,coletivo por adesão,sem correspondência,454384,7.8
+202512,individual ou familiar,ambulatorial,316533,3.7
+202512,individual ou familiar,básico,5148127,60.5
+202512,individual ou familiar,intermediário,2667564,31.3
+202512,individual ou familiar,premium,371223,4.4
+202512,individual ou familiar,sem correspondência,9889,0.1
+202512,outros,sem correspondência,23266,100.0
+202606,coletivo empresarial,ambulatorial,931338,2.4
+202606,coletivo empresarial,básico,20744064,53.6
+202606,coletivo empresarial,intermediário,12500206,32.3
+202606,coletivo empresarial,premium,4454324,11.5
+202606,coletivo empresarial,sem correspondência,94643,0.2
+202606,coletivo por adesão,ambulatorial,199055,3.4
+202606,coletivo por adesão,básico,2695224,46.3
+202606,coletivo por adesão,intermediário,2011302,34.6
+202606,coletivo por adesão,premium,449465,7.7
+202606,coletivo por adesão,sem correspondência,461012,7.9
+202606,individual ou familiar,ambulatorial,307671,3.6
+202606,individual ou familiar,básico,5002358,59.3
+202606,individual ou familiar,intermediário,2741625,32.5
+202606,individual ou familiar,premium,368808,4.4
+202606,individual ou familiar,sem correspondência,10528,0.1
+202606,outros,sem correspondência,22569,100.0
+202610,coletivo empresarial,ambulatorial,919555,2.4
+202610,coletivo empresarial,básico,21008408,53.7
+202610,coletivo empresarial,intermediário,12656131,32.4
+202610,coletivo empresarial,premium,4438040,11.3
+202610,coletivo empresarial,sem correspondência,93085,0.2
+202610,coletivo por adesão,ambulatorial,200445,3.4
+202610,coletivo por adesão,básico,2690479,46.3
+202610,coletivo por adesão,intermediário,2005296,34.5
+202610,coletivo por adesão,premium,450248,7.7
+202610,coletivo por adesão,sem correspondência,465440,8.0
+202610,individual ou familiar,ambulatorial,289834,3.5
+202610,individual ou familiar,básico,4897940,59.2
+202610,individual ou familiar,intermediário,2694399,32.6
+202610,individual ou familiar,premium,381715,4.6
+202610,individual ou familiar,sem correspondência,10774,0.1
+202610,outros,sem correspondência,22193,100.0
