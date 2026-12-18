@@ -1,0 +1,2343 @@
+ano_registro,segmentacao,contratacao,acomodacao,abrangencia,planos_registrados
+1998.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,18
+1998.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,6
+1998.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,38
+1998.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,24
+1998.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,12
+1998.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,13
+1998.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,5
+1998.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,18
+1998.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,8
+1998.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,11
+1998.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,43
+1998.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de estados,10
+1998.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,109
+1998.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,21
+1998.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,52
+1998.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Outras,30
+1998.0,Ambulatorial,Não Identificado,Não se Aplica,Estadual,35
+1998.0,Ambulatorial,Não Identificado,Não se Aplica,Grupo de estados,6
+1998.0,Ambulatorial,Não Identificado,Não se Aplica,Grupo de municípios,34
+1998.0,Ambulatorial,Não Identificado,Não se Aplica,Municipal,3
+1998.0,Ambulatorial,Não Identificado,Não se Aplica,Nacional,3
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,16
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,8
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,87
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,37
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,47
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,22
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,10
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,73
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,9
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,58
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,34
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,19
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,112
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,45
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,16
+1998.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Outras,22
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,10
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,2
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,21
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,11
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,32
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,9
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,7
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,10
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,7
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,29
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,42
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,33
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,99
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,19
+1998.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,23
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,5
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,6
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,119
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,31
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,77
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,6
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,8
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,119
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,17
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,92
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,76
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,24
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,273
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,29
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,96
+1998.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Outras,78
+1998.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Estadual,99
+1998.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Grupo de estados,28
+1998.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Grupo de municípios,104
+1998.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Municipal,18
+1998.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Nacional,22
+1998.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,10
+1998.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,31
+1998.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,66
+1998.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,13
+1998.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,36
+1998.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,1
+1998.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,20
+1998.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,43
+1998.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,7
+1998.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,28
+1998.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,21
+1998.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,14
+1998.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,66
+1998.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,16
+1998.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,10
+1998.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Estadual,5
+1998.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Grupo de estados,39
+1998.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Grupo de municípios,84
+1998.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Municipal,11
+1998.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Nacional,4
+1998.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,8
+1998.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,9
+1998.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,3
+1998.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,4
+1998.0,Hospitalar,Coletivo empresarial,Individual,Estadual,8
+1998.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,1
+1998.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,3
+1998.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+1998.0,Hospitalar,Coletivo empresarial,Individual,Nacional,9
+1998.0,Hospitalar,Coletivo empresarial,Não Informado,Estadual,33
+1998.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,10
+1998.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,53
+1998.0,Hospitalar,Coletivo empresarial,Não Informado,Municipal,36
+1998.0,Hospitalar,Coletivo empresarial,Não Informado,Nacional,4
+1998.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,2
+1998.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,1
+1998.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,3
+1998.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,2
+1998.0,Hospitalar,Coletivo por adesão,Individual,Municipal,1
+1998.0,Hospitalar,Coletivo por adesão,Individual,Nacional,11
+1998.0,Hospitalar,Coletivo por adesão,Não Informado,Estadual,23
+1998.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,9
+1998.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,29
+1998.0,Hospitalar,Coletivo por adesão,Não Informado,Municipal,24
+1998.0,Hospitalar,Coletivo por adesão,Não Informado,Nacional,4
+1998.0,Hospitalar,Individual ou Familiar,Coletiva,Estadual,10
+1998.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,8
+1998.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,15
+1998.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,5
+1998.0,Hospitalar,Individual ou Familiar,Individual,Estadual,10
+1998.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,10
+1998.0,Hospitalar,Individual ou Familiar,Individual,Municipal,14
+1998.0,Hospitalar,Individual ou Familiar,Individual,Nacional,16
+1998.0,Hospitalar,Individual ou Familiar,Não Informado,Estadual,27
+1998.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,19
+1998.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,212
+1998.0,Hospitalar,Individual ou Familiar,Não Informado,Municipal,39
+1998.0,Hospitalar,Individual ou Familiar,Não Informado,Nacional,63
+1998.0,Hospitalar,Individual ou Familiar,Não Informado,Outras,60
+1998.0,Hospitalar,Não Identificado,Não Informado,Estadual,19
+1998.0,Hospitalar,Não Identificado,Não Informado,Grupo de estados,27
+1998.0,Hospitalar,Não Identificado,Não Informado,Grupo de municípios,23
+1998.0,Hospitalar,Não Identificado,Não Informado,Municipal,7
+1998.0,Hospitalar,Não Identificado,Não Informado,Nacional,3
+1999.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,166
+1999.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,21
+1999.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,535
+1999.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,119
+1999.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,80
+1999.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Outras,36
+1999.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,93
+1999.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,8
+1999.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,340
+1999.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,137
+1999.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,41
+1999.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Outras,2
+1999.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,202
+1999.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de estados,33
+1999.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,894
+1999.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,251
+1999.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,83
+1999.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Outras,14
+1999.0,Ambulatorial,Não Identificado,Não se Aplica,Estadual,105
+1999.0,Ambulatorial,Não Identificado,Não se Aplica,Grupo de estados,32
+1999.0,Ambulatorial,Não Identificado,Não se Aplica,Grupo de municípios,569
+1999.0,Ambulatorial,Não Identificado,Não se Aplica,Municipal,185
+1999.0,Ambulatorial,Não Identificado,Não se Aplica,Nacional,44
+1999.0,Ambulatorial,Não Identificado,Não se Aplica,Outras,16
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,169
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,51
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,1329
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,195
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,330
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,144
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,78
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,881
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,112
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,477
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,615
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,91
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,2058
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,294
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,678
+1999.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Outras,572
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,74
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,20
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,545
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,76
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,125
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,71
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,20
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,363
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,44
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,173
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,487
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,69
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,1837
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,345
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,321
+1999.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Outras,72
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,210
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,85
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,1592
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,274
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,396
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,174
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,67
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,1313
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,207
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,474
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,725
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,109
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,3055
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,469
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,739
+1999.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Outras,606
+1999.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Estadual,479
+1999.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Grupo de estados,99
+1999.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Grupo de municípios,2822
+1999.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Municipal,537
+1999.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Nacional,407
+1999.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Outras,67
+1999.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,149
+1999.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,119
+1999.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,592
+1999.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,96
+1999.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,789
+1999.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Outras,4
+1999.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,61
+1999.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,78
+1999.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,325
+1999.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,35
+1999.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,208
+1999.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Outras,1
+1999.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,248
+1999.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,83
+1999.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,895
+1999.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,244
+1999.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,151
+1999.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Outras,1
+1999.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Estadual,139
+1999.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Grupo de estados,102
+1999.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Grupo de municípios,651
+1999.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Municipal,173
+1999.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Nacional,206
+1999.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Outras,9
+1999.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,14
+1999.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,7
+1999.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,75
+1999.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,21
+1999.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,10
+1999.0,Hospitalar,Coletivo empresarial,Individual,Estadual,12
+1999.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,1
+1999.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,56
+1999.0,Hospitalar,Coletivo empresarial,Individual,Municipal,8
+1999.0,Hospitalar,Coletivo empresarial,Individual,Nacional,24
+1999.0,Hospitalar,Coletivo empresarial,Não Informado,Estadual,363
+1999.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,13
+1999.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,821
+1999.0,Hospitalar,Coletivo empresarial,Não Informado,Municipal,189
+1999.0,Hospitalar,Coletivo empresarial,Não Informado,Nacional,360
+1999.0,Hospitalar,Coletivo empresarial,Não Informado,Outras,62
+1999.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,6
+1999.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,1
+1999.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,31
+1999.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,3
+1999.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,6
+1999.0,Hospitalar,Coletivo por adesão,Individual,Estadual,5
+1999.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,28
+1999.0,Hospitalar,Coletivo por adesão,Individual,Municipal,2
+1999.0,Hospitalar,Coletivo por adesão,Individual,Nacional,20
+1999.0,Hospitalar,Coletivo por adesão,Não Informado,Estadual,256
+1999.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,6
+1999.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,324
+1999.0,Hospitalar,Coletivo por adesão,Não Informado,Municipal,202
+1999.0,Hospitalar,Coletivo por adesão,Não Informado,Nacional,50
+1999.0,Hospitalar,Coletivo por adesão,Não Informado,Outras,4
+1999.0,Hospitalar,Individual ou Familiar,Coletiva,Estadual,31
+1999.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,18
+1999.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,128
+1999.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,48
+1999.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,31
+1999.0,Hospitalar,Individual ou Familiar,Individual,Estadual,34
+1999.0,Hospitalar,Individual ou Familiar,Individual,Grupo de estados,16
+1999.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,147
+1999.0,Hospitalar,Individual ou Familiar,Individual,Municipal,47
+1999.0,Hospitalar,Individual ou Familiar,Individual,Nacional,48
+1999.0,Hospitalar,Individual ou Familiar,Não Informado,Estadual,462
+1999.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,16
+1999.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,834
+1999.0,Hospitalar,Individual ou Familiar,Não Informado,Municipal,240
+1999.0,Hospitalar,Individual ou Familiar,Não Informado,Nacional,247
+1999.0,Hospitalar,Individual ou Familiar,Não Informado,Outras,485
+1999.0,Hospitalar,Não Identificado,Não Informado,Estadual,156
+1999.0,Hospitalar,Não Identificado,Não Informado,Grupo de estados,61
+1999.0,Hospitalar,Não Identificado,Não Informado,Grupo de municípios,663
+1999.0,Hospitalar,Não Identificado,Não Informado,Municipal,210
+1999.0,Hospitalar,Não Identificado,Não Informado,Nacional,212
+1999.0,Hospitalar,Não Identificado,Não Informado,Outras,48
+2000.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,17
+2000.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,2
+2000.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,80
+2000.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,12
+2000.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,11
+2000.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,4
+2000.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,3
+2000.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,30
+2000.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,2
+2000.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,7
+2000.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,11
+2000.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,88
+2000.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,21
+2000.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,8
+2000.0,Ambulatorial,Não Identificado,Não se Aplica,Estadual,6
+2000.0,Ambulatorial,Não Identificado,Não se Aplica,Grupo de municípios,13
+2000.0,Ambulatorial,Não Identificado,Não se Aplica,Municipal,2
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,31
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,255
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,37
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,101
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,31
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,3
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,233
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,8
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,152
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,123
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,27
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,447
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,45
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,935
+2000.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Outras,13
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,26
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,2
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,118
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,10
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,26
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,29
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,2
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,114
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,4
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,37
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,96
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,23
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,347
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,39
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,78
+2000.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Outras,3
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,41
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,198
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,44
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,65
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,37
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,3
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,136
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,29
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,80
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,118
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,6
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,300
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,146
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,138
+2000.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Outras,7
+2000.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Estadual,86
+2000.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Grupo de estados,8
+2000.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Grupo de municípios,57
+2000.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Municipal,13
+2000.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Nacional,203
+2000.0,Ambulatorial + Hospitalar,Não Identificado,Não Informado,Outras,2
+2000.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,30
+2000.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,7
+2000.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,131
+2000.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,28
+2000.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,67
+2000.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Outras,3
+2000.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,30
+2000.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,5
+2000.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,94
+2000.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,11
+2000.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,10
+2000.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,67
+2000.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,6
+2000.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,203
+2000.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,73
+2000.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,18
+2000.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Estadual,5
+2000.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Grupo de estados,13
+2000.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Grupo de municípios,29
+2000.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Municipal,7
+2000.0,Exclusivamente Odontológico,Não Identificado,Não se Aplica,Nacional,1
+2000.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,4
+2000.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,2
+2000.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,8
+2000.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,3
+2000.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,12
+2000.0,Hospitalar,Coletivo empresarial,Individual,Estadual,4
+2000.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,2
+2000.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,26
+2000.0,Hospitalar,Coletivo empresarial,Individual,Nacional,23
+2000.0,Hospitalar,Coletivo empresarial,Não Informado,Estadual,76
+2000.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,19
+2000.0,Hospitalar,Coletivo empresarial,Não Informado,Municipal,3
+2000.0,Hospitalar,Coletivo empresarial,Não Informado,Nacional,657
+2000.0,Hospitalar,Coletivo empresarial,Não Informado,Outras,4
+2000.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,3
+2000.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,4
+2000.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,1
+2000.0,Hospitalar,Coletivo por adesão,Individual,Estadual,4
+2000.0,Hospitalar,Coletivo por adesão,Individual,Nacional,1
+2000.0,Hospitalar,Coletivo por adesão,Não Informado,Estadual,79
+2000.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,4
+2000.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,18
+2000.0,Hospitalar,Coletivo por adesão,Não Informado,Municipal,2
+2000.0,Hospitalar,Coletivo por adesão,Não Informado,Nacional,43
+2000.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,16
+2000.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,7
+2000.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,12
+2000.0,Hospitalar,Individual ou Familiar,Individual,Estadual,3
+2000.0,Hospitalar,Individual ou Familiar,Individual,Grupo de estados,1
+2000.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,37
+2000.0,Hospitalar,Individual ou Familiar,Individual,Municipal,5
+2000.0,Hospitalar,Individual ou Familiar,Individual,Nacional,23
+2000.0,Hospitalar,Individual ou Familiar,Não Informado,Estadual,94
+2000.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,1
+2000.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,28
+2000.0,Hospitalar,Individual ou Familiar,Não Informado,Municipal,68
+2000.0,Hospitalar,Individual ou Familiar,Não Informado,Nacional,57
+2000.0,Hospitalar,Individual ou Familiar,Não Informado,Outras,4
+2000.0,Hospitalar,Não Identificado,Não Informado,Estadual,76
+2000.0,Hospitalar,Não Identificado,Não Informado,Grupo de municípios,20
+2001.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,43
+2001.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,4
+2001.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,46
+2001.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,10
+2001.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,12
+2001.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,43
+2001.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,25
+2001.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,9
+2001.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,4
+2001.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,48
+2001.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,53
+2001.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,14
+2001.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,1
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,75
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,7
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,185
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,27
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,95
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,71
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,3
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,148
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,6
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,141
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,12
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,1
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,89
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,24
+2001.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,29
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,53
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,1
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,86
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,4
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,69
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,53
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,7
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,63
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,2
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,96
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,9
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,6
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,53
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,26
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,4
+2001.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Outras,2
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,65
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,5
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,199
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,35
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,77
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,66
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,3
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,163
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,18
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,106
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,13
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,6
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,109
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,45
+2001.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,13
+2001.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,10
+2001.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,6
+2001.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,76
+2001.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,16
+2001.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,45
+2001.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,7
+2001.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,1
+2001.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,17
+2001.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,9
+2001.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,8
+2001.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,17
+2001.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,7
+2001.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,81
+2001.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,16
+2001.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,4
+2001.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,2
+2001.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,6
+2001.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,2
+2001.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,1
+2001.0,Hospitalar,Coletivo empresarial,Individual,Estadual,2
+2001.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,2
+2001.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,7
+2001.0,Hospitalar,Coletivo empresarial,Individual,Municipal,2
+2001.0,Hospitalar,Coletivo empresarial,Individual,Nacional,4
+2001.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,5
+2001.0,Hospitalar,Coletivo empresarial,Não Informado,Municipal,2
+2001.0,Hospitalar,Coletivo empresarial,Não Informado,Nacional,21
+2001.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,2
+2001.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,2
+2001.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,2
+2001.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,1
+2001.0,Hospitalar,Coletivo por adesão,Individual,Estadual,2
+2001.0,Hospitalar,Coletivo por adesão,Individual,Grupo de estados,2
+2001.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,1
+2001.0,Hospitalar,Coletivo por adesão,Individual,Nacional,2
+2001.0,Hospitalar,Coletivo por adesão,Não Informado,Estadual,5
+2001.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,2
+2001.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,8
+2001.0,Hospitalar,Coletivo por adesão,Não Informado,Municipal,4
+2001.0,Hospitalar,Coletivo por adesão,Não Informado,Nacional,1
+2001.0,Hospitalar,Coletivo por adesão,Não Informado,Outras,4
+2001.0,Hospitalar,Individual ou Familiar,Coletiva,Estadual,14
+2001.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,14
+2001.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,5
+2001.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,6
+2001.0,Hospitalar,Individual ou Familiar,Individual,Estadual,15
+2001.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,13
+2001.0,Hospitalar,Individual ou Familiar,Individual,Municipal,3
+2001.0,Hospitalar,Individual ou Familiar,Individual,Nacional,10
+2001.0,Hospitalar,Individual ou Familiar,Não Informado,Estadual,3
+2001.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,1
+2001.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,22
+2001.0,Hospitalar,Individual ou Familiar,Não Informado,Municipal,11
+2001.0,Hospitalar,Individual ou Familiar,Não Informado,Nacional,5
+2002.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,2
+2002.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,36
+2002.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,18
+2002.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,5
+2002.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,14
+2002.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,13
+2002.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,2
+2002.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,2
+2002.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,33
+2002.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,11
+2002.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,2
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,34
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,45
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,229
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,44
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,56
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,49
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,112
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,170
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,29
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,126
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,35
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,99
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,147
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,29
+2002.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,121
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,14
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,5
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,79
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,11
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,4
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,4
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,8
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,72
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,8
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,21
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,19
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,21
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,128
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,12
+2002.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,22
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,14
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,154
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,34
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,29
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,12
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,9
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,122
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,21
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,36
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,12
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,9
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,123
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,18
+2002.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,36
+2002.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,2
+2002.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,10
+2002.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,52
+2002.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,8
+2002.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,78
+2002.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,2
+2002.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,4
+2002.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,36
+2002.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,11
+2002.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,51
+2002.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,7
+2002.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,51
+2002.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,7
+2002.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,5
+2002.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,8
+2002.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,24
+2002.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,8
+2002.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,6
+2002.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,6
+2002.0,Hospitalar,Coletivo empresarial,Individual,Estadual,24
+2002.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,76
+2002.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,2
+2002.0,Hospitalar,Coletivo empresarial,Individual,Municipal,2
+2002.0,Hospitalar,Coletivo empresarial,Individual,Nacional,16
+2002.0,Hospitalar,Coletivo empresarial,Não Informado,Estadual,32
+2002.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,106
+2002.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,6
+2002.0,Hospitalar,Coletivo empresarial,Não Informado,Nacional,46
+2002.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,1
+2002.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,1
+2002.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,1
+2002.0,Hospitalar,Coletivo por adesão,Individual,Estadual,1
+2002.0,Hospitalar,Coletivo por adesão,Individual,Municipal,1
+2002.0,Hospitalar,Coletivo por adesão,Individual,Nacional,1
+2002.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,2
+2002.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,2
+2002.0,Hospitalar,Coletivo por adesão,Não Informado,Municipal,2
+2002.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,7
+2002.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2002.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,2
+2002.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,7
+2002.0,Hospitalar,Individual ou Familiar,Individual,Municipal,2
+2002.0,Hospitalar,Individual ou Familiar,Individual,Nacional,2
+2002.0,Hospitalar,Individual ou Familiar,Não Informado,Estadual,2
+2002.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,3
+2002.0,Hospitalar,Individual ou Familiar,Não Informado,Municipal,2
+2002.0,Hospitalar,Individual ou Familiar,Não Informado,Nacional,2
+2003.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,1
+2003.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,51
+2003.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,15
+2003.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,6
+2003.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,3
+2003.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,8
+2003.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,11
+2003.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,2
+2003.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,1
+2003.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,40
+2003.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,13
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,25
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,12
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,288
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,31
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,64
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,16
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,13
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,228
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,14
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,103
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,11
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,34
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,149
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,9
+2003.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,80
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,10
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,1
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,104
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,18
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,18
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,8
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,5
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,84
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,6
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,37
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,9
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,5
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,87
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,24
+2003.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,10
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,13
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,200
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,22
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,36
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,7
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,3
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,221
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,14
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,50
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,12
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,5
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,148
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,19
+2003.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,5
+2003.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,24
+2003.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,27
+2003.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,42
+2003.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,7
+2003.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,84
+2003.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,6
+2003.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,4
+2003.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,14
+2003.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,11
+2003.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,34
+2003.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,17
+2003.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,3
+2003.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,59
+2003.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,15
+2003.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,8
+2003.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,1
+2003.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,1
+2003.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,6
+2003.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,3
+2003.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2003.0,Hospitalar,Coletivo empresarial,Individual,Nacional,16
+2003.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,4
+2003.0,Hospitalar,Coletivo empresarial,Não Informado,Nacional,39
+2003.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,1
+2003.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,3
+2003.0,Hospitalar,Coletivo por adesão,Não Informado,Municipal,1
+2003.0,Hospitalar,Individual ou Familiar,Coletiva,Estadual,2
+2003.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,7
+2003.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,1
+2003.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,1
+2003.0,Hospitalar,Individual ou Familiar,Individual,Estadual,1
+2003.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,9
+2003.0,Hospitalar,Individual ou Familiar,Individual,Municipal,1
+2003.0,Hospitalar,Individual ou Familiar,Individual,Nacional,2
+2003.0,Hospitalar,Individual ou Familiar,Não Informado,Estadual,2
+2003.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,15
+2003.0,Hospitalar,Individual ou Familiar,Não Informado,Nacional,4
+2004.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,3
+2004.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,46
+2004.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,12
+2004.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,3
+2004.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,3
+2004.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,14
+2004.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,4
+2004.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,5
+2004.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,32
+2004.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,14
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,41
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,4
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,162
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,29
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,50
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,34
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,6
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,133
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,18
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,109
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,7
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,2
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,84
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,19
+2004.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,17
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,26
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,3
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,64
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,16
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,12
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,30
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,3
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,47
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,8
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,18
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,8
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,78
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,9
+2004.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,16
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,38
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,108
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,23
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,20
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,35
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,10
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,77
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,11
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,21
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,1
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,4
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,62
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,7
+2004.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,5
+2004.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,3
+2004.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,1
+2004.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,33
+2004.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,7
+2004.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,43
+2004.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,8
+2004.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,2
+2004.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,20
+2004.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,4
+2004.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,22
+2004.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,5
+2004.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,5
+2004.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,60
+2004.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,16
+2004.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,12
+2004.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,5
+2004.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,5
+2004.0,Hospitalar,Coletivo empresarial,Individual,Estadual,6
+2004.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,3
+2004.0,Hospitalar,Coletivo empresarial,Individual,Nacional,7
+2004.0,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,5
+2004.0,Hospitalar,Coletivo empresarial,Não Informado,Municipal,4
+2004.0,Hospitalar,Coletivo empresarial,Não Informado,Nacional,1
+2004.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,6
+2004.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,2
+2004.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,1
+2004.0,Hospitalar,Coletivo por adesão,Individual,Estadual,6
+2004.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,2
+2004.0,Hospitalar,Coletivo por adesão,Individual,Nacional,1
+2004.0,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,5
+2004.0,Hospitalar,Individual ou Familiar,Coletiva,Estadual,5
+2004.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,2
+2004.0,Hospitalar,Individual ou Familiar,Individual,Estadual,5
+2004.0,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,4
+2004.0,Hospitalar,Individual ou Familiar,Não Informado,Municipal,4
+2005.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,3
+2005.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,1
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,2
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,10
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,2
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,5
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,8
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,3
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,5
+2005.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,2
+2005.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,4
+2005.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,4
+2005.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,6
+2005.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,2
+2005.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,1
+2005.0,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,2
+2005.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,11
+2005.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,4
+2005.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,11
+2005.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,4
+2005.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,5
+2005.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,2
+2005.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,11
+2005.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,8
+2005.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,4
+2005.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,3
+2005.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,1
+2005.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,2
+2005.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,1
+2005.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,1
+2005.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,1
+2005.0,Hospitalar,Coletivo empresarial,Individual,Nacional,2
+2005.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,2
+2005.0,Hospitalar,Coletivo por adesão,Individual,Nacional,18
+2006.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,10
+2006.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,5
+2006.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,1
+2006.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,6
+2006.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,6
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,4
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,77
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,21
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,4
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,3
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,46
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,5
+2006.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,12
+2006.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,1
+2006.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,49
+2006.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,12
+2006.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,2
+2006.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,23
+2006.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,7
+2006.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,5
+2006.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,53
+2006.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,23
+2006.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,4
+2006.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,21
+2006.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,18
+2006.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,7
+2006.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,24
+2006.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,5
+2006.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,15
+2006.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,3
+2006.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,13
+2006.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,2
+2006.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,25
+2006.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,40
+2006.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,4
+2006.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,1
+2006.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,3
+2006.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,1
+2006.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,4
+2006.0,Hospitalar,Individual ou Familiar,Individual,Municipal,2
+2007.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,2
+2007.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,2
+2007.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,19
+2007.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,11
+2007.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,4
+2007.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,7
+2007.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,1
+2007.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de estados,1
+2007.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,18
+2007.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,5
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,23
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,7
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,142
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,17
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,7
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,25
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,6
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,97
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,2
+2007.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,5
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,22
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,1
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,87
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,10
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,3
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,23
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,44
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,4
+2007.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,2
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,10
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,4
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,103
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,20
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,10
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,2
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,51
+2007.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,7
+2007.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,5
+2007.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,2
+2007.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,13
+2007.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,7
+2007.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,92
+2007.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,4
+2007.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,2
+2007.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,26
+2007.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,9
+2007.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,27
+2007.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,9
+2007.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,1
+2007.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,29
+2007.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,15
+2007.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,13
+2007.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,2
+2007.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,13
+2007.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,1
+2007.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,1
+2007.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,2
+2007.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,1
+2008.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,1
+2008.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,58
+2008.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,15
+2008.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,4
+2008.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,1
+2008.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,35
+2008.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,6
+2008.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,1
+2008.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,33
+2008.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,22
+2008.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,2
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,38
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,5
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,319
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,58
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,20
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,45
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,11
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,186
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,27
+2008.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,45
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,23
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,3
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,238
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,33
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,23
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,21
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,3
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,134
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,14
+2008.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,31
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,23
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,165
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,53
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,7
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,23
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,121
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,24
+2008.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,10
+2008.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,6
+2008.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,8
+2008.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,55
+2008.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,6
+2008.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,90
+2008.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,4
+2008.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,6
+2008.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,26
+2008.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,8
+2008.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,57
+2008.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,2
+2008.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,1
+2008.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,59
+2008.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,17
+2008.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,5
+2008.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,11
+2008.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,1
+2008.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,1
+2008.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,9
+2008.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2008.0,Hospitalar,Coletivo empresarial,Individual,Nacional,2
+2008.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,9
+2008.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,1
+2008.0,Hospitalar,Coletivo por adesão,Individual,Estadual,1
+2008.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,3
+2008.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,11
+2008.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,3
+2008.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,1
+2008.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,9
+2008.0,Hospitalar,Individual ou Familiar,Individual,Municipal,1
+2008.0,Hospitalar,Individual ou Familiar,Individual,Nacional,1
+2009.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,3
+2009.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,36
+2009.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,18
+2009.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,2
+2009.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,2
+2009.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,41
+2009.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,16
+2009.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,2
+2009.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,28
+2009.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,11
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,38
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,16
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,220
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,28
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,31
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,46
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,13
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,175
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,17
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,41
+2009.0,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,1
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,24
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,12
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,211
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,56
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,31
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,27
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,9
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,140
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,23
+2009.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,39
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,23
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,11
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,116
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,26
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,2
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,19
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,11
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,91
+2009.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,19
+2009.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,12
+2009.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,8
+2009.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,43
+2009.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,13
+2009.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,77
+2009.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,10
+2009.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,6
+2009.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,79
+2009.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,9
+2009.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,41
+2009.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,1
+2009.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,1
+2009.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,27
+2009.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,10
+2009.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,32
+2009.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,3
+2009.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,1
+2009.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,3
+2009.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,1
+2009.0,Hospitalar,Coletivo empresarial,Individual,Estadual,4
+2009.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,3
+2009.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,3
+2009.0,Hospitalar,Coletivo empresarial,Individual,Nacional,2
+2009.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,1
+2009.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,4
+2009.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,2
+2009.0,Hospitalar,Coletivo por adesão,Individual,Estadual,1
+2009.0,Hospitalar,Coletivo por adesão,Individual,Grupo de estados,1
+2009.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,8
+2009.0,Hospitalar,Coletivo por adesão,Individual,Nacional,7
+2009.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,3
+2009.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2009.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,3
+2009.0,Hospitalar,Individual ou Familiar,Individual,Municipal,2
+2009.0,Hospitalar,Individual ou Familiar,Individual,Nacional,1
+2010.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,4
+2010.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,1
+2010.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,44
+2010.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,11
+2010.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,1
+2010.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,3
+2010.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,30
+2010.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,9
+2010.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,2
+2010.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de estados,1
+2010.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,40
+2010.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,8
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,39
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,30
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,277
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,75
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,85
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,30
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,55
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,224
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,32
+2010.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,187
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,45
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,22
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,252
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,57
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,78
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,46
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,21
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,169
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,16
+2010.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,71
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,33
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,19
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,181
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,55
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,60
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,32
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,20
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,136
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,37
+2010.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,76
+2010.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,4
+2010.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,17
+2010.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,96
+2010.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,6
+2010.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,46
+2010.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,7
+2010.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,17
+2010.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,77
+2010.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,12
+2010.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,37
+2010.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,3
+2010.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,14
+2010.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,79
+2010.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,11
+2010.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,20
+2010.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,2
+2010.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,4
+2010.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,8
+2010.0,Hospitalar,Coletivo empresarial,Individual,Estadual,2
+2010.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,6
+2010.0,Hospitalar,Coletivo empresarial,Individual,Nacional,27
+2010.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,2
+2010.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,5
+2010.0,Hospitalar,Coletivo por adesão,Individual,Estadual,2
+2010.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,4
+2010.0,Hospitalar,Coletivo por adesão,Individual,Nacional,3
+2010.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,7
+2010.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,1
+2010.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,2
+2010.0,Hospitalar,Individual ou Familiar,Individual,Municipal,3
+2011.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,3
+2011.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,42
+2011.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,15
+2011.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,11
+2011.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,2
+2011.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,22
+2011.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,12
+2011.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,4
+2011.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,28
+2011.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,11
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,52
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,34
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,282
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,41
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,145
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,37
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,30
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,206
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,21
+2011.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,228
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,22
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,3
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,191
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,41
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,63
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,16
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,4
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,145
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,20
+2011.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,117
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,19
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,3
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,162
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,33
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,31
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,17
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,5
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,117
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,19
+2011.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,39
+2011.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,12
+2011.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,6
+2011.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,87
+2011.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,11
+2011.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,142
+2011.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,9
+2011.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,2
+2011.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,39
+2011.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,2
+2011.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,48
+2011.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,12
+2011.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,2
+2011.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,43
+2011.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,15
+2011.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,59
+2011.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,1
+2011.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,1
+2011.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,4
+2011.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,1
+2011.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,4
+2011.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,1
+2011.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,3
+2011.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2011.0,Hospitalar,Coletivo empresarial,Individual,Nacional,7
+2011.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,1
+2011.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,1
+2011.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,1
+2011.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,3
+2011.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,1
+2011.0,Hospitalar,Coletivo por adesão,Individual,Nacional,16
+2011.0,Hospitalar,Individual ou Familiar,Coletiva,Estadual,1
+2011.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,3
+2011.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,1
+2011.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,3
+2011.0,Hospitalar,Individual ou Familiar,Individual,Municipal,1
+2012.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,3
+2012.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,46
+2012.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,12
+2012.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,21
+2012.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,1
+2012.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,10
+2012.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,5
+2012.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,2
+2012.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,1
+2012.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,26
+2012.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,10
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,52
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,13
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,288
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,41
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,187
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,49
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,33
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,210
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,14
+2012.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,362
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,28
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,3
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,108
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,19
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,47
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,25
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,8
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,68
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,7
+2012.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,102
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,15
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,3
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,158
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,19
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,18
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,7
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,2
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,111
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,8
+2012.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,39
+2012.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,6
+2012.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,8
+2012.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,87
+2012.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,11
+2012.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,103
+2012.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,6
+2012.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,4
+2012.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,34
+2012.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,4
+2012.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,57
+2012.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,4
+2012.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,2
+2012.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,68
+2012.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,9
+2012.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,31
+2012.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,3
+2012.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,1
+2012.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,2
+2012.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,3
+2012.0,Hospitalar,Coletivo empresarial,Individual,Nacional,6
+2012.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,2
+2012.0,Hospitalar,Coletivo por adesão,Individual,Grupo de estados,2
+2012.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,1
+2012.0,Hospitalar,Individual ou Familiar,Coletiva,Estadual,1
+2012.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,5
+2012.0,Hospitalar,Individual ou Familiar,Individual,Estadual,1
+2012.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,3
+2012.0,Hospitalar,Individual ou Familiar,Individual,Municipal,2
+2013.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,6
+2013.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,2
+2013.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,32
+2013.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,21
+2013.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,5
+2013.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,5
+2013.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,13
+2013.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,3
+2013.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,4
+2013.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,1
+2013.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,16
+2013.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,13
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,38
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,16
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,357
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,37
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,91
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,39
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,34
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,242
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,19
+2013.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,161
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,26
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,12
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,131
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,21
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,52
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,19
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,17
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,89
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,6
+2013.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,90
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,17
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,12
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,167
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,21
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,10
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,16
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,37
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,143
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,21
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,8
+2013.0,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,1
+2013.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,7
+2013.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,9
+2013.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,49
+2013.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,6
+2013.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,235
+2013.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,4
+2013.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,2
+2013.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,21
+2013.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,5
+2013.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,31
+2013.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,4
+2013.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,9
+2013.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,34
+2013.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,11
+2013.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,8
+2013.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,2
+2013.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,6
+2013.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,1
+2013.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,9
+2013.0,Hospitalar,Coletivo empresarial,Individual,Estadual,2
+2013.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,4
+2013.0,Hospitalar,Coletivo empresarial,Individual,Nacional,15
+2013.0,Hospitalar,Coletivo por adesão,Coletiva,Estadual,1
+2013.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,2
+2013.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,2
+2013.0,Hospitalar,Coletivo por adesão,Individual,Estadual,1
+2013.0,Hospitalar,Coletivo por adesão,Individual,Nacional,6
+2013.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,1
+2013.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2013.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,2
+2013.0,Hospitalar,Individual ou Familiar,Individual,Municipal,1
+2014.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,1
+2014.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,32
+2014.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,12
+2014.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,5
+2014.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,1
+2014.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,17
+2014.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,8
+2014.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,1
+2014.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,14
+2014.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,8
+2014.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,1
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,36
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,10
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,453
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,59
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,123
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,36
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,24
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,334
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,26
+2014.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,210
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,19
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,7
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,177
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,42
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,63
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,9
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,11
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,137
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,27
+2014.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,134
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,8
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,161
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,41
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,16
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,5
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,111
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,24
+2014.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,21
+2014.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,1
+2014.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,9
+2014.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,85
+2014.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,12
+2014.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,144
+2014.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,9
+2014.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,48
+2014.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,2
+2014.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,49
+2014.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,1
+2014.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,7
+2014.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,53
+2014.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,5
+2014.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,59
+2014.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,1
+2014.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,4
+2014.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,7
+2014.0,Hospitalar,Coletivo empresarial,Individual,Estadual,1
+2014.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,6
+2014.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2014.0,Hospitalar,Coletivo empresarial,Individual,Nacional,2
+2014.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,4
+2014.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,3
+2014.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,5
+2014.0,Hospitalar,Coletivo por adesão,Individual,Municipal,1
+2014.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2014.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,1
+2014.0,Hospitalar,Individual ou Familiar,Individual,Municipal,1
+2014.0,Hospitalar,Individual ou Familiar,Individual,Nacional,1
+2015.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,10
+2015.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,26
+2015.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,4
+2015.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,4
+2015.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,4
+2015.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,17
+2015.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,2
+2015.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,2
+2015.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,18
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,40
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,8
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,309
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,69
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,93
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,48
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,21
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,222
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,44
+2015.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,198
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,27
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,4
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,144
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,43
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,72
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,29
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,6
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,108
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,29
+2015.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,144
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,20
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,2
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,144
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,51
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,18
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,22
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,2
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,121
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,37
+2015.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,13
+2015.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,6
+2015.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,5
+2015.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,82
+2015.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,8
+2015.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,63
+2015.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,4
+2015.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,5
+2015.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,48
+2015.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,13
+2015.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,35
+2015.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,3
+2015.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,7
+2015.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,51
+2015.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,13
+2015.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,45
+2015.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,2
+2015.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,1
+2015.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,9
+2015.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,14
+2015.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,3
+2015.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,1
+2015.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,4
+2015.0,Hospitalar,Coletivo empresarial,Individual,Nacional,5
+2015.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,7
+2015.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,5
+2015.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,1
+2015.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,5
+2015.0,Hospitalar,Coletivo por adesão,Individual,Nacional,1
+2015.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,1
+2015.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,6
+2015.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,5
+2015.0,Hospitalar,Individual ou Familiar,Individual,Grupo de estados,1
+2015.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,4
+2015.0,Hospitalar,Individual ou Familiar,Individual,Municipal,1
+2016.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,5
+2016.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,5
+2016.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,54
+2016.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,9
+2016.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,5
+2016.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,3
+2016.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,24
+2016.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,7
+2016.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,1
+2016.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,1
+2016.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,29
+2016.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,7
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,44
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,24
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,365
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,59
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,83
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,30
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,40
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,250
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,29
+2016.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,190
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,35
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,5
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,157
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,34
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,76
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,28
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,9
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,100
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,16
+2016.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,140
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,13
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,1
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,120
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,29
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,11
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,9
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,61
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,10
+2016.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,12
+2016.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,2
+2016.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,7
+2016.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,64
+2016.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,5
+2016.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,142
+2016.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,1
+2016.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,11
+2016.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,41
+2016.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,3
+2016.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,27
+2016.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,2
+2016.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,6
+2016.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,44
+2016.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,2
+2016.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,28
+2016.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,1
+2016.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,15
+2016.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,1
+2016.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,2
+2016.0,Hospitalar,Coletivo empresarial,Individual,Estadual,1
+2016.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,11
+2016.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2016.0,Hospitalar,Coletivo empresarial,Individual,Nacional,4
+2016.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,4
+2016.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,1
+2016.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,3
+2016.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,3
+2016.0,Hospitalar,Coletivo por adesão,Individual,Municipal,1
+2016.0,Hospitalar,Coletivo por adesão,Individual,Nacional,6
+2016.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,10
+2016.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2016.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,5
+2017.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,10
+2017.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,1
+2017.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,56
+2017.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,5
+2017.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,4
+2017.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,5
+2017.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,16
+2017.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,3
+2017.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,17
+2017.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,4
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,51
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,7
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,371
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,52
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,94
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,34
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,96
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,288
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,18
+2017.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,188
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,23
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,4
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,155
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,32
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,14
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,35
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,5
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,109
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,15
+2017.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,32
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,9
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,127
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,35
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,12
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,4
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,99
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,12
+2017.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,7
+2017.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,9
+2017.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,5
+2017.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,59
+2017.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,10
+2017.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,35
+2017.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,3
+2017.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,6
+2017.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,46
+2017.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,4
+2017.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,18
+2017.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,5
+2017.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,3
+2017.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,53
+2017.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,20
+2017.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,51
+2017.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,1
+2017.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,9
+2017.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,3
+2017.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,1
+2017.0,Hospitalar,Coletivo empresarial,Individual,Estadual,1
+2017.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,7
+2017.0,Hospitalar,Coletivo empresarial,Individual,Municipal,2
+2017.0,Hospitalar,Coletivo empresarial,Individual,Nacional,2
+2017.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,6
+2017.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,1
+2017.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,3
+2017.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,1
+2017.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2017.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,1
+2017.0,Hospitalar,Individual ou Familiar,Individual,Municipal,1
+2018.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,5
+2018.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,3
+2018.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,43
+2018.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,20
+2018.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,2
+2018.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,16
+2018.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,6
+2018.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,2
+2018.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,2
+2018.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de estados,1
+2018.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,22
+2018.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,12
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,41
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,15
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,377
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,75
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,98
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,30
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,47
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,285
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,60
+2018.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,154
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,19
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,18
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,184
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,31
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,50
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,22
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,18
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,133
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,25
+2018.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,76
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,14
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,4
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,119
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,28
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,8
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,8
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,4
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,83
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,16
+2018.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,7
+2018.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,6
+2018.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,4
+2018.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,85
+2018.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,6
+2018.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,75
+2018.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,3
+2018.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,2
+2018.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,45
+2018.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,4
+2018.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,24
+2018.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,5
+2018.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,6
+2018.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,53
+2018.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,7
+2018.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,61
+2018.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,12
+2018.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,2
+2018.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,4
+2018.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,1
+2018.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2018.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,3
+2018.0,Hospitalar,Coletivo por adesão,Individual,Municipal,1
+2018.0,Hospitalar,Coletivo por adesão,Individual,Nacional,2
+2018.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,3
+2018.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,1
+2018.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,2
+2019.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,5
+2019.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,1
+2019.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,46
+2019.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,12
+2019.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,6
+2019.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,6
+2019.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,1
+2019.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,23
+2019.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,5
+2019.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,3
+2019.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,4
+2019.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,30
+2019.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,5
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,47
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,12
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,415
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,79
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,109
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,54
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,46
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,262
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,36
+2019.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,227
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,33
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,9
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,235
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,36
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,51
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,33
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,9
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,117
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,17
+2019.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,112
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,23
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,1
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,154
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,15
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,12
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,24
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,2
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,103
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,9
+2019.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,16
+2019.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,11
+2019.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,4
+2019.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,60
+2019.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,5
+2019.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,132
+2019.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,2
+2019.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,4
+2019.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,38
+2019.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,4
+2019.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,22
+2019.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,7
+2019.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,4
+2019.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,71
+2019.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,17
+2019.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,24
+2019.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,7
+2019.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,2
+2019.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,4
+2019.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,4
+2019.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,2
+2019.0,Hospitalar,Coletivo por adesão,Individual,Nacional,6
+2019.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,7
+2019.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,4
+2019.0,Hospitalar,Individual ou Familiar,Coletiva,Nacional,1
+2019.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,4
+2020.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,15
+2020.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,1
+2020.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,78
+2020.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,9
+2020.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,1
+2020.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,7
+2020.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,55
+2020.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,21
+2020.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,2
+2020.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,8
+2020.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,48
+2020.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,4
+2020.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,1
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,42
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,12
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,525
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,95
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,144
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,29
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,20
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,326
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,58
+2020.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,226
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,30
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,3
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,279
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,69
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,42
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,26
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,3
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,184
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,46
+2020.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,62
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,13
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,221
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,52
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,23
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,12
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,141
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,42
+2020.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,22
+2020.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,12
+2020.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,8
+2020.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,54
+2020.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,4
+2020.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,134
+2020.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,8
+2020.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,7
+2020.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,23
+2020.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,1
+2020.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,21
+2020.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,11
+2020.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,12
+2020.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,48
+2020.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,6
+2020.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,51
+2020.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,2
+2020.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,20
+2020.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,18
+2020.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,1
+2020.0,Hospitalar,Coletivo empresarial,Individual,Grupo de estados,2
+2020.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,19
+2020.0,Hospitalar,Coletivo empresarial,Individual,Municipal,16
+2020.0,Hospitalar,Coletivo empresarial,Individual,Nacional,2
+2020.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,3
+2020.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,6
+2020.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,2
+2020.0,Hospitalar,Coletivo por adesão,Individual,Nacional,15
+2020.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,3
+2020.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,5
+2021.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,2
+2021.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,2
+2021.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,56
+2021.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,25
+2021.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,4
+2021.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,4
+2021.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,1
+2021.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,27
+2021.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,12
+2021.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,2
+2021.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,27
+2021.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,13
+2021.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,1
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,39
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,21
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,602
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,90
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,103
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,36
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,25
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,458
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,54
+2021.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,179
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,30
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,5
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,260
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,43
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,38
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,25
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,10
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,213
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,21
+2021.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,68
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,15
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,5
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,199
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,51
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,6
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,10
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,4
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,158
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,61
+2021.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,20
+2021.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,16
+2021.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,13
+2021.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,50
+2021.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,6
+2021.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,127
+2021.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,13
+2021.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,3
+2021.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,34
+2021.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,2
+2021.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,52
+2021.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,11
+2021.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,13
+2021.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,65
+2021.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,5
+2021.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,59
+2021.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,12
+2021.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,6
+2021.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,2
+2021.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,5
+2021.0,Hospitalar,Coletivo empresarial,Individual,Municipal,5
+2021.0,Hospitalar,Coletivo empresarial,Individual,Nacional,6
+2021.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,1
+2021.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,5
+2021.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,5
+2021.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,1
+2021.0,Hospitalar,Coletivo por adesão,Individual,Municipal,5
+2021.0,Hospitalar,Coletivo por adesão,Individual,Nacional,9
+2021.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,4
+2021.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,7
+2021.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,3
+2021.0,Hospitalar,Individual ou Familiar,Individual,Municipal,8
+2022.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,7
+2022.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,38
+2022.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,55
+2022.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,4
+2022.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,18
+2022.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,26
+2022.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,1
+2022.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,4
+2022.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,15
+2022.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,14
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,55
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,17
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,789
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,110
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,114
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,47
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,26
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,686
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,70
+2022.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,264
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,36
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,4
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,291
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,51
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,49
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,28
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,9
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,217
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,35
+2022.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,94
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,14
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,132
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,37
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,5
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,10
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,92
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,30
+2022.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,7
+2022.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,22
+2022.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,12
+2022.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,39
+2022.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,5
+2022.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,80
+2022.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,15
+2022.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,8
+2022.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,16
+2022.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,2
+2022.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,22
+2022.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,18
+2022.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,15
+2022.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,35
+2022.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,11
+2022.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,34
+2022.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,15
+2022.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,3
+2022.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,1
+2022.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,12
+2022.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2022.0,Hospitalar,Coletivo empresarial,Individual,Nacional,1
+2022.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,1
+2022.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,2
+2022.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,1
+2022.0,Hospitalar,Coletivo por adesão,Individual,Nacional,4
+2022.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,8
+2022.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2022.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,6
+2023.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,4
+2023.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,62
+2023.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,11
+2023.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,5
+2023.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,1
+2023.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,28
+2023.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,10
+2023.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,3
+2023.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,17
+2023.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,8
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,53
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,21
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,509
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,65
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,162
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,51
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,37
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,414
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,52
+2023.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,345
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,16
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,4
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,265
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,51
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,58
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,13
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,3
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,228
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,26
+2023.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,110
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,5
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,1
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,160
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,31
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,2
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,4
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,1
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,112
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,18
+2023.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,3
+2023.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,8
+2023.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,5
+2023.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,28
+2023.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,6
+2023.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,100
+2023.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,2
+2023.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,5
+2023.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,11
+2023.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,7
+2023.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,34
+2023.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,1
+2023.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,6
+2023.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,28
+2023.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,7
+2023.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,82
+2023.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,1
+2023.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,16
+2023.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,2
+2023.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,10
+2023.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,13
+2023.0,Hospitalar,Coletivo empresarial,Individual,Municipal,2
+2023.0,Hospitalar,Coletivo empresarial,Individual,Nacional,26
+2023.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,8
+2023.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,1
+2023.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,14
+2023.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,6
+2023.0,Hospitalar,Coletivo por adesão,Individual,Municipal,1
+2023.0,Hospitalar,Coletivo por adesão,Individual,Nacional,46
+2023.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,8
+2023.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,7
+2024.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,6
+2024.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,1
+2024.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,51
+2024.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,20
+2024.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,3
+2024.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,38
+2024.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,11
+2024.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,1
+2024.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,1
+2024.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,16
+2024.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,9
+2024.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,1
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,53
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,11
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,498
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,202
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,208
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,62
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,22
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,303
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,98
+2024.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,382
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,22
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,11
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,283
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,47
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,35
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,19
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,29
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,188
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,32
+2024.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,53
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,8
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de estados,1
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,141
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,51
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,5
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,4
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de estados,1
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,90
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,21
+2024.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,10
+2024.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,6
+2024.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,11
+2024.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,38
+2024.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,6
+2024.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,108
+2024.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,5
+2024.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,13
+2024.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,23
+2024.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,4
+2024.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,23
+2024.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,4
+2024.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,10
+2024.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,35
+2024.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,3
+2024.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,39
+2024.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,8
+2024.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,4
+2024.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,8
+2024.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,7
+2024.0,Hospitalar,Coletivo empresarial,Individual,Municipal,1
+2024.0,Hospitalar,Coletivo empresarial,Individual,Nacional,27
+2024.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,6
+2024.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,2
+2024.0,Hospitalar,Coletivo por adesão,Coletiva,Nacional,2
+2024.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,5
+2024.0,Hospitalar,Coletivo por adesão,Individual,Nacional,6
+2024.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,4
+2024.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2024.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,3
+2025.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,1
+2025.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,1
+2025.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,40
+2025.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,5
+2025.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,3
+2025.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,24
+2025.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,5
+2025.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,6
+2025.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,1
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,73
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,54
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,1106
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,343
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,235
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,65
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,93
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,1317
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,469
+2025.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,521
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,23
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,4
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,295
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,80
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,27
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,24
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,17
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,264
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,73
+2025.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,65
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,5
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,156
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,43
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,9
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,7
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,131
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,36
+2025.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,8
+2025.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,13
+2025.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,14
+2025.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,20
+2025.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,8
+2025.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,136
+2025.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,9
+2025.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,4
+2025.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,15
+2025.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,5
+2025.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,23
+2025.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,10
+2025.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,9
+2025.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,44
+2025.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,11
+2025.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,30
+2025.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,7
+2025.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,3
+2025.0,Hospitalar,Coletivo empresarial,Coletiva,Nacional,4
+2025.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,2
+2025.0,Hospitalar,Coletivo empresarial,Individual,Municipal,2
+2025.0,Hospitalar,Coletivo empresarial,Individual,Nacional,13
+2025.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,1
+2025.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,5
+2025.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,1
+2025.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,1
+2025.0,Hospitalar,Coletivo por adesão,Individual,Municipal,1
+2025.0,Hospitalar,Coletivo por adesão,Individual,Nacional,2
+2025.0,Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,3
+2025.0,Hospitalar,Individual ou Familiar,Coletiva,Municipal,2
+2025.0,Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,2
+2025.0,Hospitalar,Individual ou Familiar,Individual,Municipal,2
+2026.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,2
+2026.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,41
+2026.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,11
+2026.0,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,3
+2026.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,1
+2026.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,17
+2026.0,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,4
+2026.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,10
+2026.0,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,4
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Estadual,28
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,6
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,457
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Municipal,76
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Coletiva,Nacional,163
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Estadual,37
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de estados,21
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,376
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Municipal,54
+2026.0,Ambulatorial + Hospitalar,Coletivo empresarial,Individual,Nacional,352
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Estadual,15
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de estados,16
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,185
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Municipal,52
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Coletiva,Nacional,14
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Estadual,19
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de estados,21
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,136
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Municipal,31
+2026.0,Ambulatorial + Hospitalar,Coletivo por adesão,Individual,Nacional,36
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Estadual,5
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Grupo de municípios,63
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Municipal,29
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Coletiva,Nacional,3
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Estadual,3
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Grupo de municípios,59
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Municipal,19
+2026.0,Ambulatorial + Hospitalar,Individual ou Familiar,Individual,Nacional,5
+2026.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,9
+2026.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,3
+2026.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,24
+2026.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,4
+2026.0,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,124
+2026.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,2
+2026.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,3
+2026.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,8
+2026.0,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,13
+2026.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,9
+2026.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de estados,3
+2026.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,25
+2026.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,6
+2026.0,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,33
+2026.0,Hospitalar,Coletivo empresarial,Coletiva,Estadual,1
+2026.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de estados,1
+2026.0,Hospitalar,Coletivo empresarial,Coletiva,Grupo de municípios,5
+2026.0,Hospitalar,Coletivo empresarial,Coletiva,Municipal,4
+2026.0,Hospitalar,Coletivo empresarial,Individual,Estadual,1
+2026.0,Hospitalar,Coletivo empresarial,Individual,Grupo de municípios,3
+2026.0,Hospitalar,Coletivo empresarial,Individual,Municipal,4
+2026.0,Hospitalar,Coletivo por adesão,Coletiva,Grupo de municípios,4
+2026.0,Hospitalar,Coletivo por adesão,Coletiva,Municipal,3
+2026.0,Hospitalar,Coletivo por adesão,Individual,Grupo de municípios,2
+2026.0,Hospitalar,Coletivo por adesão,Individual,Municipal,2
+2026.0,Hospitalar,Coletivo por adesão,Individual,Nacional,2
+,Ambulatorial,Coletivo empresarial,Não se Aplica,Estadual,19
+,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de estados,29
+,Ambulatorial,Coletivo empresarial,Não se Aplica,Grupo de municípios,325
+,Ambulatorial,Coletivo empresarial,Não se Aplica,Municipal,251
+,Ambulatorial,Coletivo empresarial,Não se Aplica,Nacional,38
+,Ambulatorial,Coletivo por adesão,Não se Aplica,Estadual,15
+,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de estados,2
+,Ambulatorial,Coletivo por adesão,Não se Aplica,Grupo de municípios,160
+,Ambulatorial,Coletivo por adesão,Não se Aplica,Municipal,108
+,Ambulatorial,Coletivo por adesão,Não se Aplica,Nacional,28
+,Ambulatorial,Individual ou Familiar,Não se Aplica,Estadual,62
+,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de estados,5
+,Ambulatorial,Individual ou Familiar,Não se Aplica,Grupo de municípios,196
+,Ambulatorial,Individual ou Familiar,Não se Aplica,Municipal,189
+,Ambulatorial,Individual ou Familiar,Não se Aplica,Nacional,34
+,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Estadual,306
+,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de estados,586
+,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,5613
+,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Municipal,2213
+,Ambulatorial + Hospitalar,Coletivo empresarial,Não Informado,Nacional,4149
+,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Estadual,256
+,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,219
+,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,2800
+,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Municipal,757
+,Ambulatorial + Hospitalar,Coletivo por adesão,Não Informado,Nacional,2268
+,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Estadual,769
+,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,786
+,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,6763
+,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Municipal,1898
+,Ambulatorial + Hospitalar,Individual ou Familiar,Não Informado,Nacional,6331
+,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Estadual,10
+,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de estados,5
+,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Grupo de municípios,59
+,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Municipal,23
+,Exclusivamente Odontológico,Coletivo empresarial,Não se Aplica,Nacional,213
+,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Estadual,100
+,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de estados,15
+,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Grupo de municípios,376
+,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Municipal,21
+,Exclusivamente Odontológico,Coletivo por adesão,Não se Aplica,Nacional,54
+,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Estadual,8
+,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Grupo de municípios,162
+,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Municipal,24
+,Exclusivamente Odontológico,Individual ou Familiar,Não se Aplica,Nacional,19
+,Hospitalar,Coletivo empresarial,Não Informado,Estadual,2
+,Hospitalar,Coletivo empresarial,Não Informado,Grupo de municípios,89
+,Hospitalar,Coletivo empresarial,Não Informado,Municipal,18
+,Hospitalar,Coletivo empresarial,Não Informado,Nacional,110
+,Hospitalar,Coletivo por adesão,Não Informado,Estadual,15
+,Hospitalar,Coletivo por adesão,Não Informado,Grupo de estados,11
+,Hospitalar,Coletivo por adesão,Não Informado,Grupo de municípios,54
+,Hospitalar,Coletivo por adesão,Não Informado,Municipal,32
+,Hospitalar,Coletivo por adesão,Não Informado,Nacional,29
+,Hospitalar,Individual ou Familiar,Não Informado,Estadual,10
+,Hospitalar,Individual ou Familiar,Não Informado,Grupo de estados,40
+,Hospitalar,Individual ou Familiar,Não Informado,Grupo de municípios,235
+,Hospitalar,Individual ou Familiar,Não Informado,Municipal,281
+,Hospitalar,Individual ou Familiar,Não Informado,Nacional,345

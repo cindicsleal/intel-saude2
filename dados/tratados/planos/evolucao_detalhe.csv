@@ -1,0 +1,2695 @@
+recorte,contratacao_grupo,tier,origem,beneficiarios,competencia,nivel
+BR,coletivo empresarial,ambulatorial,atributos,833602,202106,Brasil
+BR,coletivo empresarial,básico,atributos,17017910,202106,Brasil
+BR,coletivo empresarial,intermediário,atributos,7959886,202106,Brasil
+BR,coletivo empresarial,premium,atributos,7337148,202106,Brasil
+BR,coletivo empresarial,sem correspondência,nenhuma,108795,202106,Brasil
+BR,coletivo por adesão,ambulatorial,atributos,212260,202106,Brasil
+BR,coletivo por adesão,básico,atributos,2717354,202106,Brasil
+BR,coletivo por adesão,intermediário,atributos,2362950,202106,Brasil
+BR,coletivo por adesão,premium,atributos,668075,202106,Brasil
+BR,coletivo por adesão,sem correspondência,nenhuma,365592,202106,Brasil
+BR,individual ou familiar,ambulatorial,atributos,410808,202106,Brasil
+BR,individual ou familiar,básico,atributos,5580419,202106,Brasil
+BR,individual ou familiar,intermediário,atributos,2644650,202106,Brasil
+BR,individual ou familiar,premium,atributos,300768,202106,Brasil
+BR,individual ou familiar,sem correspondência,nenhuma,9589,202106,Brasil
+BR,outros,sem correspondência,nenhuma,37850,202106,Brasil
+AC,coletivo empresarial,ambulatorial,atributos,17,202106,UF
+AC,coletivo empresarial,básico,atributos,4041,202106,UF
+AC,coletivo empresarial,intermediário,atributos,7482,202106,UF
+AC,coletivo empresarial,premium,atributos,7902,202106,UF
+AC,coletivo empresarial,sem correspondência,nenhuma,16,202106,UF
+AC,coletivo por adesão,ambulatorial,atributos,127,202106,UF
+AC,coletivo por adesão,básico,atributos,1632,202106,UF
+AC,coletivo por adesão,intermediário,atributos,12254,202106,UF
+AC,coletivo por adesão,premium,atributos,349,202106,UF
+AC,coletivo por adesão,sem correspondência,nenhuma,2,202106,UF
+AC,individual ou familiar,ambulatorial,atributos,10,202106,UF
+AC,individual ou familiar,básico,atributos,1071,202106,UF
+AC,individual ou familiar,intermediário,atributos,7891,202106,UF
+AC,individual ou familiar,premium,atributos,40,202106,UF
+AC,outros,sem correspondência,nenhuma,159,202106,UF
+AL,coletivo empresarial,ambulatorial,atributos,1066,202106,UF
+AL,coletivo empresarial,básico,atributos,75290,202106,UF
+AL,coletivo empresarial,intermediário,atributos,50360,202106,UF
+AL,coletivo empresarial,premium,atributos,54310,202106,UF
+AL,coletivo empresarial,sem correspondência,nenhuma,7,202106,UF
+AL,coletivo por adesão,ambulatorial,atributos,3,202106,UF
+AL,coletivo por adesão,básico,atributos,28374,202106,UF
+AL,coletivo por adesão,intermediário,atributos,39289,202106,UF
+AL,coletivo por adesão,premium,atributos,3445,202106,UF
+AL,coletivo por adesão,sem correspondência,nenhuma,17,202106,UF
+AL,individual ou familiar,ambulatorial,atributos,1889,202106,UF
+AL,individual ou familiar,básico,atributos,75048,202106,UF
+AL,individual ou familiar,intermediário,atributos,42282,202106,UF
+AL,individual ou familiar,premium,atributos,810,202106,UF
+AL,individual ou familiar,sem correspondência,nenhuma,3,202106,UF
+AL,outros,sem correspondência,nenhuma,58,202106,UF
+AM,coletivo empresarial,ambulatorial,atributos,1979,202106,UF
+AM,coletivo empresarial,básico,atributos,307645,202106,UF
+AM,coletivo empresarial,intermediário,atributos,55258,202106,UF
+AM,coletivo empresarial,premium,atributos,73341,202106,UF
+AM,coletivo empresarial,sem correspondência,nenhuma,3,202106,UF
+AM,coletivo por adesão,ambulatorial,atributos,9,202106,UF
+AM,coletivo por adesão,básico,atributos,34414,202106,UF
+AM,coletivo por adesão,intermediário,atributos,17125,202106,UF
+AM,coletivo por adesão,premium,atributos,3152,202106,UF
+AM,coletivo por adesão,sem correspondência,nenhuma,16,202106,UF
+AM,individual ou familiar,ambulatorial,atributos,3092,202106,UF
+AM,individual ou familiar,básico,atributos,25577,202106,UF
+AM,individual ou familiar,intermediário,atributos,18878,202106,UF
+AM,individual ou familiar,premium,atributos,5138,202106,UF
+AM,individual ou familiar,sem correspondência,nenhuma,6,202106,UF
+AM,outros,sem correspondência,nenhuma,168,202106,UF
+AP,coletivo empresarial,ambulatorial,atributos,41,202106,UF
+AP,coletivo empresarial,básico,atributos,5886,202106,UF
+AP,coletivo empresarial,intermediário,atributos,15238,202106,UF
+AP,coletivo empresarial,premium,atributos,19115,202106,UF
+AP,coletivo por adesão,básico,atributos,181,202106,UF
+AP,coletivo por adesão,intermediário,atributos,2316,202106,UF
+AP,coletivo por adesão,premium,atributos,1170,202106,UF
+AP,coletivo por adesão,sem correspondência,nenhuma,1,202106,UF
+AP,individual ou familiar,básico,atributos,7632,202106,UF
+AP,individual ou familiar,intermediário,atributos,7812,202106,UF
+AP,individual ou familiar,premium,atributos,153,202106,UF
+AP,outros,sem correspondência,nenhuma,256,202106,UF
+BA,coletivo empresarial,ambulatorial,atributos,12951,202106,UF
+BA,coletivo empresarial,básico,atributos,581574,202106,UF
+BA,coletivo empresarial,intermediário,atributos,310833,202106,UF
+BA,coletivo empresarial,premium,atributos,287482,202106,UF
+BA,coletivo empresarial,sem correspondência,nenhuma,25,202106,UF
+BA,coletivo por adesão,ambulatorial,atributos,73,202106,UF
+BA,coletivo por adesão,básico,atributos,62003,202106,UF
+BA,coletivo por adesão,intermediário,atributos,58688,202106,UF
+BA,coletivo por adesão,premium,atributos,15288,202106,UF
+BA,coletivo por adesão,sem correspondência,nenhuma,18,202106,UF
+BA,individual ou familiar,ambulatorial,atributos,42640,202106,UF
+BA,individual ou familiar,básico,atributos,117691,202106,UF
+BA,individual ou familiar,intermediário,atributos,82652,202106,UF
+BA,individual ou familiar,premium,atributos,13482,202106,UF
+BA,individual ou familiar,sem correspondência,nenhuma,2,202106,UF
+BA,outros,sem correspondência,nenhuma,630,202106,UF
+CE,coletivo empresarial,ambulatorial,atributos,9128,202106,UF
+CE,coletivo empresarial,básico,atributos,466323,202106,UF
+CE,coletivo empresarial,intermediário,atributos,184404,202106,UF
+CE,coletivo empresarial,premium,atributos,113267,202106,UF
+CE,coletivo empresarial,sem correspondência,nenhuma,13,202106,UF
+CE,coletivo por adesão,ambulatorial,atributos,12,202106,UF
+CE,coletivo por adesão,básico,atributos,45982,202106,UF
+CE,coletivo por adesão,intermediário,atributos,80880,202106,UF
+CE,coletivo por adesão,premium,atributos,29137,202106,UF
+CE,coletivo por adesão,sem correspondência,nenhuma,42,202106,UF
+CE,individual ou familiar,ambulatorial,atributos,22830,202106,UF
+CE,individual ou familiar,básico,atributos,196475,202106,UF
+CE,individual ou familiar,intermediário,atributos,108289,202106,UF
+CE,individual ou familiar,premium,atributos,24551,202106,UF
+CE,individual ou familiar,sem correspondência,nenhuma,18,202106,UF
+CE,outros,sem correspondência,nenhuma,485,202106,UF
+DF,coletivo empresarial,ambulatorial,atributos,31712,202106,UF
+DF,coletivo empresarial,básico,atributos,88847,202106,UF
+DF,coletivo empresarial,intermediário,atributos,248870,202106,UF
+DF,coletivo empresarial,premium,atributos,307664,202106,UF
+DF,coletivo empresarial,sem correspondência,nenhuma,209,202106,UF
+DF,coletivo por adesão,ambulatorial,atributos,44123,202106,UF
+DF,coletivo por adesão,básico,atributos,52361,202106,UF
+DF,coletivo por adesão,intermediário,atributos,78738,202106,UF
+DF,coletivo por adesão,premium,atributos,40669,202106,UF
+DF,coletivo por adesão,sem correspondência,nenhuma,129,202106,UF
+DF,individual ou familiar,ambulatorial,atributos,545,202106,UF
+DF,individual ou familiar,básico,atributos,8872,202106,UF
+DF,individual ou familiar,intermediário,atributos,16852,202106,UF
+DF,individual ou familiar,premium,atributos,4557,202106,UF
+DF,individual ou familiar,sem correspondência,nenhuma,18,202106,UF
+DF,outros,sem correspondência,nenhuma,1492,202106,UF
+ES,coletivo empresarial,ambulatorial,atributos,181346,202106,UF
+ES,coletivo empresarial,básico,atributos,415061,202106,UF
+ES,coletivo empresarial,intermediário,atributos,171729,202106,UF
+ES,coletivo empresarial,premium,atributos,100669,202106,UF
+ES,coletivo empresarial,sem correspondência,nenhuma,303,202106,UF
+ES,coletivo por adesão,ambulatorial,atributos,8067,202106,UF
+ES,coletivo por adesão,básico,atributos,91608,202106,UF
+ES,coletivo por adesão,intermediário,atributos,72416,202106,UF
+ES,coletivo por adesão,premium,atributos,3076,202106,UF
+ES,coletivo por adesão,sem correspondência,nenhuma,6680,202106,UF
+ES,individual ou familiar,ambulatorial,atributos,1833,202106,UF
+ES,individual ou familiar,básico,atributos,65205,202106,UF
+ES,individual ou familiar,intermediário,atributos,54318,202106,UF
+ES,individual ou familiar,premium,atributos,7003,202106,UF
+ES,individual ou familiar,sem correspondência,nenhuma,1394,202106,UF
+ES,outros,sem correspondência,nenhuma,344,202106,UF
+GO,coletivo empresarial,ambulatorial,atributos,7463,202106,UF
+GO,coletivo empresarial,básico,atributos,501292,202106,UF
+GO,coletivo empresarial,intermediário,atributos,642828,202106,UF
+GO,coletivo empresarial,premium,atributos,122792,202106,UF
+GO,coletivo empresarial,sem correspondência,nenhuma,9,202106,UF
+GO,coletivo por adesão,ambulatorial,atributos,7105,202106,UF
+GO,coletivo por adesão,básico,atributos,38525,202106,UF
+GO,coletivo por adesão,intermediário,atributos,45950,202106,UF
+GO,coletivo por adesão,premium,atributos,3446,202106,UF
+GO,coletivo por adesão,sem correspondência,nenhuma,47,202106,UF
+GO,individual ou familiar,ambulatorial,atributos,7492,202106,UF
+GO,individual ou familiar,básico,atributos,294973,202106,UF
+GO,individual ou familiar,intermediário,atributos,63396,202106,UF
+GO,individual ou familiar,premium,atributos,1212,202106,UF
+GO,individual ou familiar,sem correspondência,nenhuma,1,202106,UF
+GO,outros,sem correspondência,nenhuma,420,202106,UF
+MA,coletivo empresarial,ambulatorial,atributos,6452,202106,UF
+MA,coletivo empresarial,básico,atributos,124007,202106,UF
+MA,coletivo empresarial,intermediário,atributos,82197,202106,UF
+MA,coletivo empresarial,premium,atributos,110997,202106,UF
+MA,coletivo empresarial,sem correspondência,nenhuma,2,202106,UF
+MA,coletivo por adesão,ambulatorial,atributos,4206,202106,UF
+MA,coletivo por adesão,básico,atributos,5450,202106,UF
+MA,coletivo por adesão,intermediário,atributos,22407,202106,UF
+MA,coletivo por adesão,premium,atributos,6002,202106,UF
+MA,coletivo por adesão,sem correspondência,nenhuma,69,202106,UF
+MA,individual ou familiar,ambulatorial,atributos,1200,202106,UF
+MA,individual ou familiar,básico,atributos,63683,202106,UF
+MA,individual ou familiar,intermediário,atributos,35978,202106,UF
+MA,individual ou familiar,premium,atributos,1560,202106,UF
+MA,individual ou familiar,sem correspondência,nenhuma,3,202106,UF
+MA,outros,sem correspondência,nenhuma,805,202106,UF
+MG,coletivo empresarial,ambulatorial,atributos,254769,202106,UF
+MG,coletivo empresarial,básico,atributos,2363738,202106,UF
+MG,coletivo empresarial,intermediário,atributos,653444,202106,UF
+MG,coletivo empresarial,premium,atributos,498713,202106,UF
+MG,coletivo empresarial,sem correspondência,nenhuma,2250,202106,UF
+MG,coletivo por adesão,ambulatorial,atributos,51737,202106,UF
+MG,coletivo por adesão,básico,atributos,415157,202106,UF
+MG,coletivo por adesão,intermediário,atributos,376914,202106,UF
+MG,coletivo por adesão,premium,atributos,26619,202106,UF
+MG,coletivo por adesão,sem correspondência,nenhuma,78,202106,UF
+MG,individual ou familiar,ambulatorial,atributos,56762,202106,UF
+MG,individual ou familiar,básico,atributos,423151,202106,UF
+MG,individual ou familiar,intermediário,atributos,182825,202106,UF
+MG,individual ou familiar,premium,atributos,3746,202106,UF
+MG,individual ou familiar,sem correspondência,nenhuma,3149,202106,UF
+MG,outros,sem correspondência,nenhuma,8422,202106,UF
+MS,coletivo empresarial,ambulatorial,atributos,1762,202106,UF
+MS,coletivo empresarial,básico,atributos,242104,202106,UF
+MS,coletivo empresarial,intermediário,atributos,199212,202106,UF
+MS,coletivo empresarial,premium,atributos,37299,202106,UF
+MS,coletivo empresarial,sem correspondência,nenhuma,2,202106,UF
+MS,coletivo por adesão,ambulatorial,atributos,99,202106,UF
+MS,coletivo por adesão,básico,atributos,28861,202106,UF
+MS,coletivo por adesão,intermediário,atributos,27742,202106,UF
+MS,coletivo por adesão,premium,atributos,7931,202106,UF
+MS,coletivo por adesão,sem correspondência,nenhuma,9,202106,UF
+MS,individual ou familiar,ambulatorial,atributos,11,202106,UF
+MS,individual ou familiar,básico,atributos,47577,202106,UF
+MS,individual ou familiar,intermediário,atributos,18473,202106,UF
+MS,individual ou familiar,premium,atributos,2279,202106,UF
+MS,outros,sem correspondência,nenhuma,132,202106,UF
+MT,coletivo empresarial,ambulatorial,atributos,741,202106,UF
+MT,coletivo empresarial,básico,atributos,256382,202106,UF
+MT,coletivo empresarial,intermediário,atributos,101598,202106,UF
+MT,coletivo empresarial,premium,atributos,66518,202106,UF
+MT,coletivo empresarial,sem correspondência,nenhuma,3,202106,UF
+MT,coletivo por adesão,ambulatorial,atributos,9,202106,UF
+MT,coletivo por adesão,básico,atributos,40354,202106,UF
+MT,coletivo por adesão,intermediário,atributos,45808,202106,UF
+MT,coletivo por adesão,premium,atributos,3017,202106,UF
+MT,coletivo por adesão,sem correspondência,nenhuma,13,202106,UF
+MT,individual ou familiar,ambulatorial,atributos,70,202106,UF
+MT,individual ou familiar,básico,atributos,67437,202106,UF
+MT,individual ou familiar,intermediário,atributos,18605,202106,UF
+MT,individual ou familiar,premium,atributos,1651,202106,UF
+MT,outros,sem correspondência,nenhuma,307,202106,UF
+PA,coletivo empresarial,ambulatorial,atributos,1654,202106,UF
+PA,coletivo empresarial,básico,atributos,206161,202106,UF
+PA,coletivo empresarial,intermediário,atributos,115585,202106,UF
+PA,coletivo empresarial,premium,atributos,163014,202106,UF
+PA,coletivo empresarial,sem correspondência,nenhuma,23,202106,UF
+PA,coletivo por adesão,ambulatorial,atributos,530,202106,UF
+PA,coletivo por adesão,básico,atributos,15625,202106,UF
+PA,coletivo por adesão,intermediário,atributos,36989,202106,UF
+PA,coletivo por adesão,premium,atributos,15792,202106,UF
+PA,coletivo por adesão,sem correspondência,nenhuma,25,202106,UF
+PA,individual ou familiar,ambulatorial,atributos,7435,202106,UF
+PA,individual ou familiar,básico,atributos,150266,202106,UF
+PA,individual ou familiar,intermediário,atributos,91963,202106,UF
+PA,individual ou familiar,premium,atributos,28189,202106,UF
+PA,individual ou familiar,sem correspondência,nenhuma,2,202106,UF
+PA,outros,sem correspondência,nenhuma,807,202106,UF
+PB,coletivo empresarial,ambulatorial,atributos,5338,202106,UF
+PB,coletivo empresarial,básico,atributos,86130,202106,UF
+PB,coletivo empresarial,intermediário,atributos,79093,202106,UF
+PB,coletivo empresarial,premium,atributos,60760,202106,UF
+PB,coletivo empresarial,sem correspondência,nenhuma,6,202106,UF
+PB,coletivo por adesão,ambulatorial,atributos,168,202106,UF
+PB,coletivo por adesão,básico,atributos,20789,202106,UF
+PB,coletivo por adesão,intermediário,atributos,44764,202106,UF
+PB,coletivo por adesão,premium,atributos,5707,202106,UF
+PB,coletivo por adesão,sem correspondência,nenhuma,18,202106,UF
+PB,individual ou familiar,ambulatorial,atributos,3688,202106,UF
+PB,individual ou familiar,básico,atributos,70277,202106,UF
+PB,individual ou familiar,intermediário,atributos,44920,202106,UF
+PB,individual ou familiar,premium,atributos,420,202106,UF
+PB,individual ou familiar,sem correspondência,nenhuma,6,202106,UF
+PB,outros,sem correspondência,nenhuma,184,202106,UF
+PE,coletivo empresarial,ambulatorial,atributos,5158,202106,UF
+PE,coletivo empresarial,básico,atributos,339610,202106,UF
+PE,coletivo empresarial,intermediário,atributos,196476,202106,UF
+PE,coletivo empresarial,premium,atributos,197759,202106,UF
+PE,coletivo empresarial,sem correspondência,nenhuma,89,202106,UF
+PE,coletivo por adesão,ambulatorial,atributos,17,202106,UF
+PE,coletivo por adesão,básico,atributos,161907,202106,UF
+PE,coletivo por adesão,intermediário,atributos,77817,202106,UF
+PE,coletivo por adesão,premium,atributos,8807,202106,UF
+PE,coletivo por adesão,sem correspondência,nenhuma,32,202106,UF
+PE,individual ou familiar,ambulatorial,atributos,3515,202106,UF
+PE,individual ou familiar,básico,atributos,242615,202106,UF
+PE,individual ou familiar,intermediário,atributos,108434,202106,UF
+PE,individual ou familiar,premium,atributos,10231,202106,UF
+PE,individual ou familiar,sem correspondência,nenhuma,2,202106,UF
+PE,outros,sem correspondência,nenhuma,5565,202106,UF
+PI,coletivo empresarial,ambulatorial,atributos,547,202106,UF
+PI,coletivo empresarial,básico,atributos,44078,202106,UF
+PI,coletivo empresarial,intermediário,atributos,66473,202106,UF
+PI,coletivo empresarial,premium,atributos,31413,202106,UF
+PI,coletivo empresarial,sem correspondência,nenhuma,11,202106,UF
+PI,coletivo por adesão,ambulatorial,atributos,185,202106,UF
+PI,coletivo por adesão,básico,atributos,4490,202106,UF
+PI,coletivo por adesão,intermediário,atributos,38268,202106,UF
+PI,coletivo por adesão,premium,atributos,946,202106,UF
+PI,coletivo por adesão,sem correspondência,nenhuma,27,202106,UF
+PI,individual ou familiar,ambulatorial,atributos,9302,202106,UF
+PI,individual ou familiar,básico,atributos,47510,202106,UF
+PI,individual ou familiar,intermediário,atributos,101878,202106,UF
+PI,individual ou familiar,premium,atributos,7692,202106,UF
+PI,individual ou familiar,sem correspondência,nenhuma,24,202106,UF
+PI,outros,sem correspondência,nenhuma,152,202106,UF
+PR,coletivo empresarial,ambulatorial,atributos,11024,202106,UF
+PR,coletivo empresarial,básico,atributos,1020066,202106,UF
+PR,coletivo empresarial,intermediário,atributos,511114,202106,UF
+PR,coletivo empresarial,premium,atributos,271998,202106,UF
+PR,coletivo empresarial,sem correspondência,nenhuma,974,202106,UF
+PR,coletivo por adesão,ambulatorial,atributos,8340,202106,UF
+PR,coletivo por adesão,básico,atributos,111161,202106,UF
+PR,coletivo por adesão,intermediário,atributos,168062,202106,UF
+PR,coletivo por adesão,premium,atributos,95109,202106,UF
+PR,coletivo por adesão,sem correspondência,nenhuma,20,202106,UF
+PR,individual ou familiar,ambulatorial,atributos,984,202106,UF
+PR,individual ou familiar,básico,atributos,460552,202106,UF
+PR,individual ou familiar,intermediário,atributos,189928,202106,UF
+PR,individual ou familiar,premium,atributos,67765,202106,UF
+PR,individual ou familiar,sem correspondência,nenhuma,245,202106,UF
+PR,outros,sem correspondência,nenhuma,325,202106,UF
+RJ,coletivo empresarial,ambulatorial,atributos,33391,202106,UF
+RJ,coletivo empresarial,básico,atributos,1260935,202106,UF
+RJ,coletivo empresarial,intermediário,atributos,993000,202106,UF
+RJ,coletivo empresarial,premium,atributos,1125096,202106,UF
+RJ,coletivo empresarial,sem correspondência,nenhuma,481,202106,UF
+RJ,coletivo por adesão,ambulatorial,atributos,12266,202106,UF
+RJ,coletivo por adesão,básico,atributos,343014,202106,UF
+RJ,coletivo por adesão,intermediário,atributos,278715,202106,UF
+RJ,coletivo por adesão,premium,atributos,71340,202106,UF
+RJ,coletivo por adesão,sem correspondência,nenhuma,319486,202106,UF
+RJ,individual ou familiar,ambulatorial,atributos,188240,202106,UF
+RJ,individual ou familiar,básico,atributos,327021,202106,UF
+RJ,individual ou familiar,intermediário,atributos,317091,202106,UF
+RJ,individual ou familiar,premium,atributos,47874,202106,UF
+RJ,individual ou familiar,sem correspondência,nenhuma,522,202106,UF
+RJ,outros,sem correspondência,nenhuma,3145,202106,UF
+RN,coletivo empresarial,ambulatorial,atributos,2040,202106,UF
+RN,coletivo empresarial,básico,atributos,183681,202106,UF
+RN,coletivo empresarial,intermediário,atributos,72893,202106,UF
+RN,coletivo empresarial,premium,atributos,44887,202106,UF
+RN,coletivo empresarial,sem correspondência,nenhuma,58,202106,UF
+RN,coletivo por adesão,ambulatorial,atributos,22,202106,UF
+RN,coletivo por adesão,básico,atributos,58033,202106,UF
+RN,coletivo por adesão,intermediário,atributos,19228,202106,UF
+RN,coletivo por adesão,premium,atributos,2478,202106,UF
+RN,coletivo por adesão,sem correspondência,nenhuma,23,202106,UF
+RN,individual ou familiar,ambulatorial,atributos,1234,202106,UF
+RN,individual ou familiar,básico,atributos,136318,202106,UF
+RN,individual ou familiar,intermediário,atributos,26749,202106,UF
+RN,individual ou familiar,premium,atributos,956,202106,UF
+RN,individual ou familiar,sem correspondência,nenhuma,17,202106,UF
+RN,outros,sem correspondência,nenhuma,104,202106,UF
+RO,coletivo empresarial,ambulatorial,atributos,606,202106,UF
+RO,coletivo empresarial,básico,atributos,24214,202106,UF
+RO,coletivo empresarial,intermediário,atributos,22097,202106,UF
+RO,coletivo empresarial,premium,atributos,26420,202106,UF
+RO,coletivo empresarial,sem correspondência,nenhuma,7,202106,UF
+RO,coletivo por adesão,ambulatorial,atributos,11,202106,UF
+RO,coletivo por adesão,básico,atributos,28498,202106,UF
+RO,coletivo por adesão,intermediário,atributos,29675,202106,UF
+RO,coletivo por adesão,premium,atributos,657,202106,UF
+RO,coletivo por adesão,sem correspondência,nenhuma,6,202106,UF
+RO,individual ou familiar,ambulatorial,atributos,113,202106,UF
+RO,individual ou familiar,básico,atributos,8497,202106,UF
+RO,individual ou familiar,intermediário,atributos,13402,202106,UF
+RO,individual ou familiar,premium,atributos,412,202106,UF
+RO,outros,sem correspondência,nenhuma,237,202106,UF
+RR,coletivo empresarial,ambulatorial,atributos,8,202106,UF
+RR,coletivo empresarial,básico,atributos,1340,202106,UF
+RR,coletivo empresarial,intermediário,atributos,12189,202106,UF
+RR,coletivo empresarial,premium,atributos,7648,202106,UF
+RR,coletivo por adesão,ambulatorial,atributos,6,202106,UF
+RR,coletivo por adesão,básico,atributos,164,202106,UF
+RR,coletivo por adesão,intermediário,atributos,2340,202106,UF
+RR,coletivo por adesão,premium,atributos,117,202106,UF
+RR,individual ou familiar,básico,atributos,929,202106,UF
+RR,individual ou familiar,intermediário,atributos,6082,202106,UF
+RR,individual ou familiar,premium,atributos,68,202106,UF
+RR,outros,sem correspondência,nenhuma,54,202106,UF
+RS,coletivo empresarial,ambulatorial,atributos,180587,202106,UF
+RS,coletivo empresarial,básico,atributos,927255,202106,UF
+RS,coletivo empresarial,intermediário,atributos,307084,202106,UF
+RS,coletivo empresarial,premium,atributos,187309,202106,UF
+RS,coletivo empresarial,sem correspondência,nenhuma,103067,202106,UF
+RS,coletivo por adesão,ambulatorial,atributos,36307,202106,UF
+RS,coletivo por adesão,básico,atributos,232369,202106,UF
+RS,coletivo por adesão,intermediário,atributos,127501,202106,UF
+RS,coletivo por adesão,premium,atributos,13165,202106,UF
+RS,coletivo por adesão,sem correspondência,nenhuma,38570,202106,UF
+RS,individual ou familiar,ambulatorial,atributos,38134,202106,UF
+RS,individual ou familiar,básico,atributos,234440,202106,UF
+RS,individual ou familiar,intermediário,atributos,65225,202106,UF
+RS,individual ou familiar,premium,atributos,2878,202106,UF
+RS,individual ou familiar,sem correspondência,nenhuma,3094,202106,UF
+RS,outros,sem correspondência,nenhuma,898,202106,UF
+SC,coletivo empresarial,ambulatorial,atributos,25563,202106,UF
+SC,coletivo empresarial,básico,atributos,718039,202106,UF
+SC,coletivo empresarial,intermediário,atributos,287192,202106,UF
+SC,coletivo empresarial,premium,atributos,113810,202106,UF
+SC,coletivo empresarial,sem correspondência,nenhuma,180,202106,UF
+SC,coletivo por adesão,ambulatorial,atributos,21909,202106,UF
+SC,coletivo por adesão,básico,atributos,65032,202106,UF
+SC,coletivo por adesão,intermediário,atributos,89376,202106,UF
+SC,coletivo por adesão,premium,atributos,11264,202106,UF
+SC,coletivo por adesão,sem correspondência,nenhuma,64,202106,UF
+SC,individual ou familiar,ambulatorial,atributos,953,202106,UF
+SC,individual ou familiar,básico,atributos,132978,202106,UF
+SC,individual ou familiar,intermediário,atributos,48103,202106,UF
+SC,individual ou familiar,premium,atributos,4037,202106,UF
+SC,individual ou familiar,sem correspondência,nenhuma,9,202106,UF
+SC,outros,sem correspondência,nenhuma,218,202106,UF
+SE,coletivo empresarial,ambulatorial,atributos,374,202106,UF
+SE,coletivo empresarial,básico,atributos,81157,202106,UF
+SE,coletivo empresarial,intermediário,atributos,58401,202106,UF
+SE,coletivo empresarial,premium,atributos,43023,202106,UF
+SE,coletivo empresarial,sem correspondência,nenhuma,1,202106,UF
+SE,coletivo por adesão,ambulatorial,atributos,9,202106,UF
+SE,coletivo por adesão,básico,atributos,10775,202106,UF
+SE,coletivo por adesão,intermediário,atributos,20436,202106,UF
+SE,coletivo por adesão,premium,atributos,2180,202106,UF
+SE,coletivo por adesão,sem correspondência,nenhuma,14,202106,UF
+SE,individual ou familiar,ambulatorial,atributos,2006,202106,UF
+SE,individual ou familiar,básico,atributos,70564,202106,UF
+SE,individual ou familiar,intermediário,atributos,24028,202106,UF
+SE,individual ou familiar,premium,atributos,271,202106,UF
+SE,individual ou familiar,sem correspondência,nenhuma,2,202106,UF
+SE,outros,sem correspondência,nenhuma,114,202106,UF
+SP,coletivo empresarial,ambulatorial,atributos,57202,202106,UF
+SP,coletivo empresarial,básico,atributos,6652270,202106,UF
+SP,coletivo empresarial,intermediário,atributos,2483592,202106,UF
+SP,coletivo empresarial,premium,atributos,3240497,202106,UF
+SP,coletivo empresarial,sem correspondência,nenhuma,312,202106,UF
+SP,coletivo por adesão,ambulatorial,atributos,16740,202106,UF
+SP,coletivo por adesão,básico,atributos,800054,202106,UF
+SP,coletivo por adesão,intermediário,atributos,534540,202106,UF
+SP,coletivo por adesão,premium,atributos,291491,202106,UF
+SP,coletivo por adesão,sem correspondência,nenhuma,174,202106,UF
+SP,individual ou familiar,ambulatorial,atributos,16653,202106,UF
+SP,individual ou familiar,básico,atributos,2294683,202106,UF
+SP,individual ou familiar,intermediário,atributos,941477,202106,UF
+SP,individual ou familiar,premium,atributos,63253,202106,UF
+SP,individual ou familiar,sem correspondência,nenhuma,1064,202106,UF
+SP,outros,sem correspondência,nenhuma,12220,202106,UF
+TO,coletivo empresarial,ambulatorial,atributos,254,202106,UF
+TO,coletivo empresarial,básico,atributos,25620,202106,UF
+TO,coletivo empresarial,intermediário,atributos,25281,202106,UF
+TO,coletivo empresarial,premium,atributos,22787,202106,UF
+TO,coletivo empresarial,sem correspondência,nenhuma,92,202106,UF
+TO,coletivo por adesão,ambulatorial,atributos,84,202106,UF
+TO,coletivo por adesão,básico,atributos,15107,202106,UF
+TO,coletivo por adesão,intermediário,atributos,13870,202106,UF
+TO,coletivo por adesão,premium,atributos,762,202106,UF
+TO,coletivo por adesão,sem correspondência,nenhuma,11,202106,UF
+TO,individual ou familiar,ambulatorial,atributos,3,202106,UF
+TO,individual ou familiar,básico,atributos,5495,202106,UF
+TO,individual ou familiar,intermediário,atributos,3368,202106,UF
+TO,individual ou familiar,premium,atributos,311,202106,UF
+TO,outros,sem correspondência,nenhuma,140,202106,UF
+XX,coletivo empresarial,ambulatorial,atributos,429,202106,UF
+XX,coletivo empresarial,básico,atributos,15164,202106,UF
+XX,coletivo empresarial,intermediário,atributos,5963,202106,UF
+XX,coletivo empresarial,premium,atributos,658,202106,UF
+XX,coletivo empresarial,sem correspondência,nenhuma,652,202106,UF
+XX,coletivo por adesão,ambulatorial,atributos,96,202106,UF
+XX,coletivo por adesão,básico,atributos,5434,202106,UF
+XX,coletivo por adesão,intermediário,atributos,842,202106,UF
+XX,coletivo por adesão,premium,atributos,4959,202106,UF
+XX,coletivo por adesão,sem correspondência,nenhuma,1,202106,UF
+XX,individual ou familiar,ambulatorial,atributos,174,202106,UF
+XX,individual ou familiar,básico,atributos,3882,202106,UF
+XX,individual ou familiar,intermediário,atributos,3751,202106,UF
+XX,individual ou familiar,premium,atributos,229,202106,UF
+XX,individual ou familiar,sem correspondência,nenhuma,8,202106,UF
+XX,outros,sem correspondência,nenhuma,9,202106,UF
+BR,coletivo empresarial,ambulatorial,atributos,842930,202112,Brasil
+BR,coletivo empresarial,básico,atributos,17436757,202112,Brasil
+BR,coletivo empresarial,intermediário,atributos,8134589,202112,Brasil
+BR,coletivo empresarial,premium,atributos,7463903,202112,Brasil
+BR,coletivo empresarial,sem correspondência,nenhuma,100726,202112,Brasil
+BR,coletivo por adesão,ambulatorial,atributos,217085,202112,Brasil
+BR,coletivo por adesão,básico,atributos,2792081,202112,Brasil
+BR,coletivo por adesão,intermediário,atributos,2330700,202112,Brasil
+BR,coletivo por adesão,premium,atributos,653869,202112,Brasil
+BR,coletivo por adesão,sem correspondência,nenhuma,369908,202112,Brasil
+BR,individual ou familiar,ambulatorial,atributos,413532,202112,Brasil
+BR,individual ou familiar,básico,atributos,5570905,202112,Brasil
+BR,individual ou familiar,intermediário,atributos,2598630,202112,Brasil
+BR,individual ou familiar,premium,atributos,290180,202112,Brasil
+BR,individual ou familiar,sem correspondência,nenhuma,8995,202112,Brasil
+BR,outros,sem correspondência,nenhuma,32993,202112,Brasil
+AC,coletivo empresarial,ambulatorial,atributos,31,202112,UF
+AC,coletivo empresarial,básico,atributos,4064,202112,UF
+AC,coletivo empresarial,intermediário,atributos,7700,202112,UF
+AC,coletivo empresarial,premium,atributos,8058,202112,UF
+AC,coletivo empresarial,sem correspondência,nenhuma,20,202112,UF
+AC,coletivo por adesão,ambulatorial,atributos,124,202112,UF
+AC,coletivo por adesão,básico,atributos,1738,202112,UF
+AC,coletivo por adesão,intermediário,atributos,12199,202112,UF
+AC,coletivo por adesão,premium,atributos,444,202112,UF
+AC,coletivo por adesão,sem correspondência,nenhuma,2,202112,UF
+AC,individual ou familiar,ambulatorial,atributos,10,202112,UF
+AC,individual ou familiar,básico,atributos,1149,202112,UF
+AC,individual ou familiar,intermediário,atributos,7665,202112,UF
+AC,individual ou familiar,premium,atributos,40,202112,UF
+AC,outros,sem correspondência,nenhuma,110,202112,UF
+AL,coletivo empresarial,ambulatorial,atributos,1625,202112,UF
+AL,coletivo empresarial,básico,atributos,77851,202112,UF
+AL,coletivo empresarial,intermediário,atributos,47515,202112,UF
+AL,coletivo empresarial,premium,atributos,54656,202112,UF
+AL,coletivo empresarial,sem correspondência,nenhuma,8,202112,UF
+AL,coletivo por adesão,ambulatorial,atributos,77,202112,UF
+AL,coletivo por adesão,básico,atributos,29625,202112,UF
+AL,coletivo por adesão,intermediário,atributos,37389,202112,UF
+AL,coletivo por adesão,premium,atributos,3401,202112,UF
+AL,coletivo por adesão,sem correspondência,nenhuma,17,202112,UF
+AL,individual ou familiar,ambulatorial,atributos,2401,202112,UF
+AL,individual ou familiar,básico,atributos,76283,202112,UF
+AL,individual ou familiar,intermediário,atributos,41441,202112,UF
+AL,individual ou familiar,premium,atributos,777,202112,UF
+AL,individual ou familiar,sem correspondência,nenhuma,3,202112,UF
+AL,outros,sem correspondência,nenhuma,55,202112,UF
+AM,coletivo empresarial,ambulatorial,atributos,2670,202112,UF
+AM,coletivo empresarial,básico,atributos,325121,202112,UF
+AM,coletivo empresarial,intermediário,atributos,55525,202112,UF
+AM,coletivo empresarial,premium,atributos,75549,202112,UF
+AM,coletivo empresarial,sem correspondência,nenhuma,5,202112,UF
+AM,coletivo por adesão,ambulatorial,atributos,296,202112,UF
+AM,coletivo por adesão,básico,atributos,36767,202112,UF
+AM,coletivo por adesão,intermediário,atributos,16643,202112,UF
+AM,coletivo por adesão,premium,atributos,3581,202112,UF
+AM,coletivo por adesão,sem correspondência,nenhuma,16,202112,UF
+AM,individual ou familiar,ambulatorial,atributos,3355,202112,UF
+AM,individual ou familiar,básico,atributos,25049,202112,UF
+AM,individual ou familiar,intermediário,atributos,18456,202112,UF
+AM,individual ou familiar,premium,atributos,4726,202112,UF
+AM,individual ou familiar,sem correspondência,nenhuma,6,202112,UF
+AM,outros,sem correspondência,nenhuma,157,202112,UF
+AP,coletivo empresarial,ambulatorial,atributos,54,202112,UF
+AP,coletivo empresarial,básico,atributos,5911,202112,UF
+AP,coletivo empresarial,intermediário,atributos,19097,202112,UF
+AP,coletivo empresarial,premium,atributos,18905,202112,UF
+AP,coletivo por adesão,ambulatorial,atributos,3,202112,UF
+AP,coletivo por adesão,básico,atributos,177,202112,UF
+AP,coletivo por adesão,intermediário,atributos,2400,202112,UF
+AP,coletivo por adesão,premium,atributos,1304,202112,UF
+AP,individual ou familiar,básico,atributos,7821,202112,UF
+AP,individual ou familiar,intermediário,atributos,7705,202112,UF
+AP,individual ou familiar,premium,atributos,148,202112,UF
+AP,outros,sem correspondência,nenhuma,149,202112,UF
+BA,coletivo empresarial,ambulatorial,atributos,14747,202112,UF
+BA,coletivo empresarial,básico,atributos,583742,202112,UF
+BA,coletivo empresarial,intermediário,atributos,306028,202112,UF
+BA,coletivo empresarial,premium,atributos,293366,202112,UF
+BA,coletivo empresarial,sem correspondência,nenhuma,31,202112,UF
+BA,coletivo por adesão,ambulatorial,atributos,1397,202112,UF
+BA,coletivo por adesão,básico,atributos,61938,202112,UF
+BA,coletivo por adesão,intermediário,atributos,58373,202112,UF
+BA,coletivo por adesão,premium,atributos,16165,202112,UF
+BA,coletivo por adesão,sem correspondência,nenhuma,18,202112,UF
+BA,individual ou familiar,ambulatorial,atributos,45023,202112,UF
+BA,individual ou familiar,básico,atributos,118653,202112,UF
+BA,individual ou familiar,intermediário,atributos,80991,202112,UF
+BA,individual ou familiar,premium,atributos,12997,202112,UF
+BA,individual ou familiar,sem correspondência,nenhuma,2,202112,UF
+BA,outros,sem correspondência,nenhuma,509,202112,UF
+CE,coletivo empresarial,ambulatorial,atributos,17177,202112,UF
+CE,coletivo empresarial,básico,atributos,490389,202112,UF
+CE,coletivo empresarial,intermediário,atributos,185366,202112,UF
+CE,coletivo empresarial,premium,atributos,115419,202112,UF
+CE,coletivo empresarial,sem correspondência,nenhuma,13,202112,UF
+CE,coletivo por adesão,ambulatorial,atributos,675,202112,UF
+CE,coletivo por adesão,básico,atributos,44786,202112,UF
+CE,coletivo por adesão,intermediário,atributos,80912,202112,UF
+CE,coletivo por adesão,premium,atributos,29487,202112,UF
+CE,coletivo por adesão,sem correspondência,nenhuma,45,202112,UF
+CE,individual ou familiar,ambulatorial,atributos,23547,202112,UF
+CE,individual ou familiar,básico,atributos,194987,202112,UF
+CE,individual ou familiar,intermediário,atributos,105243,202112,UF
+CE,individual ou familiar,premium,atributos,23668,202112,UF
+CE,individual ou familiar,sem correspondência,nenhuma,17,202112,UF
+CE,outros,sem correspondência,nenhuma,280,202112,UF
+DF,coletivo empresarial,ambulatorial,atributos,33776,202112,UF
+DF,coletivo empresarial,básico,atributos,88721,202112,UF
+DF,coletivo empresarial,intermediário,atributos,241839,202112,UF
+DF,coletivo empresarial,premium,atributos,305916,202112,UF
+DF,coletivo empresarial,sem correspondência,nenhuma,288,202112,UF
+DF,coletivo por adesão,ambulatorial,atributos,46224,202112,UF
+DF,coletivo por adesão,básico,atributos,53550,202112,UF
+DF,coletivo por adesão,intermediário,atributos,77006,202112,UF
+DF,coletivo por adesão,premium,atributos,40213,202112,UF
+DF,coletivo por adesão,sem correspondência,nenhuma,120,202112,UF
+DF,individual ou familiar,ambulatorial,atributos,498,202112,UF
+DF,individual ou familiar,básico,atributos,9975,202112,UF
+DF,individual ou familiar,intermediário,atributos,19379,202112,UF
+DF,individual ou familiar,premium,atributos,4318,202112,UF
+DF,individual ou familiar,sem correspondência,nenhuma,9,202112,UF
+DF,outros,sem correspondência,nenhuma,1394,202112,UF
+ES,coletivo empresarial,ambulatorial,atributos,185608,202112,UF
+ES,coletivo empresarial,básico,atributos,427238,202112,UF
+ES,coletivo empresarial,intermediário,atributos,172280,202112,UF
+ES,coletivo empresarial,premium,atributos,100919,202112,UF
+ES,coletivo empresarial,sem correspondência,nenhuma,274,202112,UF
+ES,coletivo por adesão,ambulatorial,atributos,7809,202112,UF
+ES,coletivo por adesão,básico,atributos,99187,202112,UF
+ES,coletivo por adesão,intermediário,atributos,70532,202112,UF
+ES,coletivo por adesão,premium,atributos,3077,202112,UF
+ES,coletivo por adesão,sem correspondência,nenhuma,7309,202112,UF
+ES,individual ou familiar,ambulatorial,atributos,1839,202112,UF
+ES,individual ou familiar,básico,atributos,67354,202112,UF
+ES,individual ou familiar,intermediário,atributos,53222,202112,UF
+ES,individual ou familiar,premium,atributos,6878,202112,UF
+ES,individual ou familiar,sem correspondência,nenhuma,1618,202112,UF
+ES,outros,sem correspondência,nenhuma,303,202112,UF
+GO,coletivo empresarial,ambulatorial,atributos,8319,202112,UF
+GO,coletivo empresarial,básico,atributos,467614,202112,UF
+GO,coletivo empresarial,intermediário,atributos,655182,202112,UF
+GO,coletivo empresarial,premium,atributos,128120,202112,UF
+GO,coletivo empresarial,sem correspondência,nenhuma,7,202112,UF
+GO,coletivo por adesão,ambulatorial,atributos,8813,202112,UF
+GO,coletivo por adesão,básico,atributos,43655,202112,UF
+GO,coletivo por adesão,intermediário,atributos,47118,202112,UF
+GO,coletivo por adesão,premium,atributos,3745,202112,UF
+GO,coletivo por adesão,sem correspondência,nenhuma,46,202112,UF
+GO,individual ou familiar,ambulatorial,atributos,8983,202112,UF
+GO,individual ou familiar,básico,atributos,281493,202112,UF
+GO,individual ou familiar,intermediário,atributos,64444,202112,UF
+GO,individual ou familiar,premium,atributos,1166,202112,UF
+GO,individual ou familiar,sem correspondência,nenhuma,1,202112,UF
+GO,outros,sem correspondência,nenhuma,404,202112,UF
+MA,coletivo empresarial,ambulatorial,atributos,6775,202112,UF
+MA,coletivo empresarial,básico,atributos,129808,202112,UF
+MA,coletivo empresarial,intermediário,atributos,80089,202112,UF
+MA,coletivo empresarial,premium,atributos,111635,202112,UF
+MA,coletivo empresarial,sem correspondência,nenhuma,2,202112,UF
+MA,coletivo por adesão,ambulatorial,atributos,4250,202112,UF
+MA,coletivo por adesão,básico,atributos,9169,202112,UF
+MA,coletivo por adesão,intermediário,atributos,24163,202112,UF
+MA,coletivo por adesão,premium,atributos,6542,202112,UF
+MA,coletivo por adesão,sem correspondência,nenhuma,69,202112,UF
+MA,individual ou familiar,ambulatorial,atributos,1065,202112,UF
+MA,individual ou familiar,básico,atributos,66189,202112,UF
+MA,individual ou familiar,intermediário,atributos,35216,202112,UF
+MA,individual ou familiar,premium,atributos,1520,202112,UF
+MA,individual ou familiar,sem correspondência,nenhuma,5,202112,UF
+MA,outros,sem correspondência,nenhuma,752,202112,UF
+MG,coletivo empresarial,ambulatorial,atributos,246813,202112,UF
+MG,coletivo empresarial,básico,atributos,2444856,202112,UF
+MG,coletivo empresarial,intermediário,atributos,686168,202112,UF
+MG,coletivo empresarial,premium,atributos,479350,202112,UF
+MG,coletivo empresarial,sem correspondência,nenhuma,2315,202112,UF
+MG,coletivo por adesão,ambulatorial,atributos,50664,202112,UF
+MG,coletivo por adesão,básico,atributos,437127,202112,UF
+MG,coletivo por adesão,intermediário,atributos,378912,202112,UF
+MG,coletivo por adesão,premium,atributos,24335,202112,UF
+MG,coletivo por adesão,sem correspondência,nenhuma,75,202112,UF
+MG,individual ou familiar,ambulatorial,atributos,56091,202112,UF
+MG,individual ou familiar,básico,atributos,419118,202112,UF
+MG,individual ou familiar,intermediário,atributos,178644,202112,UF
+MG,individual ou familiar,premium,atributos,3571,202112,UF
+MG,individual ou familiar,sem correspondência,nenhuma,2991,202112,UF
+MG,outros,sem correspondência,nenhuma,7926,202112,UF
+MS,coletivo empresarial,ambulatorial,atributos,1738,202112,UF
+MS,coletivo empresarial,básico,atributos,242044,202112,UF
+MS,coletivo empresarial,intermediário,atributos,200922,202112,UF
+MS,coletivo empresarial,premium,atributos,38804,202112,UF
+MS,coletivo empresarial,sem correspondência,nenhuma,4,202112,UF
+MS,coletivo por adesão,ambulatorial,atributos,97,202112,UF
+MS,coletivo por adesão,básico,atributos,29464,202112,UF
+MS,coletivo por adesão,intermediário,atributos,27530,202112,UF
+MS,coletivo por adesão,premium,atributos,7930,202112,UF
+MS,coletivo por adesão,sem correspondência,nenhuma,9,202112,UF
+MS,individual ou familiar,ambulatorial,atributos,10,202112,UF
+MS,individual ou familiar,básico,atributos,47259,202112,UF
+MS,individual ou familiar,intermediário,atributos,18348,202112,UF
+MS,individual ou familiar,premium,atributos,2281,202112,UF
+MS,outros,sem correspondência,nenhuma,86,202112,UF
+MT,coletivo empresarial,ambulatorial,atributos,644,202112,UF
+MT,coletivo empresarial,básico,atributos,267962,202112,UF
+MT,coletivo empresarial,intermediário,atributos,105566,202112,UF
+MT,coletivo empresarial,premium,atributos,70195,202112,UF
+MT,coletivo empresarial,sem correspondência,nenhuma,4,202112,UF
+MT,coletivo por adesão,ambulatorial,atributos,9,202112,UF
+MT,coletivo por adesão,básico,atributos,40923,202112,UF
+MT,coletivo por adesão,intermediário,atributos,45392,202112,UF
+MT,coletivo por adesão,premium,atributos,3250,202112,UF
+MT,coletivo por adesão,sem correspondência,nenhuma,13,202112,UF
+MT,individual ou familiar,ambulatorial,atributos,69,202112,UF
+MT,individual ou familiar,básico,atributos,67017,202112,UF
+MT,individual ou familiar,intermediário,atributos,18446,202112,UF
+MT,individual ou familiar,premium,atributos,1626,202112,UF
+MT,outros,sem correspondência,nenhuma,229,202112,UF
+PA,coletivo empresarial,ambulatorial,atributos,2769,202112,UF
+PA,coletivo empresarial,básico,atributos,211817,202112,UF
+PA,coletivo empresarial,intermediário,atributos,116361,202112,UF
+PA,coletivo empresarial,premium,atributos,165207,202112,UF
+PA,coletivo empresarial,sem correspondência,nenhuma,18,202112,UF
+PA,coletivo por adesão,ambulatorial,atributos,1098,202112,UF
+PA,coletivo por adesão,básico,atributos,17010,202112,UF
+PA,coletivo por adesão,intermediário,atributos,37167,202112,UF
+PA,coletivo por adesão,premium,atributos,18347,202112,UF
+PA,coletivo por adesão,sem correspondência,nenhuma,25,202112,UF
+PA,individual ou familiar,ambulatorial,atributos,7531,202112,UF
+PA,individual ou familiar,básico,atributos,151810,202112,UF
+PA,individual ou familiar,intermediário,atributos,89934,202112,UF
+PA,individual ou familiar,premium,atributos,27217,202112,UF
+PA,individual ou familiar,sem correspondência,nenhuma,2,202112,UF
+PA,outros,sem correspondência,nenhuma,535,202112,UF
+PB,coletivo empresarial,ambulatorial,atributos,5353,202112,UF
+PB,coletivo empresarial,básico,atributos,86490,202112,UF
+PB,coletivo empresarial,intermediário,atributos,81455,202112,UF
+PB,coletivo empresarial,premium,atributos,61433,202112,UF
+PB,coletivo empresarial,sem correspondência,nenhuma,5,202112,UF
+PB,coletivo por adesão,ambulatorial,atributos,211,202112,UF
+PB,coletivo por adesão,básico,atributos,25741,202112,UF
+PB,coletivo por adesão,intermediário,atributos,45821,202112,UF
+PB,coletivo por adesão,premium,atributos,5857,202112,UF
+PB,coletivo por adesão,sem correspondência,nenhuma,18,202112,UF
+PB,individual ou familiar,ambulatorial,atributos,3396,202112,UF
+PB,individual ou familiar,básico,atributos,70167,202112,UF
+PB,individual ou familiar,intermediário,atributos,44280,202112,UF
+PB,individual ou familiar,premium,atributos,407,202112,UF
+PB,individual ou familiar,sem correspondência,nenhuma,5,202112,UF
+PB,outros,sem correspondência,nenhuma,178,202112,UF
+PE,coletivo empresarial,ambulatorial,atributos,5839,202112,UF
+PE,coletivo empresarial,básico,atributos,349999,202112,UF
+PE,coletivo empresarial,intermediário,atributos,198057,202112,UF
+PE,coletivo empresarial,premium,atributos,201165,202112,UF
+PE,coletivo empresarial,sem correspondência,nenhuma,92,202112,UF
+PE,coletivo por adesão,ambulatorial,atributos,434,202112,UF
+PE,coletivo por adesão,básico,atributos,158205,202112,UF
+PE,coletivo por adesão,intermediário,atributos,74447,202112,UF
+PE,coletivo por adesão,premium,atributos,8683,202112,UF
+PE,coletivo por adesão,sem correspondência,nenhuma,33,202112,UF
+PE,individual ou familiar,ambulatorial,atributos,4221,202112,UF
+PE,individual ou familiar,básico,atributos,243640,202112,UF
+PE,individual ou familiar,intermediário,atributos,106016,202112,UF
+PE,individual ou familiar,premium,atributos,9985,202112,UF
+PE,individual ou familiar,sem correspondência,nenhuma,2,202112,UF
+PE,outros,sem correspondência,nenhuma,1860,202112,UF
+PI,coletivo empresarial,ambulatorial,atributos,597,202112,UF
+PI,coletivo empresarial,básico,atributos,45433,202112,UF
+PI,coletivo empresarial,intermediário,atributos,67282,202112,UF
+PI,coletivo empresarial,premium,atributos,31291,202112,UF
+PI,coletivo empresarial,sem correspondência,nenhuma,11,202112,UF
+PI,coletivo por adesão,ambulatorial,atributos,234,202112,UF
+PI,coletivo por adesão,básico,atributos,4736,202112,UF
+PI,coletivo por adesão,intermediário,atributos,39506,202112,UF
+PI,coletivo por adesão,premium,atributos,1284,202112,UF
+PI,coletivo por adesão,sem correspondência,nenhuma,27,202112,UF
+PI,individual ou familiar,ambulatorial,atributos,8939,202112,UF
+PI,individual ou familiar,básico,atributos,53001,202112,UF
+PI,individual ou familiar,intermediário,atributos,101632,202112,UF
+PI,individual ou familiar,premium,atributos,7523,202112,UF
+PI,individual ou familiar,sem correspondência,nenhuma,23,202112,UF
+PI,outros,sem correspondência,nenhuma,150,202112,UF
+PR,coletivo empresarial,ambulatorial,atributos,10211,202112,UF
+PR,coletivo empresarial,básico,atributos,1048434,202112,UF
+PR,coletivo empresarial,intermediário,atributos,513028,202112,UF
+PR,coletivo empresarial,premium,atributos,278821,202112,UF
+PR,coletivo empresarial,sem correspondência,nenhuma,941,202112,UF
+PR,coletivo por adesão,ambulatorial,atributos,8045,202112,UF
+PR,coletivo por adesão,básico,atributos,118840,202112,UF
+PR,coletivo por adesão,intermediário,atributos,170840,202112,UF
+PR,coletivo por adesão,premium,atributos,93768,202112,UF
+PR,coletivo por adesão,sem correspondência,nenhuma,20,202112,UF
+PR,individual ou familiar,ambulatorial,atributos,977,202112,UF
+PR,individual ou familiar,básico,atributos,459919,202112,UF
+PR,individual ou familiar,intermediário,atributos,186785,202112,UF
+PR,individual ou familiar,premium,atributos,66764,202112,UF
+PR,individual ou familiar,sem correspondência,nenhuma,229,202112,UF
+PR,outros,sem correspondência,nenhuma,272,202112,UF
+RJ,coletivo empresarial,ambulatorial,atributos,31212,202112,UF
+RJ,coletivo empresarial,básico,atributos,1270263,202112,UF
+RJ,coletivo empresarial,intermediário,atributos,1024022,202112,UF
+RJ,coletivo empresarial,premium,atributos,1150276,202112,UF
+RJ,coletivo empresarial,sem correspondência,nenhuma,452,202112,UF
+RJ,coletivo por adesão,ambulatorial,atributos,11970,202112,UF
+RJ,coletivo por adesão,básico,atributos,363614,202112,UF
+RJ,coletivo por adesão,intermediário,atributos,271956,202112,UF
+RJ,coletivo por adesão,premium,atributos,74673,202112,UF
+RJ,coletivo por adesão,sem correspondência,nenhuma,324447,202112,UF
+RJ,individual ou familiar,ambulatorial,atributos,186296,202112,UF
+RJ,individual ou familiar,básico,atributos,318715,202112,UF
+RJ,individual ou familiar,intermediário,atributos,310665,202112,UF
+RJ,individual ou familiar,premium,atributos,45487,202112,UF
+RJ,individual ou familiar,sem correspondência,nenhuma,501,202112,UF
+RJ,outros,sem correspondência,nenhuma,2063,202112,UF
+RN,coletivo empresarial,ambulatorial,atributos,2095,202112,UF
+RN,coletivo empresarial,básico,atributos,201065,202112,UF
+RN,coletivo empresarial,intermediário,atributos,72443,202112,UF
+RN,coletivo empresarial,premium,atributos,45748,202112,UF
+RN,coletivo empresarial,sem correspondência,nenhuma,51,202112,UF
+RN,coletivo por adesão,ambulatorial,atributos,31,202112,UF
+RN,coletivo por adesão,básico,atributos,66106,202112,UF
+RN,coletivo por adesão,intermediário,atributos,19490,202112,UF
+RN,coletivo por adesão,premium,atributos,2470,202112,UF
+RN,coletivo por adesão,sem correspondência,nenhuma,24,202112,UF
+RN,individual ou familiar,ambulatorial,atributos,1322,202112,UF
+RN,individual ou familiar,básico,atributos,139712,202112,UF
+RN,individual ou familiar,intermediário,atributos,26598,202112,UF
+RN,individual ou familiar,premium,atributos,908,202112,UF
+RN,individual ou familiar,sem correspondência,nenhuma,17,202112,UF
+RN,outros,sem correspondência,nenhuma,99,202112,UF
+RO,coletivo empresarial,ambulatorial,atributos,696,202112,UF
+RO,coletivo empresarial,básico,atributos,24951,202112,UF
+RO,coletivo empresarial,intermediário,atributos,22423,202112,UF
+RO,coletivo empresarial,premium,atributos,26494,202112,UF
+RO,coletivo empresarial,sem correspondência,nenhuma,7,202112,UF
+RO,coletivo por adesão,ambulatorial,atributos,14,202112,UF
+RO,coletivo por adesão,básico,atributos,28459,202112,UF
+RO,coletivo por adesão,intermediário,atributos,28980,202112,UF
+RO,coletivo por adesão,premium,atributos,849,202112,UF
+RO,coletivo por adesão,sem correspondência,nenhuma,6,202112,UF
+RO,individual ou familiar,ambulatorial,atributos,107,202112,UF
+RO,individual ou familiar,básico,atributos,8716,202112,UF
+RO,individual ou familiar,intermediário,atributos,13084,202112,UF
+RO,individual ou familiar,premium,atributos,409,202112,UF
+RO,outros,sem correspondência,nenhuma,165,202112,UF
+RR,coletivo empresarial,ambulatorial,atributos,22,202112,UF
+RR,coletivo empresarial,básico,atributos,1377,202112,UF
+RR,coletivo empresarial,intermediário,atributos,11973,202112,UF
+RR,coletivo empresarial,premium,atributos,7502,202112,UF
+RR,coletivo por adesão,ambulatorial,atributos,6,202112,UF
+RR,coletivo por adesão,básico,atributos,179,202112,UF
+RR,coletivo por adesão,intermediário,atributos,2459,202112,UF
+RR,coletivo por adesão,premium,atributos,141,202112,UF
+RR,individual ou familiar,básico,atributos,890,202112,UF
+RR,individual ou familiar,intermediário,atributos,6377,202112,UF
+RR,individual ou familiar,premium,atributos,65,202112,UF
+RR,outros,sem correspondência,nenhuma,46,202112,UF
+RS,coletivo empresarial,ambulatorial,atributos,184346,202112,UF
+RS,coletivo empresarial,básico,atributos,947464,202112,UF
+RS,coletivo empresarial,intermediário,atributos,310692,202112,UF
+RS,coletivo empresarial,premium,atributos,191115,202112,UF
+RS,coletivo empresarial,sem correspondência,nenhuma,95045,202112,UF
+RS,coletivo por adesão,ambulatorial,atributos,35926,202112,UF
+RS,coletivo por adesão,básico,atributos,231921,202112,UF
+RS,coletivo por adesão,intermediário,atributos,126190,202112,UF
+RS,coletivo por adesão,premium,atributos,13730,202112,UF
+RS,coletivo por adesão,sem correspondência,nenhuma,37084,202112,UF
+RS,individual ou familiar,ambulatorial,atributos,37704,202112,UF
+RS,individual ou familiar,básico,atributos,237494,202112,UF
+RS,individual ou familiar,intermediário,atributos,64010,202112,UF
+RS,individual ou familiar,premium,atributos,2761,202112,UF
+RS,individual ou familiar,sem correspondência,nenhuma,2588,202112,UF
+RS,outros,sem correspondência,nenhuma,735,202112,UF
+SC,coletivo empresarial,ambulatorial,atributos,25585,202112,UF
+SC,coletivo empresarial,básico,atributos,761401,202112,UF
+SC,coletivo empresarial,intermediário,atributos,295238,202112,UF
+SC,coletivo empresarial,premium,atributos,120336,202112,UF
+SC,coletivo empresarial,sem correspondência,nenhuma,127,202112,UF
+SC,coletivo por adesão,ambulatorial,atributos,21735,202112,UF
+SC,coletivo por adesão,básico,atributos,67103,202112,UF
+SC,coletivo por adesão,intermediário,atributos,89072,202112,UF
+SC,coletivo por adesão,premium,atributos,12600,202112,UF
+SC,coletivo por adesão,sem correspondência,nenhuma,74,202112,UF
+SC,individual ou familiar,ambulatorial,atributos,933,202112,UF
+SC,individual ou familiar,básico,atributos,135220,202112,UF
+SC,individual ou familiar,intermediário,atributos,47698,202112,UF
+SC,individual ou familiar,premium,atributos,3958,202112,UF
+SC,individual ou familiar,sem correspondência,nenhuma,7,202112,UF
+SC,outros,sem correspondência,nenhuma,210,202112,UF
+SE,coletivo empresarial,ambulatorial,atributos,1290,202112,UF
+SE,coletivo empresarial,básico,atributos,86159,202112,UF
+SE,coletivo empresarial,intermediário,atributos,57852,202112,UF
+SE,coletivo empresarial,premium,atributos,42731,202112,UF
+SE,coletivo empresarial,sem correspondência,nenhuma,1,202112,UF
+SE,coletivo por adesão,ambulatorial,atributos,138,202112,UF
+SE,coletivo por adesão,básico,atributos,9027,202112,UF
+SE,coletivo por adesão,intermediário,atributos,20575,202112,UF
+SE,coletivo por adesão,premium,atributos,2384,202112,UF
+SE,coletivo por adesão,sem correspondência,nenhuma,14,202112,UF
+SE,individual ou familiar,ambulatorial,atributos,2534,202112,UF
+SE,individual ou familiar,básico,atributos,75205,202112,UF
+SE,individual ou familiar,intermediário,atributos,23018,202112,UF
+SE,individual ou familiar,premium,atributos,253,202112,UF
+SE,individual ou familiar,sem correspondência,nenhuma,2,202112,UF
+SE,outros,sem correspondência,nenhuma,111,202112,UF
+SP,coletivo empresarial,ambulatorial,atributos,52287,202112,UF
+SP,coletivo empresarial,básico,atributos,6804664,202112,UF
+SP,coletivo empresarial,intermediário,atributos,2568338,202112,UF
+SP,coletivo empresarial,premium,atributos,3316506,202112,UF
+SP,coletivo empresarial,sem correspondência,nenhuma,307,202112,UF
+SP,coletivo por adesão,ambulatorial,atributos,16614,202112,UF
+SP,coletivo por adesão,básico,atributos,792293,202112,UF
+SP,coletivo por adesão,intermediário,atributos,509168,202112,UF
+SP,coletivo por adesão,premium,atributos,274218,202112,UF
+SP,coletivo por adesão,sem correspondência,nenhuma,385,202112,UF
+SP,individual ou familiar,ambulatorial,atributos,16491,202112,UF
+SP,individual ou familiar,básico,atributos,2285052,202112,UF
+SP,individual ou familiar,intermediário,atributos,922341,202112,UF
+SP,individual ou familiar,premium,atributos,60205,202112,UF
+SP,individual ou familiar,sem correspondência,nenhuma,960,202112,UF
+SP,outros,sem correspondência,nenhuma,10443,202112,UF
+TO,coletivo empresarial,ambulatorial,atributos,216,202112,UF
+TO,coletivo empresarial,básico,atributos,26785,202112,UF
+TO,coletivo empresarial,intermediário,atributos,24719,202112,UF
+TO,coletivo empresarial,premium,atributos,23757,202112,UF
+TO,coletivo empresarial,sem correspondência,nenhuma,87,202112,UF
+TO,coletivo por adesão,ambulatorial,atributos,96,202112,UF
+TO,coletivo por adesão,básico,atributos,15442,202112,UF
+TO,coletivo por adesão,intermediário,atributos,13810,202112,UF
+TO,coletivo por adesão,premium,atributos,1237,202112,UF
+TO,coletivo por adesão,sem correspondência,nenhuma,11,202112,UF
+TO,individual ou familiar,ambulatorial,atributos,2,202112,UF
+TO,individual ou familiar,básico,atributos,5379,202112,UF
+TO,individual ou familiar,intermediário,atributos,3290,202112,UF
+TO,individual ou familiar,premium,atributos,299,202112,UF
+TO,outros,sem correspondência,nenhuma,119,202112,UF
+XX,coletivo empresarial,ambulatorial,atributos,435,202112,UF
+XX,coletivo empresarial,básico,atributos,15134,202112,UF
+XX,coletivo empresarial,intermediário,atributos,7429,202112,UF
+XX,coletivo empresarial,premium,atributos,629,202112,UF
+XX,coletivo empresarial,sem correspondência,nenhuma,611,202112,UF
+XX,coletivo por adesão,ambulatorial,atributos,95,202112,UF
+XX,coletivo por adesão,básico,atributos,5299,202112,UF
+XX,coletivo por adesão,intermediário,atributos,2650,202112,UF
+XX,coletivo por adesão,premium,atributos,154,202112,UF
+XX,coletivo por adesão,sem correspondência,nenhuma,1,202112,UF
+XX,individual ou familiar,ambulatorial,atributos,188,202112,UF
+XX,individual ou familiar,básico,atributos,3638,202112,UF
+XX,individual ou familiar,intermediário,atributos,3702,202112,UF
+XX,individual ou familiar,premium,atributos,223,202112,UF
+XX,individual ou familiar,sem correspondência,nenhuma,7,202112,UF
+XX,outros,sem correspondência,nenhuma,3653,202112,UF
+BR,coletivo empresarial,ambulatorial,atributos,875381,202206,Brasil
+BR,coletivo empresarial,básico,atributos,17742801,202206,Brasil
+BR,coletivo empresarial,intermediário,atributos,8260640,202206,Brasil
+BR,coletivo empresarial,premium,atributos,7631441,202206,Brasil
+BR,coletivo empresarial,sem correspondência,nenhuma,94497,202206,Brasil
+BR,coletivo por adesão,ambulatorial,atributos,213210,202206,Brasil
+BR,coletivo por adesão,básico,atributos,2806086,202206,Brasil
+BR,coletivo por adesão,intermediário,atributos,2312435,202206,Brasil
+BR,coletivo por adesão,premium,atributos,640676,202206,Brasil
+BR,coletivo por adesão,sem correspondência,nenhuma,374329,202206,Brasil
+BR,individual ou familiar,ambulatorial,atributos,431295,202206,Brasil
+BR,individual ou familiar,básico,atributos,5680952,202206,Brasil
+BR,individual ou familiar,intermediário,atributos,2559056,202206,Brasil
+BR,individual ou familiar,premium,atributos,281230,202206,Brasil
+BR,individual ou familiar,sem correspondência,nenhuma,7919,202206,Brasil
+BR,outros,sem correspondência,nenhuma,29581,202206,Brasil
+AC,coletivo empresarial,ambulatorial,atributos,26,202206,UF
+AC,coletivo empresarial,básico,atributos,3647,202206,UF
+AC,coletivo empresarial,intermediário,atributos,7984,202206,UF
+AC,coletivo empresarial,premium,atributos,8187,202206,UF
+AC,coletivo empresarial,sem correspondência,nenhuma,19,202206,UF
+AC,coletivo por adesão,ambulatorial,atributos,120,202206,UF
+AC,coletivo por adesão,básico,atributos,1795,202206,UF
+AC,coletivo por adesão,intermediário,atributos,12039,202206,UF
+AC,coletivo por adesão,premium,atributos,454,202206,UF
+AC,coletivo por adesão,sem correspondência,nenhuma,2,202206,UF
+AC,individual ou familiar,ambulatorial,atributos,9,202206,UF
+AC,individual ou familiar,básico,atributos,1259,202206,UF
+AC,individual ou familiar,intermediário,atributos,7566,202206,UF
+AC,individual ou familiar,premium,atributos,40,202206,UF
+AC,outros,sem correspondência,nenhuma,36,202206,UF
+AL,coletivo empresarial,ambulatorial,atributos,1479,202206,UF
+AL,coletivo empresarial,básico,atributos,80275,202206,UF
+AL,coletivo empresarial,intermediário,atributos,51996,202206,UF
+AL,coletivo empresarial,premium,atributos,52106,202206,UF
+AL,coletivo empresarial,sem correspondência,nenhuma,5,202206,UF
+AL,coletivo por adesão,ambulatorial,atributos,82,202206,UF
+AL,coletivo por adesão,básico,atributos,28768,202206,UF
+AL,coletivo por adesão,intermediário,atributos,36069,202206,UF
+AL,coletivo por adesão,premium,atributos,3330,202206,UF
+AL,coletivo por adesão,sem correspondência,nenhuma,17,202206,UF
+AL,individual ou familiar,ambulatorial,atributos,2737,202206,UF
+AL,individual ou familiar,básico,atributos,82447,202206,UF
+AL,individual ou familiar,intermediário,atributos,41562,202206,UF
+AL,individual ou familiar,premium,atributos,762,202206,UF
+AL,individual ou familiar,sem correspondência,nenhuma,3,202206,UF
+AL,outros,sem correspondência,nenhuma,50,202206,UF
+AM,coletivo empresarial,ambulatorial,atributos,2301,202206,UF
+AM,coletivo empresarial,básico,atributos,316525,202206,UF
+AM,coletivo empresarial,intermediário,atributos,56356,202206,UF
+AM,coletivo empresarial,premium,atributos,73856,202206,UF
+AM,coletivo empresarial,sem correspondência,nenhuma,5,202206,UF
+AM,coletivo por adesão,ambulatorial,atributos,290,202206,UF
+AM,coletivo por adesão,básico,atributos,33208,202206,UF
+AM,coletivo por adesão,intermediário,atributos,15343,202206,UF
+AM,coletivo por adesão,premium,atributos,3814,202206,UF
+AM,coletivo por adesão,sem correspondência,nenhuma,16,202206,UF
+AM,individual ou familiar,ambulatorial,atributos,3561,202206,UF
+AM,individual ou familiar,básico,atributos,25710,202206,UF
+AM,individual ou familiar,intermediário,atributos,17942,202206,UF
+AM,individual ou familiar,premium,atributos,4450,202206,UF
+AM,individual ou familiar,sem correspondência,nenhuma,6,202206,UF
+AM,outros,sem correspondência,nenhuma,117,202206,UF
+AP,coletivo empresarial,ambulatorial,atributos,42,202206,UF
+AP,coletivo empresarial,básico,atributos,5676,202206,UF
+AP,coletivo empresarial,intermediário,atributos,19201,202206,UF
+AP,coletivo empresarial,premium,atributos,18958,202206,UF
+AP,coletivo por adesão,básico,atributos,184,202206,UF
+AP,coletivo por adesão,intermediário,atributos,2392,202206,UF
+AP,coletivo por adesão,premium,atributos,1490,202206,UF
+AP,individual ou familiar,básico,atributos,7927,202206,UF
+AP,individual ou familiar,intermediário,atributos,7531,202206,UF
+AP,individual ou familiar,premium,atributos,144,202206,UF
+BA,coletivo empresarial,ambulatorial,atributos,15556,202206,UF
+BA,coletivo empresarial,básico,atributos,605994,202206,UF
+BA,coletivo empresarial,intermediário,atributos,305306,202206,UF
+BA,coletivo empresarial,premium,atributos,300565,202206,UF
+BA,coletivo empresarial,sem correspondência,nenhuma,30,202206,UF
+BA,coletivo por adesão,ambulatorial,atributos,1860,202206,UF
+BA,coletivo por adesão,básico,atributos,51934,202206,UF
+BA,coletivo por adesão,intermediário,atributos,58911,202206,UF
+BA,coletivo por adesão,premium,atributos,16763,202206,UF
+BA,coletivo por adesão,sem correspondência,nenhuma,18,202206,UF
+BA,individual ou familiar,ambulatorial,atributos,50909,202206,UF
+BA,individual ou familiar,básico,atributos,122557,202206,UF
+BA,individual ou familiar,intermediário,atributos,79745,202206,UF
+BA,individual ou familiar,premium,atributos,12688,202206,UF
+BA,individual ou familiar,sem correspondência,nenhuma,2,202206,UF
+BA,outros,sem correspondência,nenhuma,475,202206,UF
+CE,coletivo empresarial,ambulatorial,atributos,17865,202206,UF
+CE,coletivo empresarial,básico,atributos,517735,202206,UF
+CE,coletivo empresarial,intermediário,atributos,183242,202206,UF
+CE,coletivo empresarial,premium,atributos,116634,202206,UF
+CE,coletivo empresarial,sem correspondência,nenhuma,11,202206,UF
+CE,coletivo por adesão,ambulatorial,atributos,1308,202206,UF
+CE,coletivo por adesão,básico,atributos,42426,202206,UF
+CE,coletivo por adesão,intermediário,atributos,78094,202206,UF
+CE,coletivo por adesão,premium,atributos,29393,202206,UF
+CE,coletivo por adesão,sem correspondência,nenhuma,45,202206,UF
+CE,individual ou familiar,ambulatorial,atributos,27325,202206,UF
+CE,individual ou familiar,básico,atributos,200659,202206,UF
+CE,individual ou familiar,intermediário,atributos,103262,202206,UF
+CE,individual ou familiar,premium,atributos,23044,202206,UF
+CE,individual ou familiar,sem correspondência,nenhuma,15,202206,UF
+CE,outros,sem correspondência,nenhuma,263,202206,UF
+DF,coletivo empresarial,ambulatorial,atributos,46802,202206,UF
+DF,coletivo empresarial,básico,atributos,91061,202206,UF
+DF,coletivo empresarial,intermediário,atributos,232752,202206,UF
+DF,coletivo empresarial,premium,atributos,296817,202206,UF
+DF,coletivo empresarial,sem correspondência,nenhuma,293,202206,UF
+DF,coletivo por adesão,ambulatorial,atributos,47451,202206,UF
+DF,coletivo por adesão,básico,atributos,55963,202206,UF
+DF,coletivo por adesão,intermediário,atributos,74390,202206,UF
+DF,coletivo por adesão,premium,atributos,39301,202206,UF
+DF,coletivo por adesão,sem correspondência,nenhuma,229,202206,UF
+DF,individual ou familiar,ambulatorial,atributos,470,202206,UF
+DF,individual ou familiar,básico,atributos,10633,202206,UF
+DF,individual ou familiar,intermediário,atributos,19986,202206,UF
+DF,individual ou familiar,premium,atributos,4099,202206,UF
+DF,individual ou familiar,sem correspondência,nenhuma,6,202206,UF
+DF,outros,sem correspondência,nenhuma,627,202206,UF
+ES,coletivo empresarial,ambulatorial,atributos,209386,202206,UF
+ES,coletivo empresarial,básico,atributos,441940,202206,UF
+ES,coletivo empresarial,intermediário,atributos,174690,202206,UF
+ES,coletivo empresarial,premium,atributos,101693,202206,UF
+ES,coletivo empresarial,sem correspondência,nenhuma,143,202206,UF
+ES,coletivo por adesão,ambulatorial,atributos,7534,202206,UF
+ES,coletivo por adesão,básico,atributos,100587,202206,UF
+ES,coletivo por adesão,intermediário,atributos,69878,202206,UF
+ES,coletivo por adesão,premium,atributos,2989,202206,UF
+ES,coletivo por adesão,sem correspondência,nenhuma,7748,202206,UF
+ES,individual ou familiar,ambulatorial,atributos,2296,202206,UF
+ES,individual ou familiar,básico,atributos,70313,202206,UF
+ES,individual ou familiar,intermediário,atributos,52826,202206,UF
+ES,individual ou familiar,premium,atributos,6774,202206,UF
+ES,individual ou familiar,sem correspondência,nenhuma,1467,202206,UF
+ES,outros,sem correspondência,nenhuma,257,202206,UF
+GO,coletivo empresarial,ambulatorial,atributos,11697,202206,UF
+GO,coletivo empresarial,básico,atributos,472320,202206,UF
+GO,coletivo empresarial,intermediário,atributos,669969,202206,UF
+GO,coletivo empresarial,premium,atributos,133615,202206,UF
+GO,coletivo empresarial,sem correspondência,nenhuma,13,202206,UF
+GO,coletivo por adesão,ambulatorial,atributos,8192,202206,UF
+GO,coletivo por adesão,básico,atributos,49467,202206,UF
+GO,coletivo por adesão,intermediário,atributos,48502,202206,UF
+GO,coletivo por adesão,premium,atributos,3714,202206,UF
+GO,coletivo por adesão,sem correspondência,nenhuma,65,202206,UF
+GO,individual ou familiar,ambulatorial,atributos,9314,202206,UF
+GO,individual ou familiar,básico,atributos,291325,202206,UF
+GO,individual ou familiar,intermediário,atributos,66069,202206,UF
+GO,individual ou familiar,premium,atributos,1129,202206,UF
+GO,individual ou familiar,sem correspondência,nenhuma,1,202206,UF
+GO,outros,sem correspondência,nenhuma,365,202206,UF
+MA,coletivo empresarial,ambulatorial,atributos,4189,202206,UF
+MA,coletivo empresarial,básico,atributos,140531,202206,UF
+MA,coletivo empresarial,intermediário,atributos,77876,202206,UF
+MA,coletivo empresarial,premium,atributos,112730,202206,UF
+MA,coletivo empresarial,sem correspondência,nenhuma,2,202206,UF
+MA,coletivo por adesão,ambulatorial,atributos,4340,202206,UF
+MA,coletivo por adesão,básico,atributos,9779,202206,UF
+MA,coletivo por adesão,intermediário,atributos,24618,202206,UF
+MA,coletivo por adesão,premium,atributos,6468,202206,UF
+MA,coletivo por adesão,sem correspondência,nenhuma,69,202206,UF
+MA,individual ou familiar,ambulatorial,atributos,1007,202206,UF
+MA,individual ou familiar,básico,atributos,70796,202206,UF
+MA,individual ou familiar,intermediário,atributos,36263,202206,UF
+MA,individual ou familiar,premium,atributos,1507,202206,UF
+MA,individual ou familiar,sem correspondência,nenhuma,3,202206,UF
+MA,outros,sem correspondência,nenhuma,504,202206,UF
+MG,coletivo empresarial,ambulatorial,atributos,241102,202206,UF
+MG,coletivo empresarial,básico,atributos,2513948,202206,UF
+MG,coletivo empresarial,intermediário,atributos,698268,202206,UF
+MG,coletivo empresarial,premium,atributos,490386,202206,UF
+MG,coletivo empresarial,sem correspondência,nenhuma,1979,202206,UF
+MG,coletivo por adesão,ambulatorial,atributos,49244,202206,UF
+MG,coletivo por adesão,básico,atributos,446623,202206,UF
+MG,coletivo por adesão,intermediário,atributos,379756,202206,UF
+MG,coletivo por adesão,premium,atributos,24622,202206,UF
+MG,coletivo por adesão,sem correspondência,nenhuma,67,202206,UF
+MG,individual ou familiar,ambulatorial,atributos,56390,202206,UF
+MG,individual ou familiar,básico,atributos,421609,202206,UF
+MG,individual ou familiar,intermediário,atributos,175279,202206,UF
+MG,individual ou familiar,premium,atributos,3463,202206,UF
+MG,individual ou familiar,sem correspondência,nenhuma,2886,202206,UF
+MG,outros,sem correspondência,nenhuma,7610,202206,UF
+MS,coletivo empresarial,ambulatorial,atributos,1733,202206,UF
+MS,coletivo empresarial,básico,atributos,249737,202206,UF
+MS,coletivo empresarial,intermediário,atributos,205321,202206,UF
+MS,coletivo empresarial,premium,atributos,39543,202206,UF
+MS,coletivo empresarial,sem correspondência,nenhuma,5,202206,UF
+MS,coletivo por adesão,ambulatorial,atributos,82,202206,UF
+MS,coletivo por adesão,básico,atributos,29350,202206,UF
+MS,coletivo por adesão,intermediário,atributos,27761,202206,UF
+MS,coletivo por adesão,premium,atributos,7896,202206,UF
+MS,coletivo por adesão,sem correspondência,nenhuma,9,202206,UF
+MS,individual ou familiar,ambulatorial,atributos,10,202206,UF
+MS,individual ou familiar,básico,atributos,47199,202206,UF
+MS,individual ou familiar,intermediário,atributos,18374,202206,UF
+MS,individual ou familiar,premium,atributos,2281,202206,UF
+MS,outros,sem correspondência,nenhuma,78,202206,UF
+MT,coletivo empresarial,ambulatorial,atributos,591,202206,UF
+MT,coletivo empresarial,básico,atributos,276294,202206,UF
+MT,coletivo empresarial,intermediário,atributos,107679,202206,UF
+MT,coletivo empresarial,premium,atributos,73716,202206,UF
+MT,coletivo empresarial,sem correspondência,nenhuma,3,202206,UF
+MT,coletivo por adesão,ambulatorial,atributos,9,202206,UF
+MT,coletivo por adesão,básico,atributos,42006,202206,UF
+MT,coletivo por adesão,intermediário,atributos,44977,202206,UF
+MT,coletivo por adesão,premium,atributos,3144,202206,UF
+MT,coletivo por adesão,sem correspondência,nenhuma,13,202206,UF
+MT,individual ou familiar,ambulatorial,atributos,69,202206,UF
+MT,individual ou familiar,básico,atributos,68739,202206,UF
+MT,individual ou familiar,intermediário,atributos,18644,202206,UF
+MT,individual ou familiar,premium,atributos,1609,202206,UF
+MT,outros,sem correspondência,nenhuma,111,202206,UF
+PA,coletivo empresarial,ambulatorial,atributos,2350,202206,UF
+PA,coletivo empresarial,básico,atributos,204150,202206,UF
+PA,coletivo empresarial,intermediário,atributos,115269,202206,UF
+PA,coletivo empresarial,premium,atributos,166197,202206,UF
+PA,coletivo empresarial,sem correspondência,nenhuma,14,202206,UF
+PA,coletivo por adesão,ambulatorial,atributos,1206,202206,UF
+PA,coletivo por adesão,básico,atributos,16719,202206,UF
+PA,coletivo por adesão,intermediário,atributos,36959,202206,UF
+PA,coletivo por adesão,premium,atributos,18314,202206,UF
+PA,coletivo por adesão,sem correspondência,nenhuma,25,202206,UF
+PA,individual ou familiar,ambulatorial,atributos,8224,202206,UF
+PA,individual ou familiar,básico,atributos,155926,202206,UF
+PA,individual ou familiar,intermediário,atributos,88067,202206,UF
+PA,individual ou familiar,premium,atributos,26385,202206,UF
+PA,individual ou familiar,sem correspondência,nenhuma,2,202206,UF
+PA,outros,sem correspondência,nenhuma,88,202206,UF
+PB,coletivo empresarial,ambulatorial,atributos,4336,202206,UF
+PB,coletivo empresarial,básico,atributos,89011,202206,UF
+PB,coletivo empresarial,intermediário,atributos,81693,202206,UF
+PB,coletivo empresarial,premium,atributos,62801,202206,UF
+PB,coletivo empresarial,sem correspondência,nenhuma,6,202206,UF
+PB,coletivo por adesão,ambulatorial,atributos,242,202206,UF
+PB,coletivo por adesão,básico,atributos,26879,202206,UF
+PB,coletivo por adesão,intermediário,atributos,44064,202206,UF
+PB,coletivo por adesão,premium,atributos,5968,202206,UF
+PB,coletivo por adesão,sem correspondência,nenhuma,18,202206,UF
+PB,individual ou familiar,ambulatorial,atributos,3431,202206,UF
+PB,individual ou familiar,básico,atributos,74493,202206,UF
+PB,individual ou familiar,intermediário,atributos,43487,202206,UF
+PB,individual ou familiar,premium,atributos,397,202206,UF
+PB,individual ou familiar,sem correspondência,nenhuma,5,202206,UF
+PB,outros,sem correspondência,nenhuma,177,202206,UF
+PE,coletivo empresarial,ambulatorial,atributos,6175,202206,UF
+PE,coletivo empresarial,básico,atributos,351675,202206,UF
+PE,coletivo empresarial,intermediário,atributos,200541,202206,UF
+PE,coletivo empresarial,premium,atributos,201089,202206,UF
+PE,coletivo empresarial,sem correspondência,nenhuma,89,202206,UF
+PE,coletivo por adesão,ambulatorial,atributos,605,202206,UF
+PE,coletivo por adesão,básico,atributos,157924,202206,UF
+PE,coletivo por adesão,intermediário,atributos,74788,202206,UF
+PE,coletivo por adesão,premium,atributos,8592,202206,UF
+PE,coletivo por adesão,sem correspondência,nenhuma,33,202206,UF
+PE,individual ou familiar,ambulatorial,atributos,5255,202206,UF
+PE,individual ou familiar,básico,atributos,247901,202206,UF
+PE,individual ou familiar,intermediário,atributos,104120,202206,UF
+PE,individual ou familiar,premium,atributos,9809,202206,UF
+PE,individual ou familiar,sem correspondência,nenhuma,2,202206,UF
+PE,outros,sem correspondência,nenhuma,1786,202206,UF
+PI,coletivo empresarial,ambulatorial,atributos,574,202206,UF
+PI,coletivo empresarial,básico,atributos,46706,202206,UF
+PI,coletivo empresarial,intermediário,atributos,65812,202206,UF
+PI,coletivo empresarial,premium,atributos,31355,202206,UF
+PI,coletivo empresarial,sem correspondência,nenhuma,9,202206,UF
+PI,coletivo por adesão,ambulatorial,atributos,214,202206,UF
+PI,coletivo por adesão,básico,atributos,5000,202206,UF
+PI,coletivo por adesão,intermediário,atributos,40291,202206,UF
+PI,coletivo por adesão,premium,atributos,1289,202206,UF
+PI,coletivo por adesão,sem correspondência,nenhuma,27,202206,UF
+PI,individual ou familiar,ambulatorial,atributos,8784,202206,UF
+PI,individual ou familiar,básico,atributos,61039,202206,UF
+PI,individual ou familiar,intermediário,atributos,104328,202206,UF
+PI,individual ou familiar,premium,atributos,7443,202206,UF
+PI,individual ou familiar,sem correspondência,nenhuma,21,202206,UF
+PI,outros,sem correspondência,nenhuma,143,202206,UF
+PR,coletivo empresarial,ambulatorial,atributos,9392,202206,UF
+PR,coletivo empresarial,básico,atributos,1076384,202206,UF
+PR,coletivo empresarial,intermediário,atributos,513720,202206,UF
+PR,coletivo empresarial,premium,atributos,285981,202206,UF
+PR,coletivo empresarial,sem correspondência,nenhuma,889,202206,UF
+PR,coletivo por adesão,ambulatorial,atributos,8561,202206,UF
+PR,coletivo por adesão,básico,atributos,127196,202206,UF
+PR,coletivo por adesão,intermediário,atributos,171325,202206,UF
+PR,coletivo por adesão,premium,atributos,95313,202206,UF
+PR,coletivo por adesão,sem correspondência,nenhuma,20,202206,UF
+PR,individual ou familiar,ambulatorial,atributos,998,202206,UF
+PR,individual ou familiar,básico,atributos,468290,202206,UF
+PR,individual ou familiar,intermediário,atributos,184525,202206,UF
+PR,individual ou familiar,premium,atributos,65960,202206,UF
+PR,individual ou familiar,sem correspondência,nenhuma,222,202206,UF
+PR,outros,sem correspondência,nenhuma,234,202206,UF
+RJ,coletivo empresarial,ambulatorial,atributos,31622,202206,UF
+RJ,coletivo empresarial,básico,atributos,1279971,202206,UF
+RJ,coletivo empresarial,intermediário,atributos,1041889,202206,UF
+RJ,coletivo empresarial,premium,atributos,1171763,202206,UF
+RJ,coletivo empresarial,sem correspondência,nenhuma,426,202206,UF
+RJ,coletivo por adesão,ambulatorial,atributos,12032,202206,UF
+RJ,coletivo por adesão,básico,atributos,381707,202206,UF
+RJ,coletivo por adesão,intermediário,atributos,276508,202206,UF
+RJ,coletivo por adesão,premium,atributos,79122,202206,UF
+RJ,coletivo por adesão,sem correspondência,nenhuma,328755,202206,UF
+RJ,individual ou familiar,ambulatorial,atributos,188709,202206,UF
+RJ,individual ou familiar,básico,atributos,310166,202206,UF
+RJ,individual ou familiar,intermediário,atributos,302324,202206,UF
+RJ,individual ou familiar,premium,atributos,43696,202206,UF
+RJ,individual ou familiar,sem correspondência,nenhuma,493,202206,UF
+RJ,outros,sem correspondência,nenhuma,1988,202206,UF
+RN,coletivo empresarial,ambulatorial,atributos,2147,202206,UF
+RN,coletivo empresarial,básico,atributos,205839,202206,UF
+RN,coletivo empresarial,intermediário,atributos,71959,202206,UF
+RN,coletivo empresarial,premium,atributos,46721,202206,UF
+RN,coletivo empresarial,sem correspondência,nenhuma,22,202206,UF
+RN,coletivo por adesão,ambulatorial,atributos,36,202206,UF
+RN,coletivo por adesão,básico,atributos,60588,202206,UF
+RN,coletivo por adesão,intermediário,atributos,19548,202206,UF
+RN,coletivo por adesão,premium,atributos,2453,202206,UF
+RN,coletivo por adesão,sem correspondência,nenhuma,24,202206,UF
+RN,individual ou familiar,ambulatorial,atributos,1673,202206,UF
+RN,individual ou familiar,básico,atributos,146335,202206,UF
+RN,individual ou familiar,intermediário,atributos,26344,202206,UF
+RN,individual ou familiar,premium,atributos,863,202206,UF
+RN,individual ou familiar,sem correspondência,nenhuma,17,202206,UF
+RN,outros,sem correspondência,nenhuma,89,202206,UF
+RO,coletivo empresarial,ambulatorial,atributos,702,202206,UF
+RO,coletivo empresarial,básico,atributos,26583,202206,UF
+RO,coletivo empresarial,intermediário,atributos,23557,202206,UF
+RO,coletivo empresarial,premium,atributos,26971,202206,UF
+RO,coletivo empresarial,sem correspondência,nenhuma,7,202206,UF
+RO,coletivo por adesão,ambulatorial,atributos,13,202206,UF
+RO,coletivo por adesão,básico,atributos,28164,202206,UF
+RO,coletivo por adesão,intermediário,atributos,28899,202206,UF
+RO,coletivo por adesão,premium,atributos,900,202206,UF
+RO,coletivo por adesão,sem correspondência,nenhuma,6,202206,UF
+RO,individual ou familiar,ambulatorial,atributos,100,202206,UF
+RO,individual ou familiar,básico,atributos,9051,202206,UF
+RO,individual ou familiar,intermediário,atributos,12904,202206,UF
+RO,individual ou familiar,premium,atributos,403,202206,UF
+RO,outros,sem correspondência,nenhuma,57,202206,UF
+RR,coletivo empresarial,ambulatorial,atributos,20,202206,UF
+RR,coletivo empresarial,básico,atributos,1360,202206,UF
+RR,coletivo empresarial,intermediário,atributos,12596,202206,UF
+RR,coletivo empresarial,premium,atributos,7638,202206,UF
+RR,coletivo por adesão,ambulatorial,atributos,3,202206,UF
+RR,coletivo por adesão,básico,atributos,180,202206,UF
+RR,coletivo por adesão,intermediário,atributos,2465,202206,UF
+RR,coletivo por adesão,premium,atributos,156,202206,UF
+RR,individual ou familiar,básico,atributos,862,202206,UF
+RR,individual ou familiar,intermediário,atributos,6771,202206,UF
+RR,individual ou familiar,premium,atributos,65,202206,UF
+RR,outros,sem correspondência,nenhuma,8,202206,UF
+RS,coletivo empresarial,ambulatorial,atributos,186086,202206,UF
+RS,coletivo empresarial,básico,atributos,958801,202206,UF
+RS,coletivo empresarial,intermediário,atributos,311369,202206,UF
+RS,coletivo empresarial,premium,atributos,193764,202206,UF
+RS,coletivo empresarial,sem correspondência,nenhuma,89547,202206,UF
+RS,coletivo por adesão,ambulatorial,atributos,33441,202206,UF
+RS,coletivo por adesão,básico,atributos,232155,202206,UF
+RS,coletivo por adesão,intermediário,atributos,129234,202206,UF
+RS,coletivo por adesão,premium,atributos,13903,202206,UF
+RS,coletivo por adesão,sem correspondência,nenhuma,36499,202206,UF
+RS,individual ou familiar,ambulatorial,atributos,38229,202206,UF
+RS,individual ou familiar,básico,atributos,242398,202206,UF
+RS,individual ou familiar,intermediário,atributos,62982,202206,UF
+RS,individual ou familiar,premium,atributos,2693,202206,UF
+RS,individual ou familiar,sem correspondência,nenhuma,2507,202206,UF
+RS,outros,sem correspondência,nenhuma,638,202206,UF
+SC,coletivo empresarial,ambulatorial,atributos,25618,202206,UF
+SC,coletivo empresarial,básico,atributos,763871,202206,UF
+SC,coletivo empresarial,intermediário,atributos,311790,202206,UF
+SC,coletivo empresarial,premium,atributos,127620,202206,UF
+SC,coletivo empresarial,sem correspondência,nenhuma,101,202206,UF
+SC,coletivo por adesão,ambulatorial,atributos,20226,202206,UF
+SC,coletivo por adesão,básico,atributos,66927,202206,UF
+SC,coletivo por adesão,intermediário,atributos,89572,202206,UF
+SC,coletivo por adesão,premium,atributos,13518,202206,UF
+SC,coletivo por adesão,sem correspondência,nenhuma,75,202206,UF
+SC,individual ou familiar,ambulatorial,atributos,903,202206,UF
+SC,individual ou familiar,básico,atributos,137923,202206,UF
+SC,individual ou familiar,intermediário,atributos,47475,202206,UF
+SC,individual ou familiar,premium,atributos,3915,202206,UF
+SC,individual ou familiar,sem correspondência,nenhuma,6,202206,UF
+SC,outros,sem correspondência,nenhuma,194,202206,UF
+SE,coletivo empresarial,ambulatorial,atributos,1196,202206,UF
+SE,coletivo empresarial,básico,atributos,88912,202206,UF
+SE,coletivo empresarial,intermediário,atributos,57011,202206,UF
+SE,coletivo empresarial,premium,atributos,42541,202206,UF
+SE,coletivo empresarial,sem correspondência,nenhuma,1,202206,UF
+SE,coletivo por adesão,ambulatorial,atributos,187,202206,UF
+SE,coletivo por adesão,básico,atributos,7950,202206,UF
+SE,coletivo por adesão,intermediário,atributos,20494,202206,UF
+SE,coletivo por adesão,premium,atributos,2438,202206,UF
+SE,coletivo por adesão,sem correspondência,nenhuma,14,202206,UF
+SE,individual ou familiar,ambulatorial,atributos,3826,202206,UF
+SE,individual ou familiar,básico,atributos,80415,202206,UF
+SE,individual ou familiar,intermediário,atributos,22758,202206,UF
+SE,individual ou familiar,premium,atributos,240,202206,UF
+SE,individual ou familiar,sem correspondência,nenhuma,2,202206,UF
+SE,outros,sem correspondência,nenhuma,107,202206,UF
+SP,coletivo empresarial,ambulatorial,atributos,51585,202206,UF
+SP,coletivo empresarial,básico,atributos,6889891,202206,UF
+SP,coletivo empresarial,intermediário,atributos,2630277,202206,UF
+SP,coletivo empresarial,premium,atributos,3422683,202206,UF
+SP,coletivo empresarial,sem correspondência,nenhuma,235,202206,UF
+SP,coletivo por adesão,ambulatorial,atributos,15744,202206,UF
+SP,coletivo por adesão,básico,atributos,781106,202206,UF
+SP,coletivo por adesão,intermediário,atributos,489482,202206,UF
+SP,coletivo por adesão,premium,atributos,254042,202206,UF
+SP,coletivo por adesão,sem correspondência,nenhuma,523,202206,UF
+SP,individual ou familiar,ambulatorial,atributos,16846,202206,UF
+SP,individual ou familiar,básico,atributos,2316109,202206,UF
+SP,individual ou familiar,intermediário,atributos,901059,202206,UF
+SP,individual ou familiar,premium,atributos,56860,202206,UF
+SP,individual ou familiar,sem correspondência,nenhuma,246,202206,UF
+SP,outros,sem correspondência,nenhuma,9832,202206,UF
+TO,coletivo empresarial,ambulatorial,atributos,332,202206,UF
+TO,coletivo empresarial,básico,atributos,27899,202206,UF
+TO,coletivo empresarial,intermediário,atributos,25341,202206,UF
+TO,coletivo empresarial,premium,atributos,24906,202206,UF
+TO,coletivo empresarial,sem correspondência,nenhuma,93,202206,UF
+TO,coletivo por adesão,ambulatorial,atributos,103,202206,UF
+TO,coletivo por adesão,básico,atributos,16274,202206,UF
+TO,coletivo por adesão,intermediário,atributos,13531,202206,UF
+TO,coletivo por adesão,premium,atributos,1133,202206,UF
+TO,coletivo por adesão,sem correspondência,nenhuma,11,202206,UF
+TO,individual ou familiar,ambulatorial,atributos,2,202206,UF
+TO,individual ou familiar,básico,atributos,5324,202206,UF
+TO,individual ou familiar,intermediário,atributos,3240,202206,UF
+TO,individual ou familiar,premium,atributos,293,202206,UF
+TO,outros,sem correspondência,nenhuma,80,202206,UF
+XX,coletivo empresarial,ambulatorial,atributos,477,202206,UF
+XX,coletivo empresarial,básico,atributos,16065,202206,UF
+XX,coletivo empresarial,intermediário,atributos,7176,202206,UF
+XX,coletivo empresarial,premium,atributos,605,202206,UF
+XX,coletivo empresarial,sem correspondência,nenhuma,550,202206,UF
+XX,coletivo por adesão,ambulatorial,atributos,85,202206,UF
+XX,coletivo por adesão,básico,atributos,5227,202206,UF
+XX,coletivo por adesão,intermediário,atributos,2545,202206,UF
+XX,coletivo por adesão,premium,atributos,157,202206,UF
+XX,coletivo por adesão,sem correspondência,nenhuma,1,202206,UF
+XX,individual ou familiar,ambulatorial,atributos,218,202206,UF
+XX,individual ou familiar,básico,atributos,3547,202206,UF
+XX,individual ou familiar,intermediário,atributos,3623,202206,UF
+XX,individual ou familiar,premium,atributos,218,202206,UF
+XX,individual ou familiar,sem correspondência,nenhuma,7,202206,UF
+XX,outros,sem correspondência,nenhuma,3667,202206,UF
+BR,coletivo empresarial,ambulatorial,atributos,862969,202212,Brasil
+BR,coletivo empresarial,básico,atributos,18042455,202212,Brasil
+BR,coletivo empresarial,intermediário,atributos,8402574,202212,Brasil
+BR,coletivo empresarial,premium,atributos,7843451,202212,Brasil
+BR,coletivo empresarial,sem correspondência,nenhuma,88965,202212,Brasil
+BR,coletivo por adesão,ambulatorial,atributos,207038,202212,Brasil
+BR,coletivo por adesão,básico,atributos,2789758,202212,Brasil
+BR,coletivo por adesão,intermediário,atributos,2281466,202212,Brasil
+BR,coletivo por adesão,premium,atributos,646404,202212,Brasil
+BR,coletivo por adesão,sem correspondência,nenhuma,383463,202212,Brasil
+BR,individual ou familiar,ambulatorial,atributos,435905,202212,Brasil
+BR,individual ou familiar,básico,atributos,5698902,202212,Brasil
+BR,individual ou familiar,intermediário,atributos,2511444,202212,Brasil
+BR,individual ou familiar,premium,atributos,274001,202212,Brasil
+BR,individual ou familiar,sem correspondência,nenhuma,6736,202212,Brasil
+BR,outros,sem correspondência,nenhuma,28392,202212,Brasil
+AC,coletivo empresarial,ambulatorial,atributos,17,202212,UF
+AC,coletivo empresarial,básico,atributos,3536,202212,UF
+AC,coletivo empresarial,intermediário,atributos,8221,202212,UF
+AC,coletivo empresarial,premium,atributos,8388,202212,UF
+AC,coletivo empresarial,sem correspondência,nenhuma,20,202212,UF
+AC,coletivo por adesão,ambulatorial,atributos,120,202212,UF
+AC,coletivo por adesão,básico,atributos,1902,202212,UF
+AC,coletivo por adesão,intermediário,atributos,11463,202212,UF
+AC,coletivo por adesão,premium,atributos,470,202212,UF
+AC,coletivo por adesão,sem correspondência,nenhuma,1,202212,UF
+AC,individual ou familiar,ambulatorial,atributos,8,202212,UF
+AC,individual ou familiar,básico,atributos,1336,202212,UF
+AC,individual ou familiar,intermediário,atributos,7415,202212,UF
+AC,individual ou familiar,premium,atributos,36,202212,UF
+AC,outros,sem correspondência,nenhuma,33,202212,UF
+AL,coletivo empresarial,ambulatorial,atributos,1302,202212,UF
+AL,coletivo empresarial,básico,atributos,85115,202212,UF
+AL,coletivo empresarial,intermediário,atributos,52115,202212,UF
+AL,coletivo empresarial,premium,atributos,52837,202212,UF
+AL,coletivo empresarial,sem correspondência,nenhuma,4,202212,UF
+AL,coletivo por adesão,ambulatorial,atributos,111,202212,UF
+AL,coletivo por adesão,básico,atributos,28900,202212,UF
+AL,coletivo por adesão,intermediário,atributos,35631,202212,UF
+AL,coletivo por adesão,premium,atributos,3219,202212,UF
+AL,coletivo por adesão,sem correspondência,nenhuma,17,202212,UF
+AL,individual ou familiar,ambulatorial,atributos,2606,202212,UF
+AL,individual ou familiar,básico,atributos,82059,202212,UF
+AL,individual ou familiar,intermediário,atributos,40696,202212,UF
+AL,individual ou familiar,premium,atributos,750,202212,UF
+AL,individual ou familiar,sem correspondência,nenhuma,3,202212,UF
+AL,outros,sem correspondência,nenhuma,45,202212,UF
+AM,coletivo empresarial,ambulatorial,atributos,1991,202212,UF
+AM,coletivo empresarial,básico,atributos,337467,202212,UF
+AM,coletivo empresarial,intermediário,atributos,57070,202212,UF
+AM,coletivo empresarial,premium,atributos,78332,202212,UF
+AM,coletivo empresarial,sem correspondência,nenhuma,3,202212,UF
+AM,coletivo por adesão,ambulatorial,atributos,524,202212,UF
+AM,coletivo por adesão,básico,atributos,33507,202212,UF
+AM,coletivo por adesão,intermediário,atributos,15106,202212,UF
+AM,coletivo por adesão,premium,atributos,4225,202212,UF
+AM,coletivo por adesão,sem correspondência,nenhuma,16,202212,UF
+AM,individual ou familiar,ambulatorial,atributos,4210,202212,UF
+AM,individual ou familiar,básico,atributos,24471,202212,UF
+AM,individual ou familiar,intermediário,atributos,17305,202212,UF
+AM,individual ou familiar,premium,atributos,4220,202212,UF
+AM,individual ou familiar,sem correspondência,nenhuma,6,202212,UF
+AM,outros,sem correspondência,nenhuma,109,202212,UF
+AP,coletivo empresarial,ambulatorial,atributos,15,202212,UF
+AP,coletivo empresarial,básico,atributos,5185,202212,UF
+AP,coletivo empresarial,intermediário,atributos,18282,202212,UF
+AP,coletivo empresarial,premium,atributos,18821,202212,UF
+AP,coletivo por adesão,básico,atributos,186,202212,UF
+AP,coletivo por adesão,intermediário,atributos,2624,202212,UF
+AP,coletivo por adesão,premium,atributos,1621,202212,UF
+AP,individual ou familiar,básico,atributos,7976,202212,UF
+AP,individual ou familiar,intermediário,atributos,7261,202212,UF
+AP,individual ou familiar,premium,atributos,140,202212,UF
+BA,coletivo empresarial,ambulatorial,atributos,18433,202212,UF
+BA,coletivo empresarial,básico,atributos,627728,202212,UF
+BA,coletivo empresarial,intermediário,atributos,312030,202212,UF
+BA,coletivo empresarial,premium,atributos,308645,202212,UF
+BA,coletivo empresarial,sem correspondência,nenhuma,19,202212,UF
+BA,coletivo por adesão,ambulatorial,atributos,2502,202212,UF
+BA,coletivo por adesão,básico,atributos,49319,202212,UF
+BA,coletivo por adesão,intermediário,atributos,58905,202212,UF
+BA,coletivo por adesão,premium,atributos,16904,202212,UF
+BA,coletivo por adesão,sem correspondência,nenhuma,18,202212,UF
+BA,individual ou familiar,ambulatorial,atributos,52120,202212,UF
+BA,individual ou familiar,básico,atributos,123258,202212,UF
+BA,individual ou familiar,intermediário,atributos,78484,202212,UF
+BA,individual ou familiar,premium,atributos,12442,202212,UF
+BA,individual ou familiar,sem correspondência,nenhuma,1,202212,UF
+BA,outros,sem correspondência,nenhuma,456,202212,UF
+CE,coletivo empresarial,ambulatorial,atributos,18584,202212,UF
+CE,coletivo empresarial,básico,atributos,538287,202212,UF
+CE,coletivo empresarial,intermediário,atributos,181534,202212,UF
+CE,coletivo empresarial,premium,atributos,118731,202212,UF
+CE,coletivo empresarial,sem correspondência,nenhuma,11,202212,UF
+CE,coletivo por adesão,ambulatorial,atributos,1325,202212,UF
+CE,coletivo por adesão,básico,atributos,39071,202212,UF
+CE,coletivo por adesão,intermediário,atributos,77328,202212,UF
+CE,coletivo por adesão,premium,atributos,28357,202212,UF
+CE,coletivo por adesão,sem correspondência,nenhuma,48,202212,UF
+CE,individual ou familiar,ambulatorial,atributos,27549,202212,UF
+CE,individual ou familiar,básico,atributos,198065,202212,UF
+CE,individual ou familiar,intermediário,atributos,101052,202212,UF
+CE,individual ou familiar,premium,atributos,22490,202212,UF
+CE,individual ou familiar,sem correspondência,nenhuma,14,202212,UF
+CE,outros,sem correspondência,nenhuma,251,202212,UF
+DF,coletivo empresarial,ambulatorial,atributos,33199,202212,UF
+DF,coletivo empresarial,básico,atributos,92671,202212,UF
+DF,coletivo empresarial,intermediário,atributos,238916,202212,UF
+DF,coletivo empresarial,premium,atributos,315273,202212,UF
+DF,coletivo empresarial,sem correspondência,nenhuma,178,202212,UF
+DF,coletivo por adesão,ambulatorial,atributos,46389,202212,UF
+DF,coletivo por adesão,básico,atributos,57997,202212,UF
+DF,coletivo por adesão,intermediário,atributos,70932,202212,UF
+DF,coletivo por adesão,premium,atributos,38894,202212,UF
+DF,coletivo por adesão,sem correspondência,nenhuma,343,202212,UF
+DF,individual ou familiar,ambulatorial,atributos,675,202212,UF
+DF,individual ou familiar,básico,atributos,13556,202212,UF
+DF,individual ou familiar,intermediário,atributos,20341,202212,UF
+DF,individual ou familiar,premium,atributos,3874,202212,UF
+DF,individual ou familiar,sem correspondência,nenhuma,1,202212,UF
+DF,outros,sem correspondência,nenhuma,603,202212,UF
+ES,coletivo empresarial,ambulatorial,atributos,218991,202212,UF
+ES,coletivo empresarial,básico,atributos,434690,202212,UF
+ES,coletivo empresarial,intermediário,atributos,175293,202212,UF
+ES,coletivo empresarial,premium,atributos,104239,202212,UF
+ES,coletivo empresarial,sem correspondência,nenhuma,124,202212,UF
+ES,coletivo por adesão,ambulatorial,atributos,7344,202212,UF
+ES,coletivo por adesão,básico,atributos,101053,202212,UF
+ES,coletivo por adesão,intermediário,atributos,67757,202212,UF
+ES,coletivo por adesão,premium,atributos,2949,202212,UF
+ES,coletivo por adesão,sem correspondência,nenhuma,8061,202212,UF
+ES,individual ou familiar,ambulatorial,atributos,2387,202212,UF
+ES,individual ou familiar,básico,atributos,70688,202212,UF
+ES,individual ou familiar,intermediário,atributos,52050,202212,UF
+ES,individual ou familiar,premium,atributos,6671,202212,UF
+ES,individual ou familiar,sem correspondência,nenhuma,592,202212,UF
+ES,outros,sem correspondência,nenhuma,211,202212,UF
+GO,coletivo empresarial,ambulatorial,atributos,8715,202212,UF
+GO,coletivo empresarial,básico,atributos,490022,202212,UF
+GO,coletivo empresarial,intermediário,atributos,683245,202212,UF
+GO,coletivo empresarial,premium,atributos,135454,202212,UF
+GO,coletivo empresarial,sem correspondência,nenhuma,8,202212,UF
+GO,coletivo por adesão,ambulatorial,atributos,6479,202212,UF
+GO,coletivo por adesão,básico,atributos,54430,202212,UF
+GO,coletivo por adesão,intermediário,atributos,49380,202212,UF
+GO,coletivo por adesão,premium,atributos,4292,202212,UF
+GO,coletivo por adesão,sem correspondência,nenhuma,83,202212,UF
+GO,individual ou familiar,ambulatorial,atributos,9700,202212,UF
+GO,individual ou familiar,básico,atributos,291768,202212,UF
+GO,individual ou familiar,intermediário,atributos,65127,202212,UF
+GO,individual ou familiar,premium,atributos,1098,202212,UF
+GO,individual ou familiar,sem correspondência,nenhuma,1,202212,UF
+GO,outros,sem correspondência,nenhuma,354,202212,UF
+MA,coletivo empresarial,ambulatorial,atributos,4052,202212,UF
+MA,coletivo empresarial,básico,atributos,148421,202212,UF
+MA,coletivo empresarial,intermediário,atributos,77871,202212,UF
+MA,coletivo empresarial,premium,atributos,115566,202212,UF
+MA,coletivo empresarial,sem correspondência,nenhuma,2,202212,UF
+MA,coletivo por adesão,ambulatorial,atributos,4246,202212,UF
+MA,coletivo por adesão,básico,atributos,10609,202212,UF
+MA,coletivo por adesão,intermediário,atributos,24626,202212,UF
+MA,coletivo por adesão,premium,atributos,6231,202212,UF
+MA,coletivo por adesão,sem correspondência,nenhuma,69,202212,UF
+MA,individual ou familiar,ambulatorial,atributos,1017,202212,UF
+MA,individual ou familiar,básico,atributos,70869,202212,UF
+MA,individual ou familiar,intermediário,atributos,37177,202212,UF
+MA,individual ou familiar,premium,atributos,1476,202212,UF
+MA,individual ou familiar,sem correspondência,nenhuma,1,202212,UF
+MA,outros,sem correspondência,nenhuma,488,202212,UF
+MG,coletivo empresarial,ambulatorial,atributos,231693,202212,UF
+MG,coletivo empresarial,básico,atributos,2548865,202212,UF
+MG,coletivo empresarial,intermediário,atributos,712144,202212,UF
+MG,coletivo empresarial,premium,atributos,502672,202212,UF
+MG,coletivo empresarial,sem correspondência,nenhuma,1531,202212,UF
+MG,coletivo por adesão,ambulatorial,atributos,48839,202212,UF
+MG,coletivo por adesão,básico,atributos,439687,202212,UF
+MG,coletivo por adesão,intermediário,atributos,376706,202212,UF
+MG,coletivo por adesão,premium,atributos,24891,202212,UF
+MG,coletivo por adesão,sem correspondência,nenhuma,65,202212,UF
+MG,individual ou familiar,ambulatorial,atributos,56559,202212,UF
+MG,individual ou familiar,básico,atributos,422143,202212,UF
+MG,individual ou familiar,intermediário,atributos,170411,202212,UF
+MG,individual ou familiar,premium,atributos,3348,202212,UF
+MG,individual ou familiar,sem correspondência,nenhuma,2558,202212,UF
+MG,outros,sem correspondência,nenhuma,7368,202212,UF
+MS,coletivo empresarial,ambulatorial,atributos,1695,202212,UF
+MS,coletivo empresarial,básico,atributos,254280,202212,UF
+MS,coletivo empresarial,intermediário,atributos,209537,202212,UF
+MS,coletivo empresarial,premium,atributos,40488,202212,UF
+MS,coletivo empresarial,sem correspondência,nenhuma,2,202212,UF
+MS,coletivo por adesão,ambulatorial,atributos,85,202212,UF
+MS,coletivo por adesão,básico,atributos,29570,202212,UF
+MS,coletivo por adesão,intermediário,atributos,27682,202212,UF
+MS,coletivo por adesão,premium,atributos,7832,202212,UF
+MS,coletivo por adesão,sem correspondência,nenhuma,9,202212,UF
+MS,individual ou familiar,ambulatorial,atributos,10,202212,UF
+MS,individual ou familiar,básico,atributos,48395,202212,UF
+MS,individual ou familiar,intermediário,atributos,18330,202212,UF
+MS,individual ou familiar,premium,atributos,2273,202212,UF
+MS,outros,sem correspondência,nenhuma,65,202212,UF
+MT,coletivo empresarial,ambulatorial,atributos,402,202212,UF
+MT,coletivo empresarial,básico,atributos,283013,202212,UF
+MT,coletivo empresarial,intermediário,atributos,108628,202212,UF
+MT,coletivo empresarial,premium,atributos,77236,202212,UF
+MT,coletivo empresarial,sem correspondência,nenhuma,3,202212,UF
+MT,coletivo por adesão,ambulatorial,atributos,11,202212,UF
+MT,coletivo por adesão,básico,atributos,44399,202212,UF
+MT,coletivo por adesão,intermediário,atributos,45625,202212,UF
+MT,coletivo por adesão,premium,atributos,3194,202212,UF
+MT,coletivo por adesão,sem correspondência,nenhuma,13,202212,UF
+MT,individual ou familiar,ambulatorial,atributos,67,202212,UF
+MT,individual ou familiar,básico,atributos,70457,202212,UF
+MT,individual ou familiar,intermediário,atributos,18761,202212,UF
+MT,individual ou familiar,premium,atributos,1598,202212,UF
+MT,outros,sem correspondência,nenhuma,107,202212,UF
+PA,coletivo empresarial,ambulatorial,atributos,2270,202212,UF
+PA,coletivo empresarial,básico,atributos,210909,202212,UF
+PA,coletivo empresarial,intermediário,atributos,115317,202212,UF
+PA,coletivo empresarial,premium,atributos,171654,202212,UF
+PA,coletivo empresarial,sem correspondência,nenhuma,13,202212,UF
+PA,coletivo por adesão,ambulatorial,atributos,1187,202212,UF
+PA,coletivo por adesão,básico,atributos,17221,202212,UF
+PA,coletivo por adesão,intermediário,atributos,33846,202212,UF
+PA,coletivo por adesão,premium,atributos,18404,202212,UF
+PA,coletivo por adesão,sem correspondência,nenhuma,25,202212,UF
+PA,individual ou familiar,ambulatorial,atributos,8080,202212,UF
+PA,individual ou familiar,básico,atributos,157256,202212,UF
+PA,individual ou familiar,intermediário,atributos,87421,202212,UF
+PA,individual ou familiar,premium,atributos,25819,202212,UF
+PA,individual ou familiar,sem correspondência,nenhuma,2,202212,UF
+PA,outros,sem correspondência,nenhuma,87,202212,UF
+PB,coletivo empresarial,ambulatorial,atributos,4059,202212,UF
+PB,coletivo empresarial,básico,atributos,89629,202212,UF
+PB,coletivo empresarial,intermediário,atributos,81685,202212,UF
+PB,coletivo empresarial,premium,atributos,64751,202212,UF
+PB,coletivo empresarial,sem correspondência,nenhuma,9,202212,UF
+PB,coletivo por adesão,ambulatorial,atributos,267,202212,UF
+PB,coletivo por adesão,básico,atributos,28578,202212,UF
+PB,coletivo por adesão,intermediário,atributos,41705,202212,UF
+PB,coletivo por adesão,premium,atributos,6094,202212,UF
+PB,coletivo por adesão,sem correspondência,nenhuma,18,202212,UF
+PB,individual ou familiar,ambulatorial,atributos,3184,202212,UF
+PB,individual ou familiar,básico,atributos,75907,202212,UF
+PB,individual ou familiar,intermediário,atributos,42949,202212,UF
+PB,individual ou familiar,premium,atributos,390,202212,UF
+PB,individual ou familiar,sem correspondência,nenhuma,5,202212,UF
+PB,outros,sem correspondência,nenhuma,175,202212,UF
+PE,coletivo empresarial,ambulatorial,atributos,6139,202212,UF
+PE,coletivo empresarial,básico,atributos,359801,202212,UF
+PE,coletivo empresarial,intermediário,atributos,202806,202212,UF
+PE,coletivo empresarial,premium,atributos,205279,202212,UF
+PE,coletivo empresarial,sem correspondência,nenhuma,81,202212,UF
+PE,coletivo por adesão,ambulatorial,atributos,775,202212,UF
+PE,coletivo por adesão,básico,atributos,160482,202212,UF
+PE,coletivo por adesão,intermediário,atributos,74263,202212,UF
+PE,coletivo por adesão,premium,atributos,8538,202212,UF
+PE,coletivo por adesão,sem correspondência,nenhuma,33,202212,UF
+PE,individual ou familiar,ambulatorial,atributos,6232,202212,UF
+PE,individual ou familiar,básico,atributos,244487,202212,UF
+PE,individual ou familiar,intermediário,atributos,101975,202212,UF
+PE,individual ou familiar,premium,atributos,9593,202212,UF
+PE,individual ou familiar,sem correspondência,nenhuma,2,202212,UF
+PE,outros,sem correspondência,nenhuma,1700,202212,UF
+PI,coletivo empresarial,ambulatorial,atributos,536,202212,UF
+PI,coletivo empresarial,básico,atributos,49819,202212,UF
+PI,coletivo empresarial,intermediário,atributos,64659,202212,UF
+PI,coletivo empresarial,premium,atributos,31657,202212,UF
+PI,coletivo empresarial,sem correspondência,nenhuma,7,202212,UF
+PI,coletivo por adesão,ambulatorial,atributos,202,202212,UF
+PI,coletivo por adesão,básico,atributos,4321,202212,UF
+PI,coletivo por adesão,intermediário,atributos,40128,202212,UF
+PI,coletivo por adesão,premium,atributos,1295,202212,UF
+PI,coletivo por adesão,sem correspondência,nenhuma,27,202212,UF
+PI,individual ou familiar,ambulatorial,atributos,8635,202212,UF
+PI,individual ou familiar,básico,atributos,66688,202212,UF
+PI,individual ou familiar,intermediário,atributos,107637,202212,UF
+PI,individual ou familiar,premium,atributos,7281,202212,UF
+PI,individual ou familiar,sem correspondência,nenhuma,21,202212,UF
+PI,outros,sem correspondência,nenhuma,139,202212,UF
+PR,coletivo empresarial,ambulatorial,atributos,9318,202212,UF
+PR,coletivo empresarial,básico,atributos,1108454,202212,UF
+PR,coletivo empresarial,intermediário,atributos,524325,202212,UF
+PR,coletivo empresarial,premium,atributos,294983,202212,UF
+PR,coletivo empresarial,sem correspondência,nenhuma,831,202212,UF
+PR,coletivo por adesão,ambulatorial,atributos,8559,202212,UF
+PR,coletivo por adesão,básico,atributos,128637,202212,UF
+PR,coletivo por adesão,intermediário,atributos,172655,202212,UF
+PR,coletivo por adesão,premium,atributos,96441,202212,UF
+PR,coletivo por adesão,sem correspondência,nenhuma,20,202212,UF
+PR,individual ou familiar,ambulatorial,atributos,1117,202212,UF
+PR,individual ou familiar,básico,atributos,463193,202212,UF
+PR,individual ou familiar,intermediário,atributos,182236,202212,UF
+PR,individual ou familiar,premium,atributos,65231,202212,UF
+PR,individual ou familiar,sem correspondência,nenhuma,214,202212,UF
+PR,outros,sem correspondência,nenhuma,204,202212,UF
+RJ,coletivo empresarial,ambulatorial,atributos,30236,202212,UF
+RJ,coletivo empresarial,básico,atributos,1286392,202212,UF
+RJ,coletivo empresarial,intermediário,atributos,1051018,202212,UF
+RJ,coletivo empresarial,premium,atributos,1219814,202212,UF
+RJ,coletivo empresarial,sem correspondência,nenhuma,405,202212,UF
+RJ,coletivo por adesão,ambulatorial,atributos,11643,202212,UF
+RJ,coletivo por adesão,básico,atributos,367534,202212,UF
+RJ,coletivo por adesão,intermediário,atributos,281183,202212,UF
+RJ,coletivo por adesão,premium,atributos,104447,202212,UF
+RJ,coletivo por adesão,sem correspondência,nenhuma,338429,202212,UF
+RJ,individual ou familiar,ambulatorial,atributos,190109,202212,UF
+RJ,individual ou familiar,básico,atributos,311790,202212,UF
+RJ,individual ou familiar,intermediário,atributos,295584,202212,UF
+RJ,individual ou familiar,premium,atributos,42177,202212,UF
+RJ,individual ou familiar,sem correspondência,nenhuma,493,202212,UF
+RJ,outros,sem correspondência,nenhuma,1918,202212,UF
+RN,coletivo empresarial,ambulatorial,atributos,2042,202212,UF
+RN,coletivo empresarial,básico,atributos,213881,202212,UF
+RN,coletivo empresarial,intermediário,atributos,72488,202212,UF
+RN,coletivo empresarial,premium,atributos,48042,202212,UF
+RN,coletivo empresarial,sem correspondência,nenhuma,3,202212,UF
+RN,coletivo por adesão,ambulatorial,atributos,120,202212,UF
+RN,coletivo por adesão,básico,atributos,60927,202212,UF
+RN,coletivo por adesão,intermediário,atributos,19090,202212,UF
+RN,coletivo por adesão,premium,atributos,2381,202212,UF
+RN,coletivo por adesão,sem correspondência,nenhuma,26,202212,UF
+RN,individual ou familiar,ambulatorial,atributos,1860,202212,UF
+RN,individual ou familiar,básico,atributos,146275,202212,UF
+RN,individual ou familiar,intermediário,atributos,25952,202212,UF
+RN,individual ou familiar,premium,atributos,836,202212,UF
+RN,individual ou familiar,sem correspondência,nenhuma,17,202212,UF
+RN,outros,sem correspondência,nenhuma,87,202212,UF
+RO,coletivo empresarial,ambulatorial,atributos,273,202212,UF
+RO,coletivo empresarial,básico,atributos,27657,202212,UF
+RO,coletivo empresarial,intermediário,atributos,23791,202212,UF
+RO,coletivo empresarial,premium,atributos,26649,202212,UF
+RO,coletivo empresarial,sem correspondência,nenhuma,4,202212,UF
+RO,coletivo por adesão,ambulatorial,atributos,13,202212,UF
+RO,coletivo por adesão,básico,atributos,28321,202212,UF
+RO,coletivo por adesão,intermediário,atributos,28213,202212,UF
+RO,coletivo por adesão,premium,atributos,960,202212,UF
+RO,coletivo por adesão,sem correspondência,nenhuma,6,202212,UF
+RO,individual ou familiar,ambulatorial,atributos,99,202212,UF
+RO,individual ou familiar,básico,atributos,9285,202212,UF
+RO,individual ou familiar,intermediário,atributos,11330,202212,UF
+RO,individual ou familiar,premium,atributos,320,202212,UF
+RO,outros,sem correspondência,nenhuma,54,202212,UF
+RR,coletivo empresarial,ambulatorial,atributos,11,202212,UF
+RR,coletivo empresarial,básico,atributos,1528,202212,UF
+RR,coletivo empresarial,intermediário,atributos,12715,202212,UF
+RR,coletivo empresarial,premium,atributos,7997,202212,UF
+RR,coletivo por adesão,ambulatorial,atributos,3,202212,UF
+RR,coletivo por adesão,básico,atributos,181,202212,UF
+RR,coletivo por adesão,intermediário,atributos,2551,202212,UF
+RR,coletivo por adesão,premium,atributos,162,202212,UF
+RR,individual ou familiar,básico,atributos,798,202212,UF
+RR,individual ou familiar,intermediário,atributos,6074,202212,UF
+RR,individual ou familiar,premium,atributos,64,202212,UF
+RR,outros,sem correspondência,nenhuma,8,202212,UF
+RS,coletivo empresarial,ambulatorial,atributos,191206,202212,UF
+RS,coletivo empresarial,básico,atributos,969319,202212,UF
+RS,coletivo empresarial,intermediário,atributos,316517,202212,UF
+RS,coletivo empresarial,premium,atributos,198005,202212,UF
+RS,coletivo empresarial,sem correspondência,nenhuma,84858,202212,UF
+RS,coletivo por adesão,ambulatorial,atributos,30285,202212,UF
+RS,coletivo por adesão,básico,atributos,231142,202212,UF
+RS,coletivo por adesão,intermediário,atributos,129190,202212,UF
+RS,coletivo por adesão,premium,atributos,14046,202212,UF
+RS,coletivo por adesão,sem correspondência,nenhuma,35536,202212,UF
+RS,individual ou familiar,ambulatorial,atributos,38294,202212,UF
+RS,individual ou familiar,básico,atributos,245035,202212,UF
+RS,individual ou familiar,intermediário,atributos,62125,202212,UF
+RS,individual ou familiar,premium,atributos,2661,202212,UF
+RS,individual ou familiar,sem correspondência,nenhuma,2662,202212,UF
+RS,outros,sem correspondência,nenhuma,606,202212,UF
+SC,coletivo empresarial,ambulatorial,atributos,26714,202212,UF
+SC,coletivo empresarial,básico,atributos,783624,202212,UF
+SC,coletivo empresarial,intermediário,atributos,315371,202212,UF
+SC,coletivo empresarial,premium,atributos,135085,202212,UF
+SC,coletivo empresarial,sem correspondência,nenhuma,73,202212,UF
+SC,coletivo por adesão,ambulatorial,atributos,19828,202212,UF
+SC,coletivo por adesão,básico,atributos,66126,202212,UF
+SC,coletivo por adesão,intermediário,atributos,90206,202212,UF
+SC,coletivo por adesão,premium,atributos,13902,202212,UF
+SC,coletivo por adesão,sem correspondência,nenhuma,71,202212,UF
+SC,individual ou familiar,ambulatorial,atributos,929,202212,UF
+SC,individual ou familiar,básico,atributos,138771,202212,UF
+SC,individual ou familiar,intermediário,atributos,47156,202212,UF
+SC,individual ou familiar,premium,atributos,3869,202212,UF
+SC,individual ou familiar,sem correspondência,nenhuma,6,202212,UF
+SC,outros,sem correspondência,nenhuma,186,202212,UF
+SE,coletivo empresarial,ambulatorial,atributos,772,202212,UF
+SE,coletivo empresarial,básico,atributos,91956,202212,UF
+SE,coletivo empresarial,intermediário,atributos,55702,202212,UF
+SE,coletivo empresarial,premium,atributos,44203,202212,UF
+SE,coletivo por adesão,ambulatorial,atributos,166,202212,UF
+SE,coletivo por adesão,básico,atributos,7830,202212,UF
+SE,coletivo por adesão,intermediário,atributos,19969,202212,UF
+SE,coletivo por adesão,premium,atributos,2632,202212,UF
+SE,coletivo por adesão,sem correspondência,nenhuma,14,202212,UF
+SE,individual ou familiar,ambulatorial,atributos,3652,202212,UF
+SE,individual ou familiar,básico,atributos,80299,202212,UF
+SE,individual ou familiar,intermediário,atributos,22193,202212,UF
+SE,individual ou familiar,premium,atributos,237,202212,UF
+SE,individual ou familiar,sem correspondência,nenhuma,2,202212,UF
+SE,outros,sem correspondência,nenhuma,106,202212,UF
+SP,coletivo empresarial,ambulatorial,atributos,49552,202212,UF
+SP,coletivo empresarial,básico,atributos,6954690,202212,UF
+SP,coletivo empresarial,intermediário,atributos,2698596,202212,UF
+SP,coletivo empresarial,premium,atributos,3491582,202212,UF
+SP,coletivo empresarial,sem correspondência,nenhuma,184,202212,UF
+SP,coletivo por adesão,ambulatorial,atributos,15818,202212,UF
+SP,coletivo por adesão,básico,atributos,775941,202212,UF
+SP,coletivo por adesão,intermediário,atributos,469033,202212,UF
+SP,coletivo por adesão,premium,atributos,232590,202212,UF
+SP,coletivo por adesão,sem correspondência,nenhuma,503,202212,UF
+SP,individual ou familiar,ambulatorial,atributos,16575,202212,UF
+SP,individual ou familiar,básico,atributos,2325516,202212,UF
+SP,individual ou familiar,intermediário,atributos,877744,202212,UF
+SP,individual ou familiar,premium,atributos,54600,202212,UF
+SP,individual ou familiar,sem correspondência,nenhuma,128,202212,UF
+SP,outros,sem correspondência,nenhuma,9271,202212,UF
+TO,coletivo empresarial,ambulatorial,atributos,228,202212,UF
+TO,coletivo empresarial,básico,atributos,28676,202212,UF
+TO,coletivo empresarial,intermediário,atributos,25674,202212,UF
+TO,coletivo empresarial,premium,atributos,26515,202212,UF
+TO,coletivo empresarial,sem correspondência,nenhuma,80,202212,UF
+TO,coletivo por adesão,ambulatorial,atributos,113,202212,UF
+TO,coletivo por adesão,básico,atributos,16745,202212,UF
+TO,coletivo por adesão,intermediário,atributos,13206,202212,UF
+TO,coletivo por adesão,premium,atributos,1283,202212,UF
+TO,coletivo por adesão,sem correspondência,nenhuma,11,202212,UF
+TO,individual ou familiar,ambulatorial,atributos,2,202212,UF
+TO,individual ou familiar,básico,atributos,5197,202212,UF
+TO,individual ou familiar,intermediário,atributos,3149,202212,UF
+TO,individual ou familiar,premium,atributos,293,202212,UF
+TO,outros,sem correspondência,nenhuma,80,202212,UF
+XX,coletivo empresarial,ambulatorial,atributos,524,202212,UF
+XX,coletivo empresarial,básico,atributos,16840,202212,UF
+XX,coletivo empresarial,intermediário,atributos,7024,202212,UF
+XX,coletivo empresarial,premium,atributos,553,202212,UF
+XX,coletivo empresarial,sem correspondência,nenhuma,512,202212,UF
+XX,coletivo por adesão,ambulatorial,atributos,84,202212,UF
+XX,coletivo por adesão,básico,atributos,5142,202212,UF
+XX,coletivo por adesão,intermediário,atributos,2463,202212,UF
+XX,coletivo por adesão,premium,atributos,150,202212,UF
+XX,coletivo por adesão,sem correspondência,nenhuma,1,202212,UF
+XX,individual ou familiar,ambulatorial,atributos,229,202212,UF
+XX,individual ou familiar,básico,atributos,3364,202212,UF
+XX,individual ou familiar,intermediário,atributos,3509,202212,UF
+XX,individual ou familiar,premium,atributos,214,202212,UF
+XX,individual ou familiar,sem correspondência,nenhuma,7,202212,UF
+XX,outros,sem correspondência,nenhuma,3681,202212,UF
+BR,coletivo empresarial,ambulatorial,atributos,858624,202306,Brasil
+BR,coletivo empresarial,básico,atributos,18331867,202306,Brasil
+BR,coletivo empresarial,intermediário,atributos,8529634,202306,Brasil
+BR,coletivo empresarial,premium,atributos,7856861,202306,Brasil
+BR,coletivo empresarial,sem correspondência,nenhuma,86905,202306,Brasil
+BR,coletivo por adesão,ambulatorial,atributos,205546,202306,Brasil
+BR,coletivo por adesão,básico,atributos,2737681,202306,Brasil
+BR,coletivo por adesão,intermediário,atributos,2223153,202306,Brasil
+BR,coletivo por adesão,premium,atributos,614546,202306,Brasil
+BR,coletivo por adesão,sem correspondência,nenhuma,392759,202306,Brasil
+BR,individual ou familiar,ambulatorial,atributos,416743,202306,Brasil
+BR,individual ou familiar,básico,atributos,5703390,202306,Brasil
+BR,individual ou familiar,intermediário,atributos,2466014,202306,Brasil
+BR,individual ou familiar,premium,atributos,266885,202306,Brasil
+BR,individual ou familiar,sem correspondência,nenhuma,6711,202306,Brasil
+BR,outros,sem correspondência,nenhuma,26296,202306,Brasil
+AC,coletivo empresarial,ambulatorial,atributos,18,202306,UF
+AC,coletivo empresarial,básico,atributos,3371,202306,UF
+AC,coletivo empresarial,intermediário,atributos,8563,202306,UF
+AC,coletivo empresarial,premium,atributos,8250,202306,UF
+AC,coletivo empresarial,sem correspondência,nenhuma,19,202306,UF
+AC,coletivo por adesão,ambulatorial,atributos,116,202306,UF
+AC,coletivo por adesão,básico,atributos,2122,202306,UF
+AC,coletivo por adesão,intermediário,atributos,11409,202306,UF
+AC,coletivo por adesão,premium,atributos,447,202306,UF
+AC,coletivo por adesão,sem correspondência,nenhuma,1,202306,UF
+AC,individual ou familiar,ambulatorial,atributos,6,202306,UF
+AC,individual ou familiar,básico,atributos,1446,202306,UF
+AC,individual ou familiar,intermediário,atributos,7331,202306,UF
+AC,individual ou familiar,premium,atributos,37,202306,UF
+AC,outros,sem correspondência,nenhuma,33,202306,UF
+AL,coletivo empresarial,ambulatorial,atributos,1168,202306,UF
+AL,coletivo empresarial,básico,atributos,85155,202306,UF
+AL,coletivo empresarial,intermediário,atributos,51108,202306,UF
+AL,coletivo empresarial,premium,atributos,53925,202306,UF
+AL,coletivo empresarial,sem correspondência,nenhuma,4,202306,UF
+AL,coletivo por adesão,ambulatorial,atributos,160,202306,UF
+AL,coletivo por adesão,básico,atributos,29680,202306,UF
+AL,coletivo por adesão,intermediário,atributos,35791,202306,UF
+AL,coletivo por adesão,premium,atributos,3059,202306,UF
+AL,coletivo por adesão,sem correspondência,nenhuma,17,202306,UF
+AL,individual ou familiar,ambulatorial,atributos,2896,202306,UF
+AL,individual ou familiar,básico,atributos,80905,202306,UF
+AL,individual ou familiar,intermediário,atributos,39844,202306,UF
+AL,individual ou familiar,premium,atributos,722,202306,UF
+AL,individual ou familiar,sem correspondência,nenhuma,3,202306,UF
+AL,outros,sem correspondência,nenhuma,44,202306,UF
+AM,coletivo empresarial,ambulatorial,atributos,1960,202306,UF
+AM,coletivo empresarial,básico,atributos,342716,202306,UF
+AM,coletivo empresarial,intermediário,atributos,56787,202306,UF
+AM,coletivo empresarial,premium,atributos,80526,202306,UF
+AM,coletivo empresarial,sem correspondência,nenhuma,3,202306,UF
+AM,coletivo por adesão,ambulatorial,atributos,542,202306,UF
+AM,coletivo por adesão,básico,atributos,32105,202306,UF
+AM,coletivo por adesão,intermediário,atributos,15766,202306,UF
+AM,coletivo por adesão,premium,atributos,4604,202306,UF
+AM,coletivo por adesão,sem correspondência,nenhuma,16,202306,UF
+AM,individual ou familiar,ambulatorial,atributos,4623,202306,UF
+AM,individual ou familiar,básico,atributos,23692,202306,UF
+AM,individual ou familiar,intermediário,atributos,16459,202306,UF
+AM,individual ou familiar,premium,atributos,3988,202306,UF
+AM,individual ou familiar,sem correspondência,nenhuma,6,202306,UF
+AM,outros,sem correspondência,nenhuma,109,202306,UF
+AP,coletivo empresarial,ambulatorial,atributos,21,202306,UF
+AP,coletivo empresarial,básico,atributos,4859,202306,UF
+AP,coletivo empresarial,intermediário,atributos,19055,202306,UF
+AP,coletivo empresarial,premium,atributos,19039,202306,UF
+AP,coletivo por adesão,básico,atributos,309,202306,UF
+AP,coletivo por adesão,intermediário,atributos,2717,202306,UF
+AP,coletivo por adesão,premium,atributos,1640,202306,UF
+AP,individual ou familiar,básico,atributos,7924,202306,UF
+AP,individual ou familiar,intermediário,atributos,6678,202306,UF
+AP,individual ou familiar,premium,atributos,127,202306,UF
+BA,coletivo empresarial,ambulatorial,atributos,19955,202306,UF
+BA,coletivo empresarial,básico,atributos,642205,202306,UF
+BA,coletivo empresarial,intermediário,atributos,317309,202306,UF
+BA,coletivo empresarial,premium,atributos,309330,202306,UF
+BA,coletivo empresarial,sem correspondência,nenhuma,13,202306,UF
+BA,coletivo por adesão,ambulatorial,atributos,3088,202306,UF
+BA,coletivo por adesão,básico,atributos,48234,202306,UF
+BA,coletivo por adesão,intermediário,atributos,59419,202306,UF
+BA,coletivo por adesão,premium,atributos,16797,202306,UF
+BA,coletivo por adesão,sem correspondência,nenhuma,18,202306,UF
+BA,individual ou familiar,ambulatorial,atributos,51425,202306,UF
+BA,individual ou familiar,básico,atributos,121566,202306,UF
+BA,individual ou familiar,intermediário,atributos,76821,202306,UF
+BA,individual ou familiar,premium,atributos,12176,202306,UF
+BA,individual ou familiar,sem correspondência,nenhuma,1,202306,UF
+BA,outros,sem correspondência,nenhuma,442,202306,UF
+CE,coletivo empresarial,ambulatorial,atributos,20018,202306,UF
+CE,coletivo empresarial,básico,atributos,559429,202306,UF
+CE,coletivo empresarial,intermediário,atributos,181071,202306,UF
+CE,coletivo empresarial,premium,atributos,117766,202306,UF
+CE,coletivo empresarial,sem correspondência,nenhuma,12,202306,UF
+CE,coletivo por adesão,ambulatorial,atributos,1479,202306,UF
+CE,coletivo por adesão,básico,atributos,35520,202306,UF
+CE,coletivo por adesão,intermediário,atributos,75055,202306,UF
+CE,coletivo por adesão,premium,atributos,27974,202306,UF
+CE,coletivo por adesão,sem correspondência,nenhuma,48,202306,UF
+CE,individual ou familiar,ambulatorial,atributos,28929,202306,UF
+CE,individual ou familiar,básico,atributos,197831,202306,UF
+CE,individual ou familiar,intermediário,atributos,98517,202306,UF
+CE,individual ou familiar,premium,atributos,21907,202306,UF
+CE,individual ou familiar,sem correspondência,nenhuma,13,202306,UF
+CE,outros,sem correspondência,nenhuma,236,202306,UF
+DF,coletivo empresarial,ambulatorial,atributos,33644,202306,UF
+DF,coletivo empresarial,básico,atributos,92792,202306,UF
+DF,coletivo empresarial,intermediário,atributos,242504,202306,UF
+DF,coletivo empresarial,premium,atributos,309367,202306,UF
+DF,coletivo empresarial,sem correspondência,nenhuma,185,202306,UF
+DF,coletivo por adesão,ambulatorial,atributos,44081,202306,UF
+DF,coletivo por adesão,básico,atributos,58445,202306,UF
+DF,coletivo por adesão,intermediário,atributos,69089,202306,UF
+DF,coletivo por adesão,premium,atributos,37172,202306,UF
+DF,coletivo por adesão,sem correspondência,nenhuma,622,202306,UF
+DF,individual ou familiar,ambulatorial,atributos,904,202306,UF
+DF,individual ou familiar,básico,atributos,17696,202306,UF
+DF,individual ou familiar,intermediário,atributos,20453,202306,UF
+DF,individual ou familiar,premium,atributos,3689,202306,UF
+DF,individual ou familiar,sem correspondência,nenhuma,1,202306,UF
+DF,outros,sem correspondência,nenhuma,595,202306,UF
+ES,coletivo empresarial,ambulatorial,atributos,226308,202306,UF
+ES,coletivo empresarial,básico,atributos,446579,202306,UF
+ES,coletivo empresarial,intermediário,atributos,177265,202306,UF
+ES,coletivo empresarial,premium,atributos,101954,202306,UF
+ES,coletivo empresarial,sem correspondência,nenhuma,61,202306,UF
+ES,coletivo por adesão,ambulatorial,atributos,7269,202306,UF
+ES,coletivo por adesão,básico,atributos,100004,202306,UF
+ES,coletivo por adesão,intermediário,atributos,66666,202306,UF
+ES,coletivo por adesão,premium,atributos,2750,202306,UF
+ES,coletivo por adesão,sem correspondência,nenhuma,8277,202306,UF
+ES,individual ou familiar,ambulatorial,atributos,2099,202306,UF
+ES,individual ou familiar,básico,atributos,71451,202306,UF
+ES,individual ou familiar,intermediário,atributos,51792,202306,UF
+ES,individual ou familiar,premium,atributos,6587,202306,UF
+ES,individual ou familiar,sem correspondência,nenhuma,403,202306,UF
+ES,outros,sem correspondência,nenhuma,196,202306,UF
+GO,coletivo empresarial,ambulatorial,atributos,8823,202306,UF
+GO,coletivo empresarial,básico,atributos,508499,202306,UF
+GO,coletivo empresarial,intermediário,atributos,694251,202306,UF
+GO,coletivo empresarial,premium,atributos,133350,202306,UF
+GO,coletivo empresarial,sem correspondência,nenhuma,7,202306,UF
+GO,coletivo por adesão,ambulatorial,atributos,6171,202306,UF
+GO,coletivo por adesão,básico,atributos,58613,202306,UF
+GO,coletivo por adesão,intermediário,atributos,49702,202306,UF
+GO,coletivo por adesão,premium,atributos,4093,202306,UF
+GO,coletivo por adesão,sem correspondência,nenhuma,118,202306,UF
+GO,individual ou familiar,ambulatorial,atributos,10101,202306,UF
+GO,individual ou familiar,básico,atributos,292334,202306,UF
+GO,individual ou familiar,intermediário,atributos,63835,202306,UF
+GO,individual ou familiar,premium,atributos,1066,202306,UF
+GO,individual ou familiar,sem correspondência,nenhuma,1,202306,UF
+GO,outros,sem correspondência,nenhuma,350,202306,UF
+MA,coletivo empresarial,ambulatorial,atributos,4090,202306,UF
+MA,coletivo empresarial,básico,atributos,153951,202306,UF
+MA,coletivo empresarial,intermediário,atributos,78298,202306,UF
+MA,coletivo empresarial,premium,atributos,116231,202306,UF
+MA,coletivo empresarial,sem correspondência,nenhuma,3,202306,UF
+MA,coletivo por adesão,ambulatorial,atributos,4285,202306,UF
+MA,coletivo por adesão,básico,atributos,13053,202306,UF
+MA,coletivo por adesão,intermediário,atributos,23960,202306,UF
+MA,coletivo por adesão,premium,atributos,6046,202306,UF
+MA,coletivo por adesão,sem correspondência,nenhuma,69,202306,UF
+MA,individual ou familiar,ambulatorial,atributos,1628,202306,UF
+MA,individual ou familiar,básico,atributos,68739,202306,UF
+MA,individual ou familiar,intermediário,atributos,36208,202306,UF
+MA,individual ou familiar,premium,atributos,1442,202306,UF
+MA,individual ou familiar,sem correspondência,nenhuma,1,202306,UF
+MA,outros,sem correspondência,nenhuma,461,202306,UF
+MG,coletivo empresarial,ambulatorial,atributos,228499,202306,UF
+MG,coletivo empresarial,básico,atributos,2610180,202306,UF
+MG,coletivo empresarial,intermediário,atributos,724890,202306,UF
+MG,coletivo empresarial,premium,atributos,507722,202306,UF
+MG,coletivo empresarial,sem correspondência,nenhuma,1448,202306,UF
+MG,coletivo por adesão,ambulatorial,atributos,49359,202306,UF
+MG,coletivo por adesão,básico,atributos,439351,202306,UF
+MG,coletivo por adesão,intermediário,atributos,373373,202306,UF
+MG,coletivo por adesão,premium,atributos,23984,202306,UF
+MG,coletivo por adesão,sem correspondência,nenhuma,58,202306,UF
+MG,individual ou familiar,ambulatorial,atributos,55240,202306,UF
+MG,individual ou familiar,básico,atributos,423853,202306,UF
+MG,individual ou familiar,intermediário,atributos,166199,202306,UF
+MG,individual ou familiar,premium,atributos,3243,202306,UF
+MG,individual ou familiar,sem correspondência,nenhuma,2353,202306,UF
+MG,outros,sem correspondência,nenhuma,6433,202306,UF
+MS,coletivo empresarial,ambulatorial,atributos,1617,202306,UF
+MS,coletivo empresarial,básico,atributos,271170,202306,UF
+MS,coletivo empresarial,intermediário,atributos,211119,202306,UF
+MS,coletivo empresarial,premium,atributos,38225,202306,UF
+MS,coletivo empresarial,sem correspondência,nenhuma,2,202306,UF
+MS,coletivo por adesão,ambulatorial,atributos,81,202306,UF
+MS,coletivo por adesão,básico,atributos,23444,202306,UF
+MS,coletivo por adesão,intermediário,atributos,27576,202306,UF
+MS,coletivo por adesão,premium,atributos,7748,202306,UF
+MS,coletivo por adesão,sem correspondência,nenhuma,9,202306,UF
+MS,individual ou familiar,ambulatorial,atributos,10,202306,UF
+MS,individual ou familiar,básico,atributos,56355,202306,UF
+MS,individual ou familiar,intermediário,atributos,18361,202306,UF
+MS,individual ou familiar,premium,atributos,2268,202306,UF
+MS,outros,sem correspondência,nenhuma,64,202306,UF
+MT,coletivo empresarial,ambulatorial,atributos,411,202306,UF
+MT,coletivo empresarial,básico,atributos,294272,202306,UF
+MT,coletivo empresarial,intermediário,atributos,111342,202306,UF
+MT,coletivo empresarial,premium,atributos,77822,202306,UF
+MT,coletivo empresarial,sem correspondência,nenhuma,3,202306,UF
+MT,coletivo por adesão,ambulatorial,atributos,12,202306,UF
+MT,coletivo por adesão,básico,atributos,44605,202306,UF
+MT,coletivo por adesão,intermediário,atributos,44928,202306,UF
+MT,coletivo por adesão,premium,atributos,3123,202306,UF
+MT,coletivo por adesão,sem correspondência,nenhuma,13,202306,UF
+MT,individual ou familiar,ambulatorial,atributos,63,202306,UF
+MT,individual ou familiar,básico,atributos,70008,202306,UF
+MT,individual ou familiar,intermediário,atributos,18686,202306,UF
+MT,individual ou familiar,premium,atributos,1575,202306,UF
+MT,outros,sem correspondência,nenhuma,107,202306,UF
+PA,coletivo empresarial,ambulatorial,atributos,2398,202306,UF
+PA,coletivo empresarial,básico,atributos,217635,202306,UF
+PA,coletivo empresarial,intermediário,atributos,116267,202306,UF
+PA,coletivo empresarial,premium,atributos,176109,202306,UF
+PA,coletivo empresarial,sem correspondência,nenhuma,6,202306,UF
+PA,coletivo por adesão,ambulatorial,atributos,1261,202306,UF
+PA,coletivo por adesão,básico,atributos,18618,202306,UF
+PA,coletivo por adesão,intermediário,atributos,34723,202306,UF
+PA,coletivo por adesão,premium,atributos,18096,202306,UF
+PA,coletivo por adesão,sem correspondência,nenhuma,25,202306,UF
+PA,individual ou familiar,ambulatorial,atributos,7736,202306,UF
+PA,individual ou familiar,básico,atributos,157477,202306,UF
+PA,individual ou familiar,intermediário,atributos,85521,202306,UF
+PA,individual ou familiar,premium,atributos,25039,202306,UF
+PA,individual ou familiar,sem correspondência,nenhuma,2,202306,UF
+PA,outros,sem correspondência,nenhuma,86,202306,UF
+PB,coletivo empresarial,ambulatorial,atributos,582,202306,UF
+PB,coletivo empresarial,básico,atributos,94612,202306,UF
+PB,coletivo empresarial,intermediário,atributos,79923,202306,UF
+PB,coletivo empresarial,premium,atributos,63907,202306,UF
+PB,coletivo empresarial,sem correspondência,nenhuma,11,202306,UF
+PB,coletivo por adesão,ambulatorial,atributos,308,202306,UF
+PB,coletivo por adesão,básico,atributos,29713,202306,UF
+PB,coletivo por adesão,intermediário,atributos,40948,202306,UF
+PB,coletivo por adesão,premium,atributos,6118,202306,UF
+PB,coletivo por adesão,sem correspondência,nenhuma,18,202306,UF
+PB,individual ou familiar,ambulatorial,atributos,3233,202306,UF
+PB,individual ou familiar,básico,atributos,78353,202306,UF
+PB,individual ou familiar,intermediário,atributos,41880,202306,UF
+PB,individual ou familiar,premium,atributos,384,202306,UF
+PB,individual ou familiar,sem correspondência,nenhuma,5,202306,UF
+PB,outros,sem correspondência,nenhuma,173,202306,UF
+PE,coletivo empresarial,ambulatorial,atributos,6417,202306,UF
+PE,coletivo empresarial,básico,atributos,369756,202306,UF
+PE,coletivo empresarial,intermediário,atributos,208579,202306,UF
+PE,coletivo empresarial,premium,atributos,202513,202306,UF
+PE,coletivo empresarial,sem correspondência,nenhuma,63,202306,UF
+PE,coletivo por adesão,ambulatorial,atributos,960,202306,UF
+PE,coletivo por adesão,básico,atributos,161288,202306,UF
+PE,coletivo por adesão,intermediário,atributos,77571,202306,UF
+PE,coletivo por adesão,premium,atributos,8265,202306,UF
+PE,coletivo por adesão,sem correspondência,nenhuma,32,202306,UF
+PE,individual ou familiar,ambulatorial,atributos,6932,202306,UF
+PE,individual ou familiar,básico,atributos,241589,202306,UF
+PE,individual ou familiar,intermediário,atributos,99570,202306,UF
+PE,individual ou familiar,premium,atributos,9427,202306,UF
+PE,individual ou familiar,sem correspondência,nenhuma,2,202306,UF
+PE,outros,sem correspondência,nenhuma,1599,202306,UF
+PI,coletivo empresarial,ambulatorial,atributos,528,202306,UF
+PI,coletivo empresarial,básico,atributos,52361,202306,UF
+PI,coletivo empresarial,intermediário,atributos,63594,202306,UF
+PI,coletivo empresarial,premium,atributos,31590,202306,UF
+PI,coletivo empresarial,sem correspondência,nenhuma,8,202306,UF
+PI,coletivo por adesão,ambulatorial,atributos,232,202306,UF
+PI,coletivo por adesão,básico,atributos,5387,202306,UF
+PI,coletivo por adesão,intermediário,atributos,40684,202306,UF
+PI,coletivo por adesão,premium,atributos,1279,202306,UF
+PI,coletivo por adesão,sem correspondência,nenhuma,27,202306,UF
+PI,individual ou familiar,ambulatorial,atributos,8410,202306,UF
+PI,individual ou familiar,básico,atributos,72888,202306,UF
+PI,individual ou familiar,intermediário,atributos,109723,202306,UF
+PI,individual ou familiar,premium,atributos,7047,202306,UF
+PI,individual ou familiar,sem correspondência,nenhuma,21,202306,UF
+PI,outros,sem correspondência,nenhuma,138,202306,UF
+PR,coletivo empresarial,ambulatorial,atributos,8522,202306,UF
+PR,coletivo empresarial,básico,atributos,1132682,202306,UF
+PR,coletivo empresarial,intermediário,atributos,529963,202306,UF
+PR,coletivo empresarial,premium,atributos,295935,202306,UF
+PR,coletivo empresarial,sem correspondência,nenhuma,853,202306,UF
+PR,coletivo por adesão,ambulatorial,atributos,8896,202306,UF
+PR,coletivo por adesão,básico,atributos,128560,202306,UF
+PR,coletivo por adesão,intermediário,atributos,173285,202306,UF
+PR,coletivo por adesão,premium,atributos,95872,202306,UF
+PR,coletivo por adesão,sem correspondência,nenhuma,20,202306,UF
+PR,individual ou familiar,ambulatorial,atributos,1365,202306,UF
+PR,individual ou familiar,básico,atributos,460482,202306,UF
+PR,individual ou familiar,intermediário,atributos,179975,202306,UF
+PR,individual ou familiar,premium,atributos,64480,202306,UF
+PR,individual ou familiar,sem correspondência,nenhuma,200,202306,UF
+PR,outros,sem correspondência,nenhuma,188,202306,UF
+RJ,coletivo empresarial,ambulatorial,atributos,31657,202306,UF
+RJ,coletivo empresarial,básico,atributos,1286873,202306,UF
+RJ,coletivo empresarial,intermediário,atributos,1078063,202306,UF
+RJ,coletivo empresarial,premium,atributos,1227759,202306,UF
+RJ,coletivo empresarial,sem correspondência,nenhuma,376,202306,UF
+RJ,coletivo por adesão,ambulatorial,atributos,13744,202306,UF
+RJ,coletivo por adesão,básico,atributos,325688,202306,UF
+RJ,coletivo por adesão,intermediário,atributos,258490,202306,UF
+RJ,coletivo por adesão,premium,atributos,106711,202306,UF
+RJ,coletivo por adesão,sem correspondência,nenhuma,348161,202306,UF
+RJ,individual ou familiar,ambulatorial,atributos,169679,202306,UF
+RJ,individual ou familiar,básico,atributos,317414,202306,UF
+RJ,individual ou familiar,intermediário,atributos,292071,202306,UF
+RJ,individual ou familiar,premium,atributos,40817,202306,UF
+RJ,individual ou familiar,sem correspondência,nenhuma,475,202306,UF
+RJ,outros,sem correspondência,nenhuma,1872,202306,UF
+RN,coletivo empresarial,ambulatorial,atributos,1197,202306,UF
+RN,coletivo empresarial,básico,atributos,221370,202306,UF
+RN,coletivo empresarial,intermediário,atributos,72550,202306,UF
+RN,coletivo empresarial,premium,atributos,48432,202306,UF
+RN,coletivo empresarial,sem correspondência,nenhuma,3,202306,UF
+RN,coletivo por adesão,ambulatorial,atributos,265,202306,UF
+RN,coletivo por adesão,básico,atributos,63686,202306,UF
+RN,coletivo por adesão,intermediário,atributos,18991,202306,UF
+RN,coletivo por adesão,premium,atributos,2323,202306,UF
+RN,coletivo por adesão,sem correspondência,nenhuma,27,202306,UF
+RN,individual ou familiar,ambulatorial,atributos,2518,202306,UF
+RN,individual ou familiar,básico,atributos,144878,202306,UF
+RN,individual ou familiar,intermediário,atributos,25338,202306,UF
+RN,individual ou familiar,premium,atributos,808,202306,UF
+RN,individual ou familiar,sem correspondência,nenhuma,17,202306,UF
+RN,outros,sem correspondência,nenhuma,86,202306,UF
+RO,coletivo empresarial,ambulatorial,atributos,225,202306,UF
+RO,coletivo empresarial,básico,atributos,29317,202306,UF
+RO,coletivo empresarial,intermediário,atributos,24026,202306,UF
+RO,coletivo empresarial,premium,atributos,27192,202306,UF
+RO,coletivo empresarial,sem correspondência,nenhuma,4,202306,UF
+RO,coletivo por adesão,ambulatorial,atributos,7,202306,UF
+RO,coletivo por adesão,básico,atributos,25248,202306,UF
+RO,coletivo por adesão,intermediário,atributos,23819,202306,UF
+RO,coletivo por adesão,premium,atributos,948,202306,UF
+RO,coletivo por adesão,sem correspondência,nenhuma,6,202306,UF
+RO,individual ou familiar,ambulatorial,atributos,97,202306,UF
+RO,individual ou familiar,básico,atributos,9577,202306,UF
+RO,individual ou familiar,intermediário,atributos,11173,202306,UF
+RO,individual ou familiar,premium,atributos,313,202306,UF
+RO,outros,sem correspondência,nenhuma,54,202306,UF
+RR,coletivo empresarial,ambulatorial,atributos,5,202306,UF
+RR,coletivo empresarial,básico,atributos,1558,202306,UF
+RR,coletivo empresarial,intermediário,atributos,13224,202306,UF
+RR,coletivo empresarial,premium,atributos,8822,202306,UF
+RR,coletivo por adesão,ambulatorial,atributos,3,202306,UF
+RR,coletivo por adesão,básico,atributos,304,202306,UF
+RR,coletivo por adesão,intermediário,atributos,2446,202306,UF
+RR,coletivo por adesão,premium,atributos,149,202306,UF
+RR,individual ou familiar,básico,atributos,665,202306,UF
+RR,individual ou familiar,intermediário,atributos,4680,202306,UF
+RR,individual ou familiar,premium,atributos,62,202306,UF
+RR,outros,sem correspondência,nenhuma,8,202306,UF
+RS,coletivo empresarial,ambulatorial,atributos,188657,202306,UF
+RS,coletivo empresarial,básico,atributos,975627,202306,UF
+RS,coletivo empresarial,intermediário,atributos,323005,202306,UF
+RS,coletivo empresarial,premium,atributos,196818,202306,UF
+RS,coletivo empresarial,sem correspondência,nenhuma,83056,202306,UF
+RS,coletivo por adesão,ambulatorial,atributos,31123,202306,UF
+RS,coletivo por adesão,básico,atributos,228945,202306,UF
+RS,coletivo por adesão,intermediário,atributos,127986,202306,UF
+RS,coletivo por adesão,premium,atributos,14060,202306,UF
+RS,coletivo por adesão,sem correspondência,nenhuma,34705,202306,UF
+RS,individual ou familiar,ambulatorial,atributos,37761,202306,UF
+RS,individual ou familiar,básico,atributos,247727,202306,UF
+RS,individual ou familiar,intermediário,atributos,61316,202306,UF
+RS,individual ou familiar,premium,atributos,2642,202306,UF
+RS,individual ou familiar,sem correspondência,nenhuma,3087,202306,UF
+RS,outros,sem correspondência,nenhuma,569,202306,UF
+SC,coletivo empresarial,ambulatorial,atributos,22708,202306,UF
+SC,coletivo empresarial,básico,atributos,800223,202306,UF
+SC,coletivo empresarial,intermediário,atributos,310595,202306,UF
+SC,coletivo empresarial,premium,atributos,142554,202306,UF
+SC,coletivo empresarial,sem correspondência,nenhuma,68,202306,UF
+SC,coletivo por adesão,ambulatorial,atributos,18808,202306,UF
+SC,coletivo por adesão,básico,atributos,62269,202306,UF
+SC,coletivo por adesão,intermediário,atributos,89377,202306,UF
+SC,coletivo por adesão,premium,atributos,13364,202306,UF
+SC,coletivo por adesão,sem correspondência,nenhuma,73,202306,UF
+SC,individual ou familiar,ambulatorial,atributos,973,202306,UF
+SC,individual ou familiar,básico,atributos,137541,202306,UF
+SC,individual ou familiar,intermediário,atributos,46397,202306,UF
+SC,individual ou familiar,premium,atributos,3824,202306,UF
+SC,individual ou familiar,sem correspondência,nenhuma,5,202306,UF
+SC,outros,sem correspondência,nenhuma,182,202306,UF
+SE,coletivo empresarial,ambulatorial,atributos,739,202306,UF
+SE,coletivo empresarial,básico,atributos,92324,202306,UF
+SE,coletivo empresarial,intermediário,atributos,55818,202306,UF
+SE,coletivo empresarial,premium,atributos,44602,202306,UF
+SE,coletivo por adesão,ambulatorial,atributos,342,202306,UF
+SE,coletivo por adesão,básico,atributos,7427,202306,UF
+SE,coletivo por adesão,intermediário,atributos,19462,202306,UF
+SE,coletivo por adesão,premium,atributos,2423,202306,UF
+SE,coletivo por adesão,sem correspondência,nenhuma,14,202306,UF
+SE,individual ou familiar,ambulatorial,atributos,3631,202306,UF
+SE,individual ou familiar,básico,atributos,79205,202306,UF
+SE,individual ou familiar,intermediário,atributos,21738,202306,UF
+SE,individual ou familiar,premium,atributos,231,202306,UF
+SE,individual ou familiar,sem correspondência,nenhuma,2,202306,UF
+SE,outros,sem correspondência,nenhuma,103,202306,UF
+SP,coletivo empresarial,ambulatorial,atributos,47676,202306,UF
+SP,coletivo empresarial,básico,atributos,6995053,202306,UF
+SP,coletivo empresarial,intermediário,atributos,2747648,202306,UF
+SP,coletivo empresarial,premium,atributos,3489802,202306,UF
+SP,coletivo empresarial,sem correspondência,nenhuma,174,202306,UF
+SP,coletivo por adesão,ambulatorial,atributos,12768,202306,UF
+SP,coletivo por adesão,básico,atributos,773569,202306,UF
+SP,coletivo por adesão,intermediário,atributos,444450,202306,UF
+SP,coletivo por adesão,premium,atributos,204111,202306,UF
+SP,coletivo por adesão,sem correspondência,nenhuma,373,202306,UF
+SP,individual ou familiar,ambulatorial,atributos,16260,202306,UF
+SP,individual ou familiar,básico,atributos,2313492,202306,UF
+SP,individual ou familiar,intermediário,atributos,858956,202306,UF
+SP,individual ou familiar,premium,atributos,52485,202306,UF
+SP,individual ou familiar,sem correspondência,nenhuma,108,202306,UF
+SP,outros,sem correspondência,nenhuma,8396,202306,UF
+TO,coletivo empresarial,ambulatorial,atributos,254,202306,UF
+TO,coletivo empresarial,básico,atributos,29851,202306,UF
+TO,coletivo empresarial,intermediário,atributos,25990,202306,UF
+TO,coletivo empresarial,premium,atributos,26798,202306,UF
+TO,coletivo empresarial,sem correspondência,nenhuma,63,202306,UF
+TO,coletivo por adesão,ambulatorial,atributos,112,202306,UF
+TO,coletivo por adesão,básico,atributos,16365,202306,UF
+TO,coletivo por adesão,intermediário,atributos,13015,202306,UF
+TO,coletivo por adesão,premium,atributos,1248,202306,UF
+TO,coletivo por adesão,sem correspondência,nenhuma,11,202306,UF
+TO,individual ou familiar,ambulatorial,atributos,2,202306,UF
+TO,individual ou familiar,básico,atributos,5128,202306,UF
+TO,individual ou familiar,intermediário,atributos,3087,202306,UF
+TO,individual ou familiar,premium,atributos,288,202306,UF
+TO,outros,sem correspondência,nenhuma,77,202306,UF
+XX,coletivo empresarial,ambulatorial,atributos,527,202306,UF
+XX,coletivo empresarial,básico,atributos,17447,202306,UF
+XX,coletivo empresarial,intermediário,atributos,6827,202306,UF
+XX,coletivo empresarial,premium,atributos,521,202306,UF
+XX,coletivo empresarial,sem correspondência,nenhuma,460,202306,UF
+XX,coletivo por adesão,ambulatorial,atributos,74,202306,UF
+XX,coletivo por adesão,básico,atributos,5129,202306,UF
+XX,coletivo por adesão,intermediário,atributos,2455,202306,UF
+XX,coletivo por adesão,premium,atributos,142,202306,UF
+XX,coletivo por adesão,sem correspondência,nenhuma,1,202306,UF
+XX,individual ou familiar,ambulatorial,atributos,222,202306,UF
+XX,individual ou familiar,básico,atributos,3174,202306,UF
+XX,individual ou familiar,intermediário,atributos,3405,202306,UF
+XX,individual ou familiar,premium,atributos,211,202306,UF
+XX,individual ou familiar,sem correspondência,nenhuma,5,202306,UF
+XX,outros,sem correspondência,nenhuma,3695,202306,UF
+BR,coletivo empresarial,ambulatorial,atributos,866801,202312,Brasil
+BR,coletivo empresarial,básico,atributos,18725287,202312,Brasil
+BR,coletivo empresarial,intermediário,atributos,8668704,202312,Brasil
+BR,coletivo empresarial,premium,atributos,7826190,202312,Brasil
+BR,coletivo empresarial,sem correspondência,nenhuma,83835,202312,Brasil
+BR,coletivo por adesão,ambulatorial,atributos,275894,202312,Brasil
+BR,coletivo por adesão,básico,atributos,2790529,202312,Brasil
+BR,coletivo por adesão,intermediário,atributos,2184012,202312,Brasil
+BR,coletivo por adesão,premium,atributos,578152,202312,Brasil
+BR,coletivo por adesão,sem correspondência,nenhuma,406515,202312,Brasil
+BR,individual ou familiar,ambulatorial,atributos,387922,202312,Brasil
+BR,individual ou familiar,básico,atributos,5714404,202312,Brasil
+BR,individual ou familiar,intermediário,atributos,2417931,202312,Brasil
+BR,individual ou familiar,premium,atributos,260158,202312,Brasil
+BR,individual ou familiar,sem correspondência,nenhuma,6956,202312,Brasil
+BR,outros,sem correspondência,nenhuma,25429,202312,Brasil
+AC,coletivo empresarial,ambulatorial,atributos,19,202312,UF
+AC,coletivo empresarial,básico,atributos,3289,202312,UF
+AC,coletivo empresarial,intermediário,atributos,9000,202312,UF
+AC,coletivo empresarial,premium,atributos,8404,202312,UF
+AC,coletivo empresarial,sem correspondência,nenhuma,14,202312,UF
+AC,coletivo por adesão,ambulatorial,atributos,112,202312,UF
+AC,coletivo por adesão,básico,atributos,2263,202312,UF
+AC,coletivo por adesão,intermediário,atributos,11454,202312,UF
+AC,coletivo por adesão,premium,atributos,449,202312,UF
+AC,coletivo por adesão,sem correspondência,nenhuma,1,202312,UF
+AC,individual ou familiar,ambulatorial,atributos,6,202312,UF
+AC,individual ou familiar,básico,atributos,1578,202312,UF
+AC,individual ou familiar,intermediário,atributos,7239,202312,UF
+AC,individual ou familiar,premium,atributos,37,202312,UF
+AC,outros,sem correspondência,nenhuma,33,202312,UF
+AL,coletivo empresarial,ambulatorial,atributos,1394,202312,UF
+AL,coletivo empresarial,básico,atributos,86179,202312,UF
+AL,coletivo empresarial,intermediário,atributos,55060,202312,UF
+AL,coletivo empresarial,premium,atributos,51755,202312,UF
+AL,coletivo empresarial,sem correspondência,nenhuma,3,202312,UF
+AL,coletivo por adesão,ambulatorial,atributos,206,202312,UF
+AL,coletivo por adesão,básico,atributos,29024,202312,UF
+AL,coletivo por adesão,intermediário,atributos,34978,202312,UF
+AL,coletivo por adesão,premium,atributos,2969,202312,UF
+AL,coletivo por adesão,sem correspondência,nenhuma,17,202312,UF
+AL,individual ou familiar,ambulatorial,atributos,2929,202312,UF
+AL,individual ou familiar,básico,atributos,81540,202312,UF
+AL,individual ou familiar,intermediário,atributos,38965,202312,UF
+AL,individual ou familiar,premium,atributos,694,202312,UF
+AL,individual ou familiar,sem correspondência,nenhuma,3,202312,UF
+AL,outros,sem correspondência,nenhuma,44,202312,UF
+AM,coletivo empresarial,ambulatorial,atributos,2012,202312,UF
+AM,coletivo empresarial,básico,atributos,348221,202312,UF
+AM,coletivo empresarial,intermediário,atributos,56702,202312,UF
+AM,coletivo empresarial,premium,atributos,82359,202312,UF
+AM,coletivo empresarial,sem correspondência,nenhuma,3,202312,UF
+AM,coletivo por adesão,ambulatorial,atributos,387,202312,UF
+AM,coletivo por adesão,básico,atributos,32298,202312,UF
+AM,coletivo por adesão,intermediário,atributos,17429,202312,UF
+AM,coletivo por adesão,premium,atributos,3589,202312,UF
+AM,coletivo por adesão,sem correspondência,nenhuma,16,202312,UF
+AM,individual ou familiar,ambulatorial,atributos,5011,202312,UF
+AM,individual ou familiar,básico,atributos,22950,202312,UF
+AM,individual ou familiar,intermediário,atributos,15567,202312,UF
+AM,individual ou familiar,premium,atributos,3783,202312,UF
+AM,individual ou familiar,sem correspondência,nenhuma,6,202312,UF
+AM,outros,sem correspondência,nenhuma,108,202312,UF
+AP,coletivo empresarial,ambulatorial,atributos,40,202312,UF
+AP,coletivo empresarial,básico,atributos,4889,202312,UF
+AP,coletivo empresarial,intermediário,atributos,17187,202312,UF
+AP,coletivo empresarial,premium,atributos,21961,202312,UF
+AP,coletivo por adesão,básico,atributos,325,202312,UF
+AP,coletivo por adesão,intermediário,atributos,2444,202312,UF
+AP,coletivo por adesão,premium,atributos,1562,202312,UF
+AP,individual ou familiar,básico,atributos,7909,202312,UF
+AP,individual ou familiar,intermediário,atributos,5811,202312,UF
+AP,individual ou familiar,premium,atributos,125,202312,UF
+BA,coletivo empresarial,ambulatorial,atributos,19600,202312,UF
+BA,coletivo empresarial,básico,atributos,653345,202312,UF
+BA,coletivo empresarial,intermediário,atributos,318240,202312,UF
+BA,coletivo empresarial,premium,atributos,309158,202312,UF
+BA,coletivo empresarial,sem correspondência,nenhuma,8,202312,UF
+BA,coletivo por adesão,ambulatorial,atributos,3726,202312,UF
+BA,coletivo por adesão,básico,atributos,47392,202312,UF
+BA,coletivo por adesão,intermediário,atributos,61804,202312,UF
+BA,coletivo por adesão,premium,atributos,15866,202312,UF
+BA,coletivo por adesão,sem correspondência,nenhuma,18,202312,UF
+BA,individual ou familiar,ambulatorial,atributos,48672,202312,UF
+BA,individual ou familiar,básico,atributos,121650,202312,UF
+BA,individual ou familiar,intermediário,atributos,75073,202312,UF
+BA,individual ou familiar,premium,atributos,11927,202312,UF
+BA,individual ou familiar,sem correspondência,nenhuma,1,202312,UF
+BA,outros,sem correspondência,nenhuma,430,202312,UF
+CE,coletivo empresarial,ambulatorial,atributos,22483,202312,UF
+CE,coletivo empresarial,básico,atributos,623712,202312,UF
+CE,coletivo empresarial,intermediário,atributos,183802,202312,UF
+CE,coletivo empresarial,premium,atributos,117874,202312,UF
+CE,coletivo empresarial,sem correspondência,nenhuma,6,202312,UF
+CE,coletivo por adesão,ambulatorial,atributos,1294,202312,UF
+CE,coletivo por adesão,básico,atributos,31399,202312,UF
+CE,coletivo por adesão,intermediário,atributos,72658,202312,UF
+CE,coletivo por adesão,premium,atributos,27505,202312,UF
+CE,coletivo por adesão,sem correspondência,nenhuma,48,202312,UF
+CE,individual ou familiar,ambulatorial,atributos,25533,202312,UF
+CE,individual ou familiar,básico,atributos,214522,202312,UF
+CE,individual ou familiar,intermediário,atributos,96192,202312,UF
+CE,individual ou familiar,premium,atributos,21386,202312,UF
+CE,individual ou familiar,sem correspondência,nenhuma,13,202312,UF
+CE,outros,sem correspondência,nenhuma,232,202312,UF
+DF,coletivo empresarial,ambulatorial,atributos,31968,202312,UF
+DF,coletivo empresarial,básico,atributos,102173,202312,UF
+DF,coletivo empresarial,intermediário,atributos,248080,202312,UF
+DF,coletivo empresarial,premium,atributos,311826,202312,UF
+DF,coletivo empresarial,sem correspondência,nenhuma,182,202312,UF
+DF,coletivo por adesão,ambulatorial,atributos,40658,202312,UF
+DF,coletivo por adesão,básico,atributos,50951,202312,UF
+DF,coletivo por adesão,intermediário,atributos,71890,202312,UF
+DF,coletivo por adesão,premium,atributos,35021,202312,UF
+DF,coletivo por adesão,sem correspondência,nenhuma,781,202312,UF
+DF,individual ou familiar,ambulatorial,atributos,952,202312,UF
+DF,individual ou familiar,básico,atributos,20617,202312,UF
+DF,individual ou familiar,intermediário,atributos,21808,202312,UF
+DF,individual ou familiar,premium,atributos,3489,202312,UF
+DF,outros,sem correspondência,nenhuma,588,202312,UF
+ES,coletivo empresarial,ambulatorial,atributos,240033,202312,UF
+ES,coletivo empresarial,básico,atributos,459389,202312,UF
+ES,coletivo empresarial,intermediário,atributos,180214,202312,UF
+ES,coletivo empresarial,premium,atributos,101967,202312,UF
+ES,coletivo empresarial,sem correspondência,nenhuma,51,202312,UF
+ES,coletivo por adesão,ambulatorial,atributos,7208,202312,UF
+ES,coletivo por adesão,básico,atributos,101196,202312,UF
+ES,coletivo por adesão,intermediário,atributos,65864,202312,UF
+ES,coletivo por adesão,premium,atributos,2585,202312,UF
+ES,coletivo por adesão,sem correspondência,nenhuma,8597,202312,UF
+ES,individual ou familiar,ambulatorial,atributos,1990,202312,UF
+ES,individual ou familiar,básico,atributos,73520,202312,UF
+ES,individual ou familiar,intermediário,atributos,51360,202312,UF
+ES,individual ou familiar,premium,atributos,6534,202312,UF
+ES,individual ou familiar,sem correspondência,nenhuma,357,202312,UF
+ES,outros,sem correspondência,nenhuma,190,202312,UF
+GO,coletivo empresarial,ambulatorial,atributos,8362,202312,UF
+GO,coletivo empresarial,básico,atributos,521182,202312,UF
+GO,coletivo empresarial,intermediário,atributos,710804,202312,UF
+GO,coletivo empresarial,premium,atributos,131729,202312,UF
+GO,coletivo empresarial,sem correspondência,nenhuma,6,202312,UF
+GO,coletivo por adesão,ambulatorial,atributos,6160,202312,UF
+GO,coletivo por adesão,básico,atributos,60529,202312,UF
+GO,coletivo por adesão,intermediário,atributos,48575,202312,UF
+GO,coletivo por adesão,premium,atributos,4647,202312,UF
+GO,coletivo por adesão,sem correspondência,nenhuma,125,202312,UF
+GO,individual ou familiar,ambulatorial,atributos,10375,202312,UF
+GO,individual ou familiar,básico,atributos,291371,202312,UF
+GO,individual ou familiar,intermediário,atributos,61969,202312,UF
+GO,individual ou familiar,premium,atributos,1011,202312,UF
+GO,individual ou familiar,sem correspondência,nenhuma,1,202312,UF
+GO,outros,sem correspondência,nenhuma,344,202312,UF
+MA,coletivo empresarial,ambulatorial,atributos,4141,202312,UF
+MA,coletivo empresarial,básico,atributos,161593,202312,UF
+MA,coletivo empresarial,intermediário,atributos,79045,202312,UF
+MA,coletivo empresarial,premium,atributos,117740,202312,UF
+MA,coletivo empresarial,sem correspondência,nenhuma,2,202312,UF
+MA,coletivo por adesão,ambulatorial,atributos,4305,202312,UF
+MA,coletivo por adesão,básico,atributos,12914,202312,UF
+MA,coletivo por adesão,intermediário,atributos,25034,202312,UF
+MA,coletivo por adesão,premium,atributos,5966,202312,UF
+MA,coletivo por adesão,sem correspondência,nenhuma,69,202312,UF
+MA,individual ou familiar,ambulatorial,atributos,1671,202312,UF
+MA,individual ou familiar,básico,atributos,69020,202312,UF
+MA,individual ou familiar,intermediário,atributos,34185,202312,UF
+MA,individual ou familiar,premium,atributos,1381,202312,UF
+MA,individual ou familiar,sem correspondência,nenhuma,1,202312,UF
+MA,outros,sem correspondência,nenhuma,449,202312,UF
+MG,coletivo empresarial,ambulatorial,atributos,223958,202312,UF
+MG,coletivo empresarial,básico,atributos,2655955,202312,UF
+MG,coletivo empresarial,intermediário,atributos,740133,202312,UF
+MG,coletivo empresarial,premium,atributos,510585,202312,UF
+MG,coletivo empresarial,sem correspondência,nenhuma,1450,202312,UF
+MG,coletivo por adesão,ambulatorial,atributos,48865,202312,UF
+MG,coletivo por adesão,básico,atributos,442848,202312,UF
+MG,coletivo por adesão,intermediário,atributos,372118,202312,UF
+MG,coletivo por adesão,premium,atributos,23700,202312,UF
+MG,coletivo por adesão,sem correspondência,nenhuma,60,202312,UF
+MG,individual ou familiar,ambulatorial,atributos,53821,202312,UF
+MG,individual ou familiar,básico,atributos,427199,202312,UF
+MG,individual ou familiar,intermediário,atributos,162667,202312,UF
+MG,individual ou familiar,premium,atributos,3099,202312,UF
+MG,individual ou familiar,sem correspondência,nenhuma,2156,202312,UF
+MG,outros,sem correspondência,nenhuma,6214,202312,UF
+MS,coletivo empresarial,ambulatorial,atributos,1580,202312,UF
+MS,coletivo empresarial,básico,atributos,278278,202312,UF
+MS,coletivo empresarial,intermediário,atributos,206074,202312,UF
+MS,coletivo empresarial,premium,atributos,38623,202312,UF
+MS,coletivo empresarial,sem correspondência,nenhuma,2,202312,UF
+MS,coletivo por adesão,ambulatorial,atributos,72,202312,UF
+MS,coletivo por adesão,básico,atributos,22424,202312,UF
+MS,coletivo por adesão,intermediário,atributos,26996,202312,UF
+MS,coletivo por adesão,premium,atributos,7773,202312,UF
+MS,coletivo por adesão,sem correspondência,nenhuma,9,202312,UF
+MS,individual ou familiar,ambulatorial,atributos,9,202312,UF
+MS,individual ou familiar,básico,atributos,57514,202312,UF
+MS,individual ou familiar,intermediário,atributos,18345,202312,UF
+MS,individual ou familiar,premium,atributos,2256,202312,UF
+MS,outros,sem correspondência,nenhuma,63,202312,UF
+MT,coletivo empresarial,ambulatorial,atributos,423,202312,UF
+MT,coletivo empresarial,básico,atributos,303137,202312,UF
+MT,coletivo empresarial,intermediário,atributos,115589,202312,UF
+MT,coletivo empresarial,premium,atributos,77994,202312,UF
+MT,coletivo empresarial,sem correspondência,nenhuma,3,202312,UF
+MT,coletivo por adesão,ambulatorial,atributos,12,202312,UF
+MT,coletivo por adesão,básico,atributos,43245,202312,UF
+MT,coletivo por adesão,intermediário,atributos,42505,202312,UF
+MT,coletivo por adesão,premium,atributos,3077,202312,UF
+MT,coletivo por adesão,sem correspondência,nenhuma,13,202312,UF
+MT,individual ou familiar,ambulatorial,atributos,62,202312,UF
+MT,individual ou familiar,básico,atributos,68074,202312,UF
+MT,individual ou familiar,intermediário,atributos,18431,202312,UF
+MT,individual ou familiar,premium,atributos,1574,202312,UF
+MT,outros,sem correspondência,nenhuma,103,202312,UF
+PA,coletivo empresarial,ambulatorial,atributos,2400,202312,UF
+PA,coletivo empresarial,básico,atributos,229547,202312,UF
+PA,coletivo empresarial,intermediário,atributos,116299,202312,UF
+PA,coletivo empresarial,premium,atributos,177536,202312,UF
+PA,coletivo empresarial,sem correspondência,nenhuma,8,202312,UF
+PA,coletivo por adesão,ambulatorial,atributos,1272,202312,UF
+PA,coletivo por adesão,básico,atributos,18639,202312,UF
+PA,coletivo por adesão,intermediário,atributos,34970,202312,UF
+PA,coletivo por adesão,premium,atributos,18031,202312,UF
+PA,coletivo por adesão,sem correspondência,nenhuma,25,202312,UF
+PA,individual ou familiar,ambulatorial,atributos,7840,202312,UF
+PA,individual ou familiar,básico,atributos,156270,202312,UF
+PA,individual ou familiar,intermediário,atributos,81986,202312,UF
+PA,individual ou familiar,premium,atributos,24035,202312,UF
+PA,individual ou familiar,sem correspondência,nenhuma,2,202312,UF
+PA,outros,sem correspondência,nenhuma,86,202312,UF
+PB,coletivo empresarial,ambulatorial,atributos,536,202312,UF
+PB,coletivo empresarial,básico,atributos,101509,202312,UF
+PB,coletivo empresarial,intermediário,atributos,83885,202312,UF
+PB,coletivo empresarial,premium,atributos,64214,202312,UF
+PB,coletivo empresarial,sem correspondência,nenhuma,8,202312,UF
+PB,coletivo por adesão,ambulatorial,atributos,438,202312,UF
+PB,coletivo por adesão,básico,atributos,27471,202312,UF
+PB,coletivo por adesão,intermediário,atributos,40558,202312,UF
+PB,coletivo por adesão,premium,atributos,6034,202312,UF
+PB,coletivo por adesão,sem correspondência,nenhuma,18,202312,UF
+PB,individual ou familiar,ambulatorial,atributos,3395,202312,UF
+PB,individual ou familiar,básico,atributos,80068,202312,UF
+PB,individual ou familiar,intermediário,atributos,40912,202312,UF
+PB,individual ou familiar,premium,atributos,370,202312,UF
+PB,individual ou familiar,sem correspondência,nenhuma,5,202312,UF
+PB,outros,sem correspondência,nenhuma,170,202312,UF
+PE,coletivo empresarial,ambulatorial,atributos,6927,202312,UF
+PE,coletivo empresarial,básico,atributos,384939,202312,UF
+PE,coletivo empresarial,intermediário,atributos,213608,202312,UF
+PE,coletivo empresarial,premium,atributos,200074,202312,UF
+PE,coletivo empresarial,sem correspondência,nenhuma,17,202312,UF
+PE,coletivo por adesão,ambulatorial,atributos,917,202312,UF
+PE,coletivo por adesão,básico,atributos,155755,202312,UF
+PE,coletivo por adesão,intermediário,atributos,82955,202312,UF
+PE,coletivo por adesão,premium,atributos,7809,202312,UF
+PE,coletivo por adesão,sem correspondência,nenhuma,32,202312,UF
+PE,individual ou familiar,ambulatorial,atributos,7402,202312,UF
+PE,individual ou familiar,básico,atributos,236564,202312,UF
+PE,individual ou familiar,intermediário,atributos,97227,202312,UF
+PE,individual ou familiar,premium,atributos,9256,202312,UF
+PE,individual ou familiar,sem correspondência,nenhuma,2,202312,UF
+PE,outros,sem correspondência,nenhuma,1503,202312,UF
+PI,coletivo empresarial,ambulatorial,atributos,440,202312,UF
+PI,coletivo empresarial,básico,atributos,55915,202312,UF
+PI,coletivo empresarial,intermediário,atributos,61041,202312,UF
+PI,coletivo empresarial,premium,atributos,32105,202312,UF
+PI,coletivo empresarial,sem correspondência,nenhuma,4,202312,UF
+PI,coletivo por adesão,ambulatorial,atributos,236,202312,UF
+PI,coletivo por adesão,básico,atributos,5848,202312,UF
+PI,coletivo por adesão,intermediário,atributos,40411,202312,UF
+PI,coletivo por adesão,premium,atributos,1275,202312,UF
+PI,coletivo por adesão,sem correspondência,nenhuma,27,202312,UF
+PI,individual ou familiar,ambulatorial,atributos,8080,202312,UF
+PI,individual ou familiar,básico,atributos,82193,202312,UF
+PI,individual ou familiar,intermediário,atributos,105298,202312,UF
+PI,individual ou familiar,premium,atributos,6866,202312,UF
+PI,individual ou familiar,sem correspondência,nenhuma,20,202312,UF
+PI,outros,sem correspondência,nenhuma,136,202312,UF
+PR,coletivo empresarial,ambulatorial,atributos,7532,202312,UF
+PR,coletivo empresarial,básico,atributos,1152796,202312,UF
+PR,coletivo empresarial,intermediário,atributos,529932,202312,UF
+PR,coletivo empresarial,premium,atributos,297331,202312,UF
+PR,coletivo empresarial,sem correspondência,nenhuma,736,202312,UF
+PR,coletivo por adesão,ambulatorial,atributos,8980,202312,UF
+PR,coletivo por adesão,básico,atributos,129763,202312,UF
+PR,coletivo por adesão,intermediário,atributos,173470,202312,UF
+PR,coletivo por adesão,premium,atributos,95410,202312,UF
+PR,coletivo por adesão,sem correspondência,nenhuma,21,202312,UF
+PR,individual ou familiar,ambulatorial,atributos,1467,202312,UF
+PR,individual ou familiar,básico,atributos,459534,202312,UF
+PR,individual ou familiar,intermediário,atributos,177673,202312,UF
+PR,individual ou familiar,premium,atributos,63679,202312,UF
+PR,individual ou familiar,sem correspondência,nenhuma,189,202312,UF
+PR,outros,sem correspondência,nenhuma,177,202312,UF
+RJ,coletivo empresarial,ambulatorial,atributos,31560,202312,UF
+RJ,coletivo empresarial,básico,atributos,1326398,202312,UF
+RJ,coletivo empresarial,intermediário,atributos,1072409,202312,UF
+RJ,coletivo empresarial,premium,atributos,1231017,202312,UF
+RJ,coletivo empresarial,sem correspondência,nenhuma,315,202312,UF
+RJ,coletivo por adesão,ambulatorial,atributos,80860,202312,UF
+RJ,coletivo por adesão,básico,atributos,391603,202312,UF
+RJ,coletivo por adesão,intermediário,atributos,246834,202312,UF
+RJ,coletivo por adesão,premium,atributos,105573,202312,UF
+RJ,coletivo por adesão,sem correspondência,nenhuma,362435,202312,UF
+RJ,individual ou familiar,ambulatorial,atributos,148705,202312,UF
+RJ,individual ou familiar,básico,atributos,328450,202312,UF
+RJ,individual ou familiar,intermediário,atributos,289758,202312,UF
+RJ,individual ou familiar,premium,atributos,39674,202312,UF
+RJ,individual ou familiar,sem correspondência,nenhuma,458,202312,UF
+RJ,outros,sem correspondência,nenhuma,1808,202312,UF
+RN,coletivo empresarial,ambulatorial,atributos,1202,202312,UF
+RN,coletivo empresarial,básico,atributos,228082,202312,UF
+RN,coletivo empresarial,intermediário,atributos,73634,202312,UF
+RN,coletivo empresarial,premium,atributos,48819,202312,UF
+RN,coletivo empresarial,sem correspondência,nenhuma,2,202312,UF
+RN,coletivo por adesão,ambulatorial,atributos,278,202312,UF
+RN,coletivo por adesão,básico,atributos,64350,202312,UF
+RN,coletivo por adesão,intermediário,atributos,18319,202312,UF
+RN,coletivo por adesão,premium,atributos,2292,202312,UF
+RN,coletivo por adesão,sem correspondência,nenhuma,27,202312,UF
+RN,individual ou familiar,ambulatorial,atributos,2390,202312,UF
+RN,individual ou familiar,básico,atributos,142361,202312,UF
+RN,individual ou familiar,intermediário,atributos,24784,202312,UF
+RN,individual ou familiar,premium,atributos,793,202312,UF
+RN,individual ou familiar,sem correspondência,nenhuma,17,202312,UF
+RN,outros,sem correspondência,nenhuma,86,202312,UF
+RO,coletivo empresarial,ambulatorial,atributos,184,202312,UF
+RO,coletivo empresarial,básico,atributos,30726,202312,UF
+RO,coletivo empresarial,intermediário,atributos,24991,202312,UF
+RO,coletivo empresarial,premium,atributos,27030,202312,UF
+RO,coletivo empresarial,sem correspondência,nenhuma,5,202312,UF
+RO,coletivo por adesão,ambulatorial,atributos,9,202312,UF
+RO,coletivo por adesão,básico,atributos,25143,202312,UF
+RO,coletivo por adesão,intermediário,atributos,26311,202312,UF
+RO,coletivo por adesão,premium,atributos,907,202312,UF
+RO,coletivo por adesão,sem correspondência,nenhuma,6,202312,UF
+RO,individual ou familiar,ambulatorial,atributos,96,202312,UF
+RO,individual ou familiar,básico,atributos,9794,202312,UF
+RO,individual ou familiar,intermediário,atributos,10959,202312,UF
+RO,individual ou familiar,premium,atributos,315,202312,UF
+RO,outros,sem correspondência,nenhuma,54,202312,UF
+RR,coletivo empresarial,ambulatorial,atributos,3,202312,UF
+RR,coletivo empresarial,básico,atributos,1625,202312,UF
+RR,coletivo empresarial,intermediário,atributos,14397,202312,UF
+RR,coletivo empresarial,premium,atributos,9253,202312,UF
+RR,coletivo por adesão,ambulatorial,atributos,1,202312,UF
+RR,coletivo por adesão,básico,atributos,387,202312,UF
+RR,coletivo por adesão,intermediário,atributos,1718,202312,UF
+RR,coletivo por adesão,premium,atributos,146,202312,UF
+RR,individual ou familiar,básico,atributos,489,202312,UF
+RR,individual ou familiar,intermediário,atributos,3349,202312,UF
+RR,individual ou familiar,premium,atributos,61,202312,UF
+RR,outros,sem correspondência,nenhuma,8,202312,UF
+RS,coletivo empresarial,ambulatorial,atributos,191223,202312,UF
+RS,coletivo empresarial,básico,atributos,997534,202312,UF
+RS,coletivo empresarial,intermediário,atributos,325005,202312,UF
+RS,coletivo empresarial,premium,atributos,193075,202312,UF
+RS,coletivo empresarial,sem correspondência,nenhuma,80295,202312,UF
+RS,coletivo por adesão,ambulatorial,atributos,35890,202312,UF
+RS,coletivo por adesão,básico,atributos,228235,202312,UF
+RS,coletivo por adesão,intermediário,atributos,127092,202312,UF
+RS,coletivo por adesão,premium,atributos,14225,202312,UF
+RS,coletivo por adesão,sem correspondência,nenhuma,33745,202312,UF
+RS,individual ou familiar,ambulatorial,atributos,36403,202312,UF
+RS,individual ou familiar,básico,atributos,249276,202312,UF
+RS,individual ou familiar,intermediário,atributos,60610,202312,UF
+RS,individual ou familiar,premium,atributos,2548,202312,UF
+RS,individual ou familiar,sem correspondência,nenhuma,3613,202312,UF
+RS,outros,sem correspondência,nenhuma,546,202312,UF
+SC,coletivo empresarial,ambulatorial,atributos,22345,202312,UF
+SC,coletivo empresarial,básico,atributos,814854,202312,UF
+SC,coletivo empresarial,intermediário,atributos,325099,202312,UF
+SC,coletivo empresarial,premium,atributos,145748,202312,UF
+SC,coletivo empresarial,sem correspondência,nenhuma,64,202312,UF
+SC,coletivo por adesão,ambulatorial,atributos,18278,202312,UF
+SC,coletivo por adesão,básico,atributos,57496,202312,UF
+SC,coletivo por adesão,intermediário,atributos,88022,202312,UF
+SC,coletivo por adesão,premium,atributos,13126,202312,UF
+SC,coletivo por adesão,sem correspondência,nenhuma,73,202312,UF
+SC,individual ou familiar,ambulatorial,atributos,956,202312,UF
+SC,individual ou familiar,básico,atributos,136034,202312,UF
+SC,individual ou familiar,intermediário,atributos,45637,202312,UF
+SC,individual ou familiar,premium,atributos,3750,202312,UF
+SC,individual ou familiar,sem correspondência,nenhuma,5,202312,UF
+SC,outros,sem correspondência,nenhuma,181,202312,UF
+SE,coletivo empresarial,ambulatorial,atributos,692,202312,UF
+SE,coletivo empresarial,básico,atributos,96045,202312,UF
+SE,coletivo empresarial,intermediário,atributos,57642,202312,UF
+SE,coletivo empresarial,premium,atributos,44530,202312,UF
+SE,coletivo por adesão,ambulatorial,atributos,237,202312,UF
+SE,coletivo por adesão,básico,atributos,7720,202312,UF
+SE,coletivo por adesão,intermediário,atributos,19263,202312,UF
+SE,coletivo por adesão,premium,atributos,2261,202312,UF
+SE,coletivo por adesão,sem correspondência,nenhuma,14,202312,UF
+SE,individual ou familiar,ambulatorial,atributos,4024,202312,UF
+SE,individual ou familiar,básico,atributos,78742,202312,UF
+SE,individual ou familiar,intermediário,atributos,21315,202312,UF
+SE,individual ou familiar,premium,atributos,223,202312,UF
+SE,individual ou familiar,sem correspondência,nenhuma,2,202312,UF
+SE,outros,sem correspondência,nenhuma,102,202312,UF
+SP,coletivo empresarial,ambulatorial,atributos,45093,202312,UF
+SP,coletivo empresarial,básico,atributos,7054732,202312,UF
+SP,coletivo empresarial,intermediário,atributos,2816746,202312,UF
+SP,coletivo empresarial,premium,atributos,3447516,202312,UF
+SP,coletivo empresarial,sem correspondência,nenhuma,163,202312,UF
+SP,coletivo por adesão,ambulatorial,atributos,15310,202312,UF
+SP,coletivo por adesão,básico,atributos,779390,202312,UF
+SP,coletivo por adesão,intermediário,atributos,415446,202312,UF
+SP,coletivo por adesão,premium,atributos,174952,202312,UF
+SP,coletivo por adesão,sem correspondência,nenhuma,326,202312,UF
+SP,individual ou familiar,ambulatorial,atributos,15934,202312,UF
+SP,individual ou familiar,básico,atributos,2289160,202312,UF
+SP,individual ou familiar,intermediário,atributos,844445,202312,UF
+SP,individual ou familiar,premium,atributos,50810,202312,UF
+SP,individual ou familiar,sem correspondência,nenhuma,101,202312,UF
+SP,outros,sem correspondência,nenhuma,7992,202312,UF
+TO,coletivo empresarial,ambulatorial,atributos,169,202312,UF
+TO,coletivo empresarial,básico,atributos,30562,202312,UF
+TO,coletivo empresarial,intermediário,atributos,27681,202312,UF
+TO,coletivo empresarial,premium,atributos,25734,202312,UF
+TO,coletivo empresarial,sem correspondência,nenhuma,56,202312,UF
+TO,coletivo por adesão,ambulatorial,atributos,111,202312,UF
+TO,coletivo por adesão,básico,atributos,16873,202312,UF
+TO,coletivo por adesão,intermediário,atributos,12494,202312,UF
+TO,coletivo por adesão,premium,atributos,1255,202312,UF
+TO,coletivo por adesão,sem correspondência,nenhuma,11,202312,UF
+TO,individual ou familiar,ambulatorial,atributos,2,202312,UF
+TO,individual ou familiar,básico,atributos,4951,202312,UF
+TO,individual ou familiar,intermediário,atributos,3015,202312,UF
+TO,individual ou familiar,premium,atributos,277,202312,UF
+TO,outros,sem correspondência,nenhuma,76,202312,UF
+XX,coletivo empresarial,ambulatorial,atributos,482,202312,UF
+XX,coletivo empresarial,básico,atributos,18681,202312,UF
+XX,coletivo empresarial,intermediário,atributos,6405,202312,UF
+XX,coletivo empresarial,premium,atributos,233,202312,UF
+XX,coletivo empresarial,sem correspondência,nenhuma,432,202312,UF
+XX,coletivo por adesão,ambulatorial,atributos,72,202312,UF
+XX,coletivo por adesão,básico,atributos,5048,202312,UF
+XX,coletivo por adesão,intermediário,atributos,2400,202312,UF
+XX,coletivo por adesão,premium,atributos,147,202312,UF
+XX,coletivo por adesão,sem correspondência,nenhuma,1,202312,UF
+XX,individual ou familiar,ambulatorial,atributos,197,202312,UF
+XX,individual ou familiar,básico,atributos,3054,202312,UF
+XX,individual ou familiar,intermediário,atributos,3351,202312,UF
+XX,individual ou familiar,premium,atributos,205,202312,UF
+XX,individual ou familiar,sem correspondência,nenhuma,4,202312,UF
+XX,outros,sem correspondência,nenhuma,3706,202312,UF

@@ -1,0 +1,16 @@
+tier_atributos,contratacao,planos
+ambulatorial,Coletivo empresarial,3295
+ambulatorial,Coletivo por adesão,1757
+ambulatorial,Individual ou Familiar,3066
+ambulatorial,Não Identificado,934
+básico,Coletivo empresarial,29729
+básico,Coletivo por adesão,15336
+básico,Individual ou Familiar,21107
+básico,Não Identificado,5474
+intermediário,Coletivo empresarial,26195
+intermediário,Coletivo por adesão,11076
+intermediário,Individual ou Familiar,22062
+intermediário,Não Identificado,768
+premium,Coletivo empresarial,4446
+premium,Coletivo por adesão,1527
+premium,Individual ou Familiar,1509
