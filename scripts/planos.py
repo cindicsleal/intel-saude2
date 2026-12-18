@@ -48,7 +48,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from common import (DADOS, PDA, RAIZ, LayoutMudou, abrir_csv_do_zip, baixar, listar, log, normalizar, numero_br,
+from common import (codificacao_arquivo, DADOS, PDA, RAIZ, LayoutMudou, abrir_csv_do_zip, baixar, listar, log, normalizar, numero_br,
                     pasta_temp, registrar, sair_com_erro)
 
 SAIDA = RAIZ / "saida"
@@ -97,13 +97,9 @@ def reg(s: pd.Series) -> pd.Series:
 
 
 def ler_csv(caminho: Path, **kw) -> pd.DataFrame:
-    bruto = caminho.read_bytes()[:4096]
-    cod = "utf-8-sig"
-    try:
-        bruto.decode("utf-8")
-    except UnicodeDecodeError:
-        cod = "latin-1"
-    linha = bruto.decode(cod, errors="ignore").splitlines()[0]
+    cod = codificacao_arquivo(caminho)
+    with open(caminho, encoding=cod) as f:
+        linha = f.readline()
     return pd.read_csv(caminho, sep=";" if linha.count(";") >= linha.count(",") else ",", encoding=cod,
                        dtype=str, keep_default_na=False, **kw)
 

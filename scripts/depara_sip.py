@@ -44,6 +44,10 @@ CATEGORIAS = RAIZ / "config" / "categorias_assistenciais.csv"
 PASTA = DADOS / "sip"
 RE_TUSS = re.compile(r"^\d{8}$")
 RE_ITEM = re.compile(r"^[A-I](\d|\.|$)")
+# a tabela oficial junta categorias numa célula só: "C. EXAMES ou E. INTERNAÇÕES"
+RE_OU = re.compile(r"OU(?=[A-I]\.)")
+# a tabela oficial traz as consultas só como "A"; o pronto-socorro se separa pelo código TUSS
+TUSS_PRONTO_SOCORRO = {"10101039"}
 
 
 def categorias() -> pd.DataFrame:
@@ -110,8 +114,13 @@ def extrair(tabelas: list[pd.DataFrame]) -> pd.DataFrame:
     if not partes:
         raise LayoutMudou("Tabela DE-PARA SIP-TUSS: não achei coluna de código TUSS (8 dígitos) "
                           "e coluna de item do SIP (A a I) na mesma planilha")
-    out = pd.concat(partes).drop_duplicates()
+    out = pd.concat(partes)
+    out["item_sip"] = out["item_sip"].str.split(RE_OU)
+    out = out.explode("item_sip").drop_duplicates().reset_index(drop=True)
     out["nivel1"] = out["item_sip"].map(nivel1)
+    so_letra = out["nivel1"] == "A"
+    out.loc[so_letra, "nivel1"] = out.loc[so_letra, "tuss"].map(
+        lambda c: "A.02" if c in TUSS_PRONTO_SOCORRO else "A.01")
     if len(out) < 1000 or out["tuss"].nunique() < 1000:
         raise LayoutMudou(f"Tabela DE-PARA SIP-TUSS com só {out['tuss'].nunique()} códigos: incompleta?")
     return out

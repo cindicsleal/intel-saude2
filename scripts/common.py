@@ -7,6 +7,7 @@ Princípios:
 """
 from __future__ import annotations
 
+import codecs
 import csv
 import datetime as dt
 import hashlib
@@ -133,18 +134,45 @@ def listar(url_pasta: str) -> list[str]:
 
 # ---------------------------------------------------------------- CSV dentro de ZIP
 
+def _codificacao(z: zipfile.ZipFile, nome: str) -> str:
+    """UTF-8 se o arquivo inteiro for UTF-8 válido; senão, latin-1.
+
+    Lê em blocos com decodificador incremental: um acento cortado na borda do bloco não é erro.
+    (Olhar só os primeiros 4096 bytes trocou os acentos de 18 das 66 competências de beneficiários.)
+    """
+    dec = codecs.getincrementaldecoder("utf-8")()
+    try:
+        with z.open(nome) as f:
+            while bloco := f.read(8 * 1024 * 1024):
+                dec.decode(bloco)
+            dec.decode(b"", final=True)
+    except UnicodeDecodeError:
+        return "latin-1"
+    return "utf-8-sig"
+
+
+def codificacao_arquivo(caminho: Path) -> str:
+    """Como _codificacao, para arquivo fora de ZIP: decide pelo arquivo inteiro."""
+    dec = codecs.getincrementaldecoder("utf-8")()
+    try:
+        with open(caminho, "rb") as f:
+            while bloco := f.read(8 * 1024 * 1024):
+                dec.decode(bloco)
+            dec.decode(b"", final=True)
+    except UnicodeDecodeError:
+        return "latin-1"
+    return "utf-8-sig"
+
+
 def abrir_csv_do_zip(caminho_zip: Path) -> tuple[io.TextIOWrapper, str, str]:
     """Abre o primeiro .csv do ZIP. Detecta codificação e separador pelo cabeçalho."""
     z = zipfile.ZipFile(caminho_zip)
     nomes = [n for n in z.namelist() if n.lower().endswith(".csv")]
     if not nomes:
         raise LayoutMudou(f"{caminho_zip.name}: nenhum .csv dentro do ZIP ({z.namelist()})")
-    bruto = z.open(nomes[0]).read(4096)
-    codificacao = "utf-8-sig"
-    try:
-        bruto.decode("utf-8")
-    except UnicodeDecodeError:
-        codificacao = "latin-1"
+    codificacao = _codificacao(z, nomes[0])
+    with z.open(nomes[0]) as f:
+        bruto = f.read(4096)
     primeira = bruto.decode(codificacao, errors="ignore").splitlines()[0]
     sep = ";" if primeira.count(";") >= primeira.count(",") else ","
     fluxo = io.TextIOWrapper(z.open(nomes[0]), encoding=codificacao, newline="")
