@@ -193,7 +193,7 @@ def consolidar(ano: int) -> None:
         raise FileNotFoundError("nenhum arquivo de vínculos processado")
     vinc = pd.concat(v, ignore_index=True)
     vinc.to_parquet(SAIDA / f"rais_saude_vinculos_{ano}.parquet", index=False)
-    rotulos = pd.read_csv(RAIZ / "config" / "cbo_medicos.csv", dtype=str).set_index("cbo")["ocupacao"]
+    rotulos = pd.read_csv(RAIZ / "config" / "cbo_ocupacoes.csv", dtype=str).set_index("cbo")["ocupacao"]
     linhas = []
     for nivel, g in (("Brasil", vinc.assign(recorte="BR")), ("UF", vinc.assign(recorte=vinc["uf_cod"]))):
         r = g.groupby(["recorte", "cbo"]).agg(vinculos=("remun_hora", "size"),
