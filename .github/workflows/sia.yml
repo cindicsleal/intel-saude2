@@ -34,7 +34,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           COMP="${{ inputs.comp }}"
-          if [ -z "$COMP" ]; then COMP=$(python scripts/sia.py ultima | tail -1); fi
+          if [ -z "$COMP" ]; then set -o pipefail; COMP=$(python scripts/sia.py ultima | tail -1); fi
           echo "comp=$COMP" >> $GITHUB_OUTPUT
           if gh release view sia-${COMP:0:4} --json assets -q '.assets[].name' 2>/dev/null | grep -q "sia_${COMP}.parquet" \
              && [ -z "${{ inputs.comp }}" ]; then
