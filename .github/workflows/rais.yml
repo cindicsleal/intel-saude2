@@ -25,6 +25,7 @@ jobs:
       - run: pip install -r requirements.txt
       - id: l
         run: |
+          set -o pipefail  # sem isto, a mensagem de erro do FTP viraria nome de arquivo
           N=$(python scripts/rais.py listar --ano ${{ inputs.ano }} | tail -1)
           echo "arquivos=$(python -c "import json,sys;print(json.dumps(sys.argv[1].split(',')))" "$N")" >> $GITHUB_OUTPUT
 
