@@ -9,3 +9,4 @@ processado_em,rotina,url,last_modified,bytes,sha256,linhas_lidas,saida,versao_sc
 2026-12-18T23:54:38Z,R32_rede,https://dadosabertos.ans.gov.br/FTP/PDA/produtos_e_prestadores_hospitalares/produtos_e_prestadores_hospitalares.zip,"Tue, 24 Nov 2026 10:43:13 GMT",2284926453,1b546f98d067229cb5cac384d9cd5556803a6e212c7789a81c02776d505e2507,62217,saida/rede_plano.parquet,fb4c3f0
 2026-12-19T02:37:32Z,R11_tiss,,,,,2983071,"tiss_amb_2022: só informado (qt_paga, vl_pago e vl_total_* NULL; resumo e participação sobre vl_informado)",470d863
 2026-12-19T03:00:03Z,R11_tiss,,,,,2652338,"tiss_amb_2021: só informado (qt_paga, vl_pago e vl_total_* NULL; resumo e participação sobre vl_informado)",54cf898
+2026-12-19T05:09:47Z,R11_tiss,,,,,2406091,"tiss_amb_2020: só informado (qt_paga, vl_pago e vl_total_* NULL; resumo e participação sobre vl_informado)",c1071fb
