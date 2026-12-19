@@ -31,3 +31,28 @@ def test_precos_com_codigo_da_faixa_e_sem_uf(tmp_path, monkeypatch):
     planos.modo_precos("202206", tmp_path)
     p = pd.read_parquet(tmp_path / "saida/precos_202206.parquet")
     assert p[["uf", "vcm_referencia"]].values.tolist() == [["SP", 300.5]]
+
+
+def test_rais_retoma_download_que_caiu(tmp_path, monkeypatch):
+    import rais
+    conteudo, inicios = bytes(range(250)) * 40, []
+
+    class FTPFalso:
+        def __init__(self, *a, **k): pass
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def login(self): pass
+        def voidcmd(self, c): pass
+        def size(self, n): return len(conteudo)
+        def retrbinary(self, cmd, escrever, rest=None):
+            ini = rest or 0
+            inicios.append(ini)
+            escrever(conteudo[ini:ini + 900])
+            if ini + 900 < len(conteudo):
+                raise ConnectionResetError(104, "Connection reset by peer")
+
+    monkeypatch.setattr(rais.ftplib, "FTP", FTPFalso)
+    monkeypatch.setattr(rais.time, "sleep", lambda s: None)
+    arq = rais.obter(2025, "X.7z", None, tmp_path)
+    assert arq.read_bytes() == conteudo
+    assert len(inicios) == 12 and inicios[:3] == [0, 900, 1800]

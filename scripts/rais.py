@@ -69,15 +69,20 @@ def _sep(arq: Path) -> str:
     return ";" if linha.count(";") >= linha.count(",") else ","
 
 
-def _ftp(fn):
-    for tentativa in range(8):
+def _ftp(fn, progresso=lambda: 0):
+    """Até 8 tentativas seguidas sem avançar. `progresso` diz quantos bytes já chegaram."""
+    sem_avanco, antes = 0, progresso()
+    while sem_avanco < 8:
         try:
             with ftplib.FTP(FTP_HOST, timeout=600, encoding="latin-1") as f:
                 f.login()
                 return fn(f)
         except ftplib.all_errors as e:
-            log(f"FTP do MTE: falha ({e}); nova tentativa")
-            time.sleep(min(30 * (tentativa + 1), 120))
+            agora = progresso()
+            sem_avanco = 0 if agora > antes else sem_avanco + 1
+            antes = agora
+            log(f"FTP do MTE: falha ({e}); {agora / 1e6:.0f} MB recebidos; nova tentativa")
+            time.sleep(min(30 * (sem_avanco + 1), 120))
     raise RuntimeError("FTP do MTE indisponível (ftp.mtps.gov.br)")
 
 
@@ -91,10 +96,19 @@ def obter(ano: int, nome: str, local: Path | None, tmp: Path) -> Path:
     if local:
         return local / nome
     destino = tmp / nome
+    destino.unlink(missing_ok=True)
+    tamanho = lambda: destino.stat().st_size if destino.exists() else 0
+
     def baixar(f):
-        with open(destino, "wb") as out:
-            f.retrbinary(f"RETR {BASE}{ano}/{nome}", out.write)
-    _ftp(baixar)
+        # o servidor derruba a conexão no meio dos arquivos grandes: retoma de onde parou
+        f.voidcmd("TYPE I")
+        total = f.size(f"{BASE}{ano}/{nome}")
+        if tamanho() < total:
+            with open(destino, "ab") as out:
+                f.retrbinary(f"RETR {BASE}{ano}/{nome}", out.write, rest=tamanho() or None)
+        if tamanho() != total:
+            raise EOFError(f"{nome}: {tamanho()} de {total} bytes")
+    _ftp(baixar, tamanho)
     return destino
 
 
