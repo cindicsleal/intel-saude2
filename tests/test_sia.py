@@ -44,7 +44,7 @@ def test_sia_cubo_e_consolidacao(repo, tmp_path):
     campos = ["PA_UFMUN", "PA_MUNPCN", "PA_PROC_ID", "PA_NAT_JUR", "PA_NIVCPL", "PA_DOCORIG", "PA_QTDAPR", "PA_VALAPR"]
     # SP em duas partes (a, b), como no FTP; uma linha apagada não pode contar
     escrever_dbf(loc / "PASP2509a.dbf", campos, [
-        ("355030", "", "0202010503", "2062", "2", "C", "100", "180.00"),       # exame, privado, consolidado
+        ("355030", "999999", "0202010503", "2062", "2", "C", "100", "180.00"),       # exame, privado, consolidado
         ("355030", "350950", "0301010072", "2062", "2", "I", "3", "30.00"),    # consulta, paciente de Campinas
         ("355030", "355030", "0301010072", "1023", "2", "I", "9", "90.00")], apagados={2})
     escrever_dbf(loc / "PASP2509b.dbf", campos, [("355030", "355030", "0301010072", "1023", "2", "I", "5", "50.00")])
@@ -68,6 +68,9 @@ def test_sia_cubo_e_consolidacao(repo, tmp_path):
     assert cons.loc["privado com fins lucrativos", "qtd_paciente_de_fora"] == 3
     assert cons.loc["público", "qtd_aprovada"] == 5                       # a linha apagada (9) ficou fora
     assert sp.loc[sp.subgrupo == "0202", "valor_aprovado"].sum() == 180
+    consolidado = sp[sp.subgrupo == "0202"]                               # 999999 = não informado
+    assert consolidado["qtd_paciente_de_fora"].sum() == 0 and consolidado["qtd_com_municipio_paciente"].sum() == 0
+    assert sp["qtd_com_municipio_paciente"].sum() == 8
     res = pd.read_csv(repo / "dados/tratados/sia/resumo_202509.csv", dtype={"uf": str, "grupo": str})
     assert set(res.uf) == {"35", "12"}
 

@@ -69,7 +69,7 @@ O workflow `sia` (rotina nova, sem agendamento até o escopo ser aprovado; hoje 
 
 | Arquivo | Grão | Medidas |
 |---|---|---|
-| `sia_AAAAMM.parquet` | competência × município do estabelecimento × subgrupo SIGTAP (4 dígitos) × natureza do prestador × complexidade × instrumento | qtd_aprovada, valor_aprovado, qtd_paciente_de_fora |
+| `sia_AAAAMM.parquet` | competência × município do estabelecimento × subgrupo SIGTAP (4 dígitos) × natureza do prestador × complexidade × instrumento | qtd_aprovada, valor_aprovado, qtd_com_municipio_paciente (base do percentual), qtd_paciente_de_fora |
 | `dados/tratados/sia/resumo_AAAAMM.csv` | competência × UF × grupo SIGTAP × natureza | as mesmas medidas |
 
 Cuidados: competência é o mês de processamento (some 12 meses); valor aprovado é o que o SUS paga pela tabela, não custo nem preço de mercado; "paciente de fora" só existe nos registros individualizados (BPA-I e APAC).

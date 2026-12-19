@@ -16,11 +16,12 @@ Cuidados que mudam o número:
   - Competência = mês de processamento; produção atrasada cai em meses seguintes: some 12 meses.
   - Valor aprovado é o que o SUS paga pela tabela, não o custo nem o preço de mercado.
   - BPA consolidado (instrumento C) não traz o município do paciente: "pacientes de fora" só vale para
-    BPA individualizado e APAC.
+    BPA individualizado e APAC. Percentual de fora = qtd_paciente_de_fora / qtd_com_municipio_paciente,
+    nunca sobre qtd_aprovada.
   - Subgrupo = 4 primeiros dígitos do procedimento (grupo + subgrupo da tabela SIGTAP).
 
 Saídas: release sia-AAAA com sia_AAAAMM.parquet (competência × município × subgrupo × natureza ×
-complexidade × instrumento: qtd_aprovada, valor_aprovado, qtd_paciente_de_fora) e o resumo
+complexidade × instrumento: qtd_aprovada, valor_aprovado, qtd_com_municipio_paciente, qtd_paciente_de_fora) e o resumo
 dados/tratados/sia/resumo_AAAAMM.csv (UF × grupo × natureza).
 
 Uso:
@@ -82,7 +83,10 @@ def cubo(fonte: Fonte, uf: str, comp: str) -> pd.DataFrame:
             n += len(df)
             qtd = numero(df["PA_QTDAPR"])
             mun = df["PA_UFMUN"].str[:6]
-            fora = (df["PA_MUNPCN"].str.len() >= 6) & (df["PA_MUNPCN"].str[:6] != mun)
+            pac = df["PA_MUNPCN"].str[:6]
+            # "999999" (todo o BPA consolidado) e "000000" querem dizer não informado, não "de outra cidade"
+            informado = pac.str.fullmatch(r"[1-5]\d{5}").fillna(False).astype(bool)
+            fora = informado & (pac != mun)
             d = pd.DataFrame({
                 "competencia": comp, "cd_municipio_6": mun,
                 "subgrupo": df["PA_PROC_ID"].str.zfill(10).str[:4],
@@ -90,7 +94,7 @@ def cubo(fonte: Fonte, uf: str, comp: str) -> pd.DataFrame:
                 "complexidade": df["PA_NIVCPL"].map(COMPLEX).fillna("não informada"),
                 "instrumento": df["PA_DOCORIG"].map(INSTRUMENTO).fillna("outro"),
                 "qtd_aprovada": qtd, "valor_aprovado": numero(df["PA_VALAPR"]),
-                "qtd_paciente_de_fora": qtd.where(fora, 0)})
+                "qtd_com_municipio_paciente": qtd.where(informado, 0), "qtd_paciente_de_fora": qtd.where(fora, 0)})
             partes.append(d.groupby(CHAVES, as_index=False).sum())
         registrar("R19_sia", {"url": fonte.url(nome)}, n, f"sia_{comp}.parquet ({uf})")
         if not fonte.local:
@@ -124,7 +128,7 @@ def consolidar(comp: str) -> None:
     df.to_parquet(SAIDA / f"sia_{comp}.parquet", index=False)
     r = df.assign(uf=df["cd_municipio_6"].str[:2], grupo=df["subgrupo"].str[:2]) \
         .groupby(["competencia", "uf", "grupo", "natureza"], as_index=False)[
-        ["qtd_aprovada", "valor_aprovado", "qtd_paciente_de_fora"]].sum()
+        ["qtd_aprovada", "valor_aprovado", "qtd_com_municipio_paciente", "qtd_paciente_de_fora"]].sum()
     pasta = DADOS / "sia"
     pasta.mkdir(parents=True, exist_ok=True)
     r.to_csv(pasta / f"resumo_{comp}.csv", index=False)
