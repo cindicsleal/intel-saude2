@@ -1,0 +1,8 @@
+processado_em,rotina,url,last_modified,bytes,sha256,linhas_lidas,saida,versao_script
+2026-12-19T05:19:59Z,R28_rais_vinc,ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/RAIS_VINC_PUB_CENTRO_OESTE.COMT,,,,9095511,rais_saude_vinculos,5d7141d
+2026-12-19T05:29:39Z,R28_rais_vinc,ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/RAIS_VINC_PUB_MG_ES_RJ.COMT,,,,18648063,rais_saude_vinculos,5d7141d
+2026-12-19T05:12:06Z,R28_rais_vinc,ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/RAIS_VINC_PUB_NI.COMT,,,,6208,rais_saude_vinculos,5d7141d
+2026-12-19T05:25:01Z,R28_rais_vinc,ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/RAIS_VINC_PUB_NORDESTE.COMT,,,,16641624,rais_saude_vinculos,5d7141d
+2026-12-19T05:19:58Z,R28_rais_vinc,ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/RAIS_VINC_PUB_NORTE.COMT,,,,5645037,rais_saude_vinculos,5d7141d
+2026-12-19T05:44:44Z,R28_rais_vinc,ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/RAIS_VINC_PUB_SP.COMT,,,,25497764,rais_saude_vinculos,5d7141d
+2026-12-19T05:34:16Z,R28_rais_vinc,ftp://ftp.mtps.gov.br/pdet/microdados/RAIS/RAIS_VINC_PUB_SUL.COMT,,,,16176055,rais_saude_vinculos,5d7141d
